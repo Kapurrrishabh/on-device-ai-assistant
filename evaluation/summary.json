@@ -99,7 +99,7 @@
    "3.0 GB"
   ]
  ],
- "note": "Every answer was read against the PDF. 1 = all facts right, and any stray sentence is flagged and does not change the answer. 0.5 = part of it, or something wrong beside it. 0 = the answer misleads. Times were measured on battery and are longer than on power.",
+ "note": "Every answer was compared with the PDF, with the help of an AI tool. 1 = all facts right, and any stray sentence is flagged and does not change the answer. 0.5 = part of it, or something wrong beside it. 0 = the answer misleads. Times were measured on a MacBook with 8 GB of memory, plugged in. On battery they are about twice as long.",
  "before": {
   "questions": 25,
   "accuracy": {
