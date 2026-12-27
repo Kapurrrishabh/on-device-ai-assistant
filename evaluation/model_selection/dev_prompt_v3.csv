@@ -1,0 +1,50 @@
+﻿id,difficulty,question,expected,expected_pages,criteria,status,answer,retrieved_pages,cited_pages,citations_valid,page_hit,page_recall,auto_score,score,hallucination,review_note,drafted_claim,draft,seconds,retrieval_s,first_word_s,peak_total_mb,peak_app_mb,peak_ollama_mb,best_similarity,gated,prompt_tokens,answer_tokens
+D01,easy,How many credits is the Operating Systems course?,4 credits.,18 27 114,,Supported,The Operating Systems course carries 4 credits. [1][2] The Operating Systems course carries 4 credits. [3] The Operating Systems course carries 4 credits. [4] The Operating Systems course carries 4 credits. [1] The Operating Systems course carries 4 credits. [1],114 18 115 27 115,114 18 115 27,4/4,True,1.0,1.0,1.0,,,True,[1] The Operating Systems course carries 4 credits. [2] The Operating Systems course carries 4 credits. [3] The Operating Systems course carries 4 credits. [4] The Operating Systems course carries 4 credits. [5] The Operating Systems course carries 4 credits.,6.963,0.395,4.88,4936,59,4877,0.632,False,1407,61
+D02,easy,How many credits is one hour of practical work per week worth?,0.5 credit.,15,,Supported,1 Credit [1],15 25 26 25 79,15,1/1,True,1.0,0.0,0.0,,,True,1 Credit,4.33,0.193,4.28,5012,61,4951,0.431,False,1191,3
+D03,easy,Which hardware boards are used in the IoT labs?,Raspberry Pi and Arduino.,105,,Partially supported,"Raspberry Pi and Arduino Kits are used in the IoT labs. [1]
+Not stated: The specific names of the physical hardware boards (e.g., ""Raspberry Pi 3"" or ""Arduino Uno"") are not explicitly mentioned, only the kits by name.",105 105 104 78 104,105,1/1,True,1.0,1.0,1.0,,,True,"[1] Raspberry Pi and Arduino Kits are used in the IoT labs.
+
+Not stated: The specific names of the physical hardware boards (e.g., ""Raspberry Pi 3"" or ""Arduino Uno"") are not explicitly mentioned, only the kits by name.",6.104,0.159,4.114,5087,61,5026,0.479,False,1283,55
+D04,easy,How many lectures and tutorials are in the Universal Human Values II course?,28 lectures and 14 tutorials.,65,,Partially supported,"The course has 28 lectures and 14 tutorials. [1]
+The course consists of 6 lectures and 3 tutorials for practice session. [2]
+The course is in the form of 28 lectures (discussions) and 14 practice sessions. [3]
+Module 5 – Implications of the Holistic Understanding – a Look at Professional Ethics (6 lectures and 3 tutorials for practice session). [4]
+Not stated: The document does not provide specific numbers for other modules or the total number of lectures/tutorials across all modules, only that there are 28 lectures and 14 tutorials in total.",65 65 65 68 69,65 65 65 68,4/4,True,1.0,1.0,1.0,,,True,"[1] The course has 28 lectures and 14 tutorials.
+[2] The course consists of 6 lectures and 3 tutorials for practice session.
+[3] The course is in the form of 28 lectures (discussions) and 14 practice sessions.
+[4] Module 5 – Implications of the Holistic Understanding – a Look at Professional Ethics (6 lectures and 3 tutorials for practice session).
+[5] Not stated: The document does not provide specific numbers for other modules or the total number of lectures/tutorials across all modules, only that there are 28 lectures and 14 tutorials in total.",10.556,0.213,4.841,5161,62,5100,0.741,False,1328,139
+D05,easy,Which hashing algorithms are covered in Data and Internet Security?,"MD5, SHA1, SHA2 and SHA3.",113,,Partially supported,"The document states that algorithms such as MD5, SHA1, SHA2, and SHA3 series of hashing algorithms are covered. [1]
+Interpretation: The course covers the following hashing algorithms: MD5, SHA1, SHA2, and SHA3. [1]",113 113 114 114 113,113,1/1,True,1.0,1.0,1.0,,,True,"[1] [2] [3] [4] [5]
+
+The document states that algorithms such as MD5, SHA1, SHA2, and SHA3 series of hashing algorithms are covered.
+
+Interpretation: The course covers the following hashing algorithms: MD5, SHA1, SHA2, and SHA3.",6.907,0.465,4.379,5234,61,5173,0.615,False,1193,69
+D06,hard,How many students should one faculty mentor and one senior student buddy each look after?,"About 20 per mentor, about 5 per buddy.",152,,Supported,"One faculty mentor should look after a group of about 20 newly admitted students, while one senior student buddy should look after a smaller group of about 5 students. [3]",147 152 152 154 153,152,1/1,True,1.0,1.0,1.0,,,True,"One faculty mentor should look after a group of about 20 newly admitted students, while one senior student buddy should look after a smaller group of about 5 students. [1]",4.944,0.177,3.482,5307,61,5246,0.498,False,962,38
+D07,hard,Compare the number of courses and total credits of Basic Science and Engineering Science.,"Basic Science: 5 courses, 23 credits. Engineering Science: 6 courses, 22 credits.",17,,Not found,I could not find this in the document.,17 17 15 15 25,,0/0,True,1.0,0.0,0.0,,,True,"Based on the provided passages, here is the comparison between Basic Science and Engineering Science courses:
+
+**Basic Science Courses:**
+*   **Number of Courses:** 5 (from Passage [1])
+*   **Total Credits:** 23 (from Passage [1] and Passage [3])
+
+**Engineering Science Courses:**
+*   **Number of Courses:** 6 (from Passage [2])
+*   **Total Credits:** 22 (from Passage [2] and Passage [3])
+
+Not stated: The specific breakdown of credits for the ""Program Core Courses"" or ""Professional Elective Courses"" is not provided in the text, though the total program credits are mentioned as 163 in Passage [4].",11.879,0.41,5.351,5375,61,5313,0.676,False,1484,152
+D08,hard,Does the document give the same credits for Environmental Science everywhere?,"No: 0 in the tables, 3 on the syllabus page.",20 26 89,,Not found,I could not find this in the document.,89 89 90 91 15,,0/0,True,0.333,0.0,0.0,,,True,"The document does not provide specific credit values for Environmental Science courses; it only lists the total credits for various categories, including Engineering Science Courses (22 credits) and Professional Elective Courses (18 credits), without explicitly stating that these apply to the Environmental Science course.
+
+Not stated: Specific credit value for Environmental Science is not provided in the document.",7.824,0.255,4.964,5454,61,5393,0.482,False,1401,72
+D09,hard,In which semester is the Independent Project placed?,"The course list says Semester III, the semester table says Semester IV.",19 26 99,,Supported,The Independent Project (Course Code: EEC202) is placed in Semester III. [3],99 26 19 21 27,19,1/1,True,1.0,0.5,0.5,,,True,"The Independent Project (Course Code: EEC202) is placed in Semester III.
+
+[3]",5.182,0.227,4.371,5531,61,5469,0.534,False,1182,24
+D10,hard,Which courses are taught in Semester VI?,"Data and Internet Security, Operating Systems, Computer Networks, Professional Elective II, Open Elective II.",27,,Partially supported,"""To learn about memory management, memory allocation by an OS to processes, virtual memory concepts including paging, segmentation and demand paging."" ""To understand the concepts of files and directories and build systems around these constructions. [1][3] To understand the disk storage organization and file allocations on the disk."" ""Network Layer: Internetworking, Tunnelling, Encapsulation, Fragmentation, IP, Routing and the related protocols, ICMP, ARP, RARP, DHCP, IPv6, RIP, OSPF; Advanced Internetworking, Multicast routing, Queuing disciplines and buffer management techniques;"" [5]
+Not stated: The specific list of courses taught in Semester VI is not provided.",27 27 115 26 116,27 115 116,3/3,True,1.0,0.5,0.5,,,True,"[1] ""To learn about memory management, memory allocation by an OS to processes, virtual memory concepts including paging, segmentation and demand paging."" [3] ""To understand the concepts of files and directories and build systems around these constructions. To understand the disk storage organization and file allocations on the disk."" [5] ""Network Layer: Internetworking, Tunnelling, Encapsulation, Fragmentation, IP, Routing and the related protocols, ICMP, ARP, RARP, DHCP, IPv6, RIP, OSPF; Advanced Internetworking, Multicast routing, Queuing disciplines and buffer management techniques;""
+
+Not stated: The specific list of courses taught in Semester VI is not provided.",10.788,0.149,4.871,5600,61,5538,0.691,False,1415,142
+D11,absent,What is the hostel fee per semester?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,26 26 26 25 25,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,4.513,0.256,4.455,5670,62,5608,0.337,False,1385,3
+D12,absent,How many seats are approved for this programme?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,17 25 15 15 122,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,3.924,0.077,3.862,5770,62,5708,0.403,False,1208,3
+D13,absent,What average salary do graduates of this programme earn?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,148 5 57 98 45,,0/0,False,,1.0,1.0,,,True,Not stated: The document does not contain any information regarding the average salary earned by graduates of the mentioned programmes.,4.07,0.062,3.33,5825,62,5763,0.365,False,1082,23
+D14,absent,How many credits is the Quantum Computing course?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,17 18 18 31 17,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,5.161,0.202,5.118,5872,62,5810,0.508,False,1455,3
+D15,absent,Which professor teaches the Machine Learning course at IIT Hyderabad?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,143 96 137 139 140,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,3.759,0.126,3.702,5899,62,5837,0.418,False,1197,3
+D16,absent,What is the weather like in New Delhi in December?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,91 89 91 20 109,,0/0,False,,1.0,1.0,,,False,,0.074,0.074,,5899,62,5838,0.152,True,,

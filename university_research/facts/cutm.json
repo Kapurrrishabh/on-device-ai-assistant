@@ -1,0 +1,299 @@
+{
+ "slug": "cutm",
+ "name": "Centurion University of Technology and Management",
+ "city": "Paralakhemundi / Bhubaneswar",
+ "state": "Odisha",
+ "website": "https://cutm.ac.in",
+ "naac": {
+  "grade": "A+",
+  "year": 2023,
+  "ev": [
+   "E1",
+   "E2"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech Computer Science and Engineering (AIML)",
+   "Master of Technology in Data Science",
+   "M.Sc. Mathematics and Data Science",
+   "Bachelor of Science (Mathematics, Data Science, Statistics)"
+  ],
+  "other_computing": [
+   "Bachelor of Technology in Computer Science and Engineering",
+   "Bachelor of Computer Application",
+   "Master of Computer Applications"
+  ],
+  "ev": [
+   "E3",
+   "E4",
+   "E5",
+   "E6",
+   "E7"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Center for Data Science and Machine Learning",
+   "partner": null,
+   "detail": "Listed university research/excellence centre",
+   "ev": [
+    "E8"
+   ]
+  },
+  {
+   "name": "GPU-powered AI labs, School of Computing & Data Science",
+   "partner": "NVIDIA (GPU hardware)",
+   "detail": "School states deep-learning facilities with NVIDIA GPU clusters",
+   "ev": [
+    "E9"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 8357,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' (UG3 1347 + UG4 5602 + PG2 1408), 2023-24",
+  "engineering_ug4_students": 3166,
+  "ev": [
+   "E10",
+   "E11"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 415,
+  "placed": 408,
+  "higher_studies": 7,
+  "median_salary_inr": 535000,
+  "basis": "NIRF 2025 Engineering submission",
+  "ev": [
+   "E11"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "L&T Technology Services",
+   "nature": "MoU (Sep 2025) for CoE in AI, quantum computing and blockchain",
+   "ev": [
+    "E12"
+   ]
+  },
+  {
+   "partner": "AWS",
+   "nature": "academic partnership, computing department",
+   "ev": [
+    "E13"
+   ]
+  },
+  {
+   "partner": "Dassault Systemes",
+   "nature": "academic partnership, computing department",
+   "ev": [
+    "E13"
+   ]
+  },
+  {
+   "partner": "Unity / Unreal",
+   "nature": "academic partnership, computing department",
+   "ev": [
+    "E13"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "ERP",
+   "detail": "ERP used for student elective selection (IDP 2021-31)",
+   "ev": [
+    "E14"
+   ]
+  },
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "Centurion University Online (cuedu.in, moved to cutmonline.in), listed under UGC-recognised ODL/online programmes",
+   "ev": [
+    "E15",
+    "E16"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "Sep 2025: MoU with L&T Technology Services to set up an AI and emerging technologies CoE (announced, not confirmed as operating).",
+   "ev": [
+    "E12"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "evidence that the L&T AI CoE is operating",
+  "named LMS",
+  "online examination system",
+  "documented regulatory or legal risk (one search)"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://cutm.ac.in/schools/socds/",
+   "title": "School of Computing & Data Science",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "School states NAAC A+; offers CS, AI&ML and Data Science programmes.",
+   "anchor": "NAAC A+",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://cutm.ac.in/wp-content/uploads/2025/Public-self-disclosure.pdf",
+   "title": "Public Self-Disclosure",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "Links the NAAC certificate. The certificate (scanned image, read visually) shows grade A+, CGPA 3.37, dated 12 August 2023, valid to 11 August 2028.",
+   "anchor": "NAACAccreditationCertificate.pdf",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://cutm.ac.in/courses/bachelor-of-technology-in-computer-science-and-engineering-aiml/",
+   "title": "BTech CSE (AIML) course page",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "B.Tech CSE (AIML) programme exists.",
+   "anchor": "machine learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://cutm.ac.in/courses/master-of-technology-in-data-science/",
+   "title": "M.Tech Data Science",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "M.Tech in Data Science exists.",
+   "anchor": "Master of Technology in Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://cutm.ac.in/courses/m-sc-mathematics-and-data-science/",
+   "title": "M.Sc. Mathematics and Data Science",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "M.Sc Mathematics and Data Science exists.",
+   "anchor": "M.Sc. Mathematics and Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://cutm.ac.in/courses/bachelor-of-science-mathematics-data-science-statistics/",
+   "title": "B.Sc (Mathematics, Data Science, Statistics)",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "B.Sc with Data Science in the title exists.",
+   "anchor": "Bachelor of Science (Mathematics, Data Science, Statistics)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://cutm.ac.in/courses/",
+   "title": "Courses",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "B.Tech CSE, BCA and MCA listed.",
+   "anchor": "Master of Computer Applications",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://cutm.ac.in/centers-of-excellence/",
+   "title": "Centres of Excellence",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "Centres menu includes a Center for Data Science and Machine Learning; labs include an AR/VR lab.",
+   "anchor": "Center for Data Science and Machine Learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://cutm.ac.in/schools/socds/",
+   "title": "School of Computing & Data Science",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "School states it has GPU-powered AI labs with NVIDIA GPU clusters, 9 laboratories across two campuses.",
+   "anchor": "NVIDIA GPU clusters",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://cutm.ac.in/wp-content/uploads/about/nirf/2025/OVERALL.pdf",
+   "title": "NIRF 2025 Overall submission",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "nirf_submission",
+   "supports": "Total students: UG 3-year 1347, UG 4-year 5602, PG 2-year 1408 (2023-24).",
+   "anchor": "5602",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://cutm.ac.in/wp-content/uploads/about/nirf/2025/ENGINEERING.pdf",
+   "title": "NIRF 2025 Engineering submission",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year engineering: 3166 students; graduating 2023-24: 415 graduated in time, 408 placed, median Rs 535000, 7 higher studies.",
+   "anchor": "535000",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://odishabytes.com/centurion-university-and-lt-technology-services-to-establish-ai-centre-of-excellence/",
+   "title": "Centurion University and L&T Technology Services to establish AI Centre of Excellence (26 Sep 2025)",
+   "publisher": "OdishaBytes",
+   "source_type": "news",
+   "supports": "MoU with L&T Technology Services for a CoE in AI, quantum computing and blockchain.",
+   "anchor": "L&T Technology Services",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E13",
+   "url": "https://cutm.ac.in/courses/bachelor-of-technology-in-computer-science-and-engineering-aiml/",
+   "title": "BTech CSE (AIML) course page",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "Department states academic partnerships with Unity, Unreal, AWS, Dassault Systemes and others.",
+   "anchor": "Dassault Syst",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E14",
+   "url": "https://cutm.ac.in/wp-content/uploads/2026/Institutional%20Development%20Plan.pdf",
+   "title": "Institutional Development Plan (2021-31)",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "Plan refers to an ERP through which students choose elective courses.",
+   "anchor": "the ERP where the students",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E15",
+   "url": "https://www.cuedu.in/",
+   "title": "Centurion University Online",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "The self-disclosure ODL/online link; the site has moved to cutmonline.in as Centurion University Online.",
+   "anchor": "Centurion University Online",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E16",
+   "url": "https://cutm.ac.in/wp-content/uploads/2025/Public-self-disclosure.pdf",
+   "title": "Public Self-Disclosure",
+   "publisher": "Centurion University of Technology and Management",
+   "source_type": "official_university",
+   "supports": "Lists https://www.cuedu.in/ under UGC-recognised ODL/online programmes.",
+   "anchor": "https://www.cuedu.in/",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

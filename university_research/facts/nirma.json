@@ -1,0 +1,244 @@
+{
+ "slug": "nirma",
+ "name": "Nirma University",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "website": "https://nirmauni.ac.in",
+ "naac": {
+  "grade": "A+",
+  "year": 2022,
+  "ev": [
+   "E1",
+   "E2"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+   "M.Tech (Robotics and Artificial Intelligence)"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science and Engineering",
+   "Integrated B.Tech CSE - MBA",
+   "MCA",
+   "M.Tech"
+  ],
+  "ev": [
+   "E3",
+   "E4",
+   "E5"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Centre of Excellence in Data Science (CoE-DS)",
+   "partner": null,
+   "detail": "Active in 2025-26; organised the HACKaMINeD 2026 hackathon.",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 9346,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' over UG and PG programmes, 2023-24, excludes Ph.D (the 2025-26 annual report states 11841 on campus)",
+  "engineering_ug4_students": null,
+  "ev": [
+   "E12",
+   "E10"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (all 4-year programmes, Overall category; mainly but not only engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 1203,
+  "placed": 817,
+  "higher_studies": 222,
+  "median_salary_inr": 600000,
+  "basis": "NIRF 2025 Overall submission",
+  "ev": [
+   "E12"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "Arvind Envisol (GWICA)",
+   "nature": "MoU for expertise sharing (water; not AI)",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "partner": "Indian Air Force",
+   "nature": "MoU",
+   "ev": [
+    "E8"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "LMS",
+   "detail": "Learning Management Systems and virtual labs listed among teaching practices; no product named",
+   "ev": [
+    "E11"
+   ]
+  },
+  {
+   "category": "smart_campus",
+   "detail": "NVIDIA Jetson Orin Nano kits purchased for Electronics & Communication (March 2026)",
+   "ev": [
+    "E7"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "curriculum_reform",
+   "detail": "M.Tech Robotics and Artificial Intelligence started in 2025-26.",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "type": "other",
+   "detail": "March 2026: CoE in Data Science ran a national hackathon with 13 track sponsors.",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "nirmauni.ac.in returned 403 to automated access and nirfindia.org likewise; university documents were read from its public S3 bucket instead",
+  "NIRF 2025/2026 Engineering submission",
+  "NIRF 2026 Overall submission",
+  "M.Tech CSE (Data Science) specialisation: seen only in search summaries, not on an opened page",
+  "AI-specific industry partner or lab partner",
+  "Named LMS/ERP/online exam product on an opened page",
+  "UGC-DEB online degrees",
+  "Incumbent AI edtech delivery partner"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "States re-accreditation by NAAC with an A+ grade.",
+   "anchor": "re-accredited by the National Assessment and Accreditation Council",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://en.wikipedia.org/wiki/Nirma_University",
+   "title": "Nirma University",
+   "publisher": "Wikipedia",
+   "source_type": "aggregator",
+   "supports": "Cites an Ahmedabad Mirror report of 7 April 2022, 'Nirma University gets A+ from NAAC'.",
+   "anchor": "7 April 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26: admissions",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "Admission cut-off table lists an AIML Engg. branch besides CS & Engg.",
+   "anchor": "AIML ENGG.",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26: enrolment",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "Enrolment tables list B.Tech, M.Tech, MCA and integrated CSE-MBA.",
+   "anchor": "Int. CSE-MBA",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26: new courses",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "M.Tech Robotics and Artificial Intelligence started from 2025-26.",
+   "anchor": "(Robotics and Artificial Intelligence) started from A.Y 2025-26",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26: CoE in Data Science",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "Centre of Excellence in Data Science organised HACKaMINeD 2026 (5-7 March 2026), over 2,300 registrations.",
+   "anchor": "Centre of Excellence in Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26: equipment",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "Electronics & Communication bought two NVIDIA Jetson Orin Nano kits in March 2026.",
+   "anchor": "NVIDIA Jetson Orin Nano",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26: MoUs",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "MoUs include University of Cincinnati (Nov 2025) and the Indian Air Force (Sept 2025).",
+   "anchor": "MoU with Indian Air Force",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26: Arvind Envisol MoU",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "Institute of Technology MoU (2 May 2025) with GWICA under Arvind Envisol.",
+   "anchor": "MoU with Arvind Envisol",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26: total strength",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "Total campus strength 11841 in 2025-26.",
+   "anchor": "11841",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2026/10/Anuual-Report-2025-26.pdf",
+   "title": "Nirma University 23rd Annual Report 2025-26: teaching practices",
+   "publisher": "Nirma University",
+   "source_type": "official_university",
+   "supports": "Mentions integrating Learning Management Systems and virtual labs as teaching practices; product not named.",
+   "anchor": "Learning Management Systems (LMS)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://nirmawebsite.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/02/Nirma-University20250124-.pdf",
+   "title": "Submitted Institute Data for NIRF 2025: Overall",
+   "publisher": "Nirma University",
+   "source_type": "nirf_submission",
+   "supports": "Total students 818+4982+1850+28+1668; UG 4-year 2023-24: 1203 graduates, 817 placed, 222 higher studies, median 600000.",
+   "anchor": "600000(Six Lakh Only)",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

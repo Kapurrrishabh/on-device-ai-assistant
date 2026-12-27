@@ -1,0 +1,404 @@
+{
+ "slug": "srmap",
+ "name": "SRM University-AP",
+ "city": "Amaravati",
+ "state": "Andhra Pradesh",
+ "website": "https://srmap.edu.in",
+ "naac": {
+  "grade": null,
+  "year": null,
+  "ev": []
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech. (Artificial Intelligence)",
+   "B.Tech CSE (AI and Future Technologies Programme)",
+   "B.Tech CSE (Product Engineering with AI)",
+   "B.Tech with specialisation in AI/ML",
+   "Computer Science and Engineering with specialisation in Data Science",
+   "M.Tech. (Artificial Intelligence)",
+   "M.Tech in Artificial Intelligence & Machine Learning",
+   "M.Tech in Data Science",
+   "MSc Applied Data Science",
+   "MBA Data Science"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science and Engineering (CSE)",
+   "B.Sc. Computer Science",
+   "M.Tech in Cyber Security"
+  ],
+  "ev": [
+   "E1",
+   "E2",
+   "E3",
+   "E4",
+   "E5",
+   "E20",
+   "E21",
+   "E22",
+   "E23",
+   "E24",
+   "E25",
+   "E26"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "AI Technology Institute (AiTI)",
+   "partner": null,
+   "detail": "Department/institute running B.Tech to PhD in AI, with GPU-enabled NVIDIA servers.",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "name": "NVIDIA DGX-1 deep learning system (CSE research facility)",
+   "partner": null,
+   "detail": "Eight Tesla V100 GPUs.",
+   "ev": [
+    "E6"
+   ]
+  },
+  {
+   "name": "Centre of Excellence – AI for UNSDG",
+   "partner": null,
+   "detail": "Listed centre; SDG research and technology training including AI.",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "name": "Centre of Excellence for Robotics",
+   "partner": null,
+   "detail": "Offers a 2-year M.Tech Robotics.",
+   "ev": [
+    "E8"
+   ]
+  },
+  {
+   "name": "HPCC Cluster Surya (ACCMS-GRC)",
+   "partner": null,
+   "detail": "HPC cluster with GPU compute nodes.",
+   "ev": [
+    "E9"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 9063,
+  "basis": "Annual Report 2024-25, 'Total No. of Enrolled Students' (UG 8119, PG 498, PhD 446), academic year 2024-25; no NIRF submission file found",
+  "engineering_ug4_students": null,
+  "ev": [
+   "E10"
+  ]
+ },
+ "placement": {
+  "programme": "B.Tech (university annual report, not NIRF)",
+  "graduating_year": "2024-25",
+  "graduated_in_time": null,
+  "placed": 964,
+  "higher_studies": null,
+  "median_salary_inr": 600000,
+  "basis": "Annual Report 2024-25, data as of June 2025 with placements ongoing; 964 is total B.Tech placements; the INR 6.00 LPA median covers all placed students, not B.Tech alone",
+  "ev": [
+   "E11",
+   "E12"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "NVIDIA",
+   "nature": "Computing facility collaboration for AiTI: compute access, hackathons, projects",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "IBM Quantum",
+   "nature": "Qiskit Fall Fest 2026 Partner Plus Host",
+   "ev": [
+    "E13"
+   ]
+  },
+  {
+   "partner": "Learning Paths Technologies (The AI School)",
+   "nature": "MoU April 2025: co-designing courses, workshops, research in AI/5G/6G",
+   "ev": [
+    "E14"
+   ]
+  },
+  {
+   "partner": "Google Cloud, Microsoft, Coursera",
+   "nature": "Named in placement-training industry certification programmes",
+   "ev": [
+    "E15"
+   ]
+  }
+ ],
+ "digital": [],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "AI Technology Institute with B.Tech AI, curriculum 2026",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "type": "other",
+   "detail": "Five-year collaboration with Carnegie Mellon School of Computer Science for AI research and education, incl. AI lab development",
+   "ev": [
+    "E16",
+    "E3"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "April 2025 MoU with The AI School to co-design industry courses",
+   "ev": [
+    "E14"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "NAAC grade on official pages (aggregators conflict)",
+  "NIRF 2025/2026 data submission PDF on the university site",
+  "Engineering UG student count",
+  "Named LMS, ERP or online exam system",
+  "AI exam/interview tool",
+  "UGC-DEB online degrees"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.srmap.edu.in/seas/computer-science-and-engineering/b-tech-cse-ai-and-future-technologies-programme/",
+   "title": "B.Tech. CSE (AI and Future Technologies Programme)",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Programme exists.",
+   "anchor": "AI and Future Technologies Programme",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.srmap.edu.in/aiti/",
+   "title": "AI Technology Institute (AiTI)",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "AI programmes B.Tech to PhD, NVIDIA GPU servers, CMU collaboration.",
+   "anchor": "NVIDIA Computing Facility Collaboration",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.srmap.edu.in/wp-content/uploads/2025/12/Annual-Report-2024-2025.pdf",
+   "title": "Annual Report 2024-25",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "B.Tech specialisation in AI/ML and CMU collaboration.",
+   "anchor": "specialisation in AI/ML",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.srmap.edu.in/seas/computer-science-and-engineering/b-tech-cse-product-engineering-with-ai/",
+   "title": "B.Tech CSE (Product Engineering with AI)",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Programme exists.",
+   "anchor": "Product Engineering with AI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.srmap.edu.in/seas/computer-science-and-engineering/",
+   "title": "Department of Computer Science and Engineering",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Department page for computing programmes.",
+   "anchor": "Computer Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.srmap.edu.in/seas/computer-science-and-engineering/research-sites/",
+   "title": "Research Sites",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "DGX-1 system.",
+   "anchor": "NVIDIA DGX-1",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.srmap.edu.in/research/centre-of-excellence-ai-for-unsdg/",
+   "title": "Centre of Excellence – AI for UNSDG",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Centre exists.",
+   "anchor": "AI for UNSDG",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.srmap.edu.in/academics/centre-of-excellence-for-robotics/",
+   "title": "Centre of Excellence for Robotics",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Robotics CoE with M.Tech.",
+   "anchor": "Centre of Excellence for Robotics",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://www.srmap.edu.in/research/accms-grc/hpcc-clusters-surya/",
+   "title": "HPCC Clusters Surya",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "GPU HPC cluster.",
+   "anchor": "GPU Compute Nodes",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://www.srmap.edu.in/wp-content/uploads/2025/12/Annual-Report-2024-2025.pdf",
+   "title": "Annual Report 2024-25, Numbers at a Glance",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Total enrolled students.",
+   "anchor": "9063",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://www.srmap.edu.in/wp-content/uploads/2025/12/Annual-Report-2024-2025.pdf",
+   "title": "Annual Report 2024-25, placements",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "B.Tech placement count.",
+   "anchor": "964",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://www.srmap.edu.in/wp-content/uploads/2025/12/Annual-Report-2024-2025.pdf",
+   "title": "Annual Report 2024-25, placements",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Median salary.",
+   "anchor": "median salary of 6.00 LPA",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E13",
+   "url": "https://www.srmap.edu.in/news/srm-university-ap-hosts-srmap-qiskit-fall-fest-2026-as-exclusive-ibm-quantum-partner-plus-host-in-amaravati/",
+   "title": "SRMAP Qiskit Fall Fest 2026",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "IBM Quantum partnership, October 2026.",
+   "anchor": "IBM Quantum",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E14",
+   "url": "https://www.srmap.edu.in/news/mou-with-the-ai-school/",
+   "title": "MoU with The AI School",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "April 2025 MoU.",
+   "anchor": "Learning Paths Technologies",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E15",
+   "url": "https://www.srmap.edu.in/crcs/crcs-training/",
+   "title": "CRCS-Training",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Certification providers.",
+   "anchor": "Google Cloud",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E16",
+   "url": "https://www.tribuneindia.com/news/india/srm-university-ap-collaborates-with-carnegie-mellon-for-ai-research",
+   "title": "SRM University-AP collaborates with Carnegie Mellon for AI research",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "Five-year CMU collaboration.",
+   "anchor": "five-year collaboration",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E20",
+   "url": "https://www.srmap.edu.in/seas/computer-science-and-engineering/m-tech-in-data-science/",
+   "title": "M.Tech. in Data Science",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Programme page exists.",
+   "anchor": "M.Tech in Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E21",
+   "url": "https://www.srmap.edu.in/seas/computer-science-and-engineering/m-tech-in-artificial-intelligence-machine-learning/",
+   "title": "M.Tech AI & ML",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Programme page exists.",
+   "anchor": "M.Tech in Artificial Intelligence & Machine Learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E22",
+   "url": "https://www.srmap.edu.in/seas/computer-science-and-engineering/why-srm-university-ap-msc-applied-data-science/",
+   "title": "Why MSc Applied Data Science",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Programme page exists.",
+   "anchor": "Applied Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E23",
+   "url": "https://www.srmap.edu.in/mba-data-science/",
+   "title": "MBA Data Science",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Programme page exists.",
+   "anchor": "Mba Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E24",
+   "url": "https://www.srmap.edu.in/seas/computer-science-and-engineering/mtech-in-cyber-security/",
+   "title": "M.Tech in Cyber Security",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Programme page exists.",
+   "anchor": "M.Tech in Cyber Security",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E25",
+   "url": "https://www.srmap.edu.in/seas/computer-science-and-engineering/b-sc-computer-science/",
+   "title": "B.Sc. Computer Science",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Programme page exists.",
+   "anchor": "B.Sc. Computer Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E26",
+   "url": "https://www.srmap.edu.in/programme/computer-science-and-engineering-with-specialisation-in-data-science/",
+   "title": "CSE with specialisation in Data Science",
+   "publisher": "SRM University-AP",
+   "source_type": "official_university",
+   "supports": "Programme page exists.",
+   "anchor": "specialisation in Data Science",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

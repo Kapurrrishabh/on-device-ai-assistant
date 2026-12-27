@@ -1,0 +1,205 @@
+{
+ "slug": "tiu",
+ "name": "Techno India University",
+ "city": "Kolkata",
+ "state": "West Bengal",
+ "website": "https://technoindiauniversity.ac.in",
+ "naac": {
+  "grade": null,
+  "year": null,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech CSE - AI/ML",
+   "B.Tech CSE - Data Science",
+   "M.Tech in AI/ML",
+   "PhD in AI",
+   "BCA (Hons) with Specialization in Data Science and Artificial Intelligence (with IBM)",
+   "BBA (Hons) with Specialization in Business Analytics (with IBM)",
+   "B.Sc. in Data analytics and Generative AI",
+   "MCA in Data Science and AI"
+  ],
+  "other_computing": [
+   "B.Tech CSE - Cloud Computing",
+   "B.Tech CSE in Cyber Security and Block Chain",
+   "B.Tech Computer Science and Information Technology",
+   "B.Sc. in Cyber Security and Ethical Hacking"
+  ],
+  "ev": [
+   "E2",
+   "E3",
+   "E4",
+   "E5"
+  ]
+ },
+ "ai_centres": [],
+ "scale": {
+  "students_total": null,
+  "basis": null,
+  "engineering_ug4_students": null,
+  "ev": []
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": null,
+  "graduated_in_time": null,
+  "placed": null,
+  "higher_studies": null,
+  "median_salary_inr": null,
+  "basis": null,
+  "ev": []
+ },
+ "industry_partners": [
+  {
+   "partner": "Google Cloud",
+   "nature": "Co-designed B.Tech CSE AI/ML, Data Science and Cloud Computing programmes; certifications",
+   "ev": [
+    "E2",
+    "E4",
+    "E6"
+   ]
+  },
+  {
+   "partner": "IBM",
+   "nature": "Curriculum collaboration (BCA, BBA, B.Tech) and mandatory internship for School of the Future students",
+   "ev": [
+    "E3",
+    "E5"
+   ]
+  },
+  {
+   "partner": "Webel Fujisoft Vara CoE",
+   "nature": "Partnership for emerging technology programmes",
+   "ev": [
+    "E6"
+   ]
+  },
+  {
+   "partner": "IIT Kharagpur (Outreach Course Network)",
+   "nature": "Add-on micro-specialisation courses for B.Tech CSE",
+   "ev": [
+    "E7"
+   ]
+  }
+ ],
+ "digital": [],
+ "strategy_signals": [
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "April 2025: Google Cloud and IBM collaborations already cover the AI, Data Science and Cloud programmes.",
+   "ev": [
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "type": "curriculum_reform",
+   "detail": "2024: 'School of the Future' and IBM-collaboration BCA/BBA programmes launched.",
+   "ev": [
+    "E5",
+    "E6"
+   ]
+  },
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "29 March 2026: Build with AI workshop and mini hackathon with Google developer groups.",
+   "ev": [
+    "E8"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "technoindiauniversity.ac.in refused automated access (403), so it was not used",
+  "NIRF data submission: total students, engineering strength, placement and median salary",
+  "NAAC grade",
+  "Named AI/DS centre or lab that the university itself runs (verifiable source)",
+  "LMS, ERP, online examination or UGC-DEB online degrees",
+  "Regulatory or legal issues (one search, none specific found)"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.technoindiauniversity.ai/approvals",
+   "title": "Accreditation & Approvals",
+   "publisher": "Techno India University",
+   "source_type": "official_university",
+   "supports": "UGC 2(f), AICTE and other approvals; NAAC described as SSR and IIQA done, accredited or in final certificate phase, with no grade",
+   "anchor": "final certificate phase",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.tribuneindia.com/news/business/techno-india-group-and-techno-india-university-opens-admission-for-2025-through-tnjee-launches-collaborations-with-google-cloud-and-ibm",
+   "title": "Techno India Group and Techno India University opens admission for 2025 through TNJEE, launches collaborations with Google Cloud and IBM",
+   "publisher": "The Tribune (press release)",
+   "source_type": "news",
+   "supports": "April 2025: Google Cloud and IBM collaborations; B.Tech CSE specialisations in AI/ML, Data Science, Cloud; MCA, PhD in AI",
+   "anchor": "collaborations with Google Cloud and IBM",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.technoindiauniversity.ai/apply",
+   "title": "Admissions",
+   "publisher": "Techno India University",
+   "source_type": "official_university",
+   "supports": "Programme list (M.Tech AI/ML, BCA DS&AI with IBM, B.Sc Data Analytics and Generative AI, MCA in Data Science and AI, cyber security); mandatory IBM internship",
+   "anchor": "Mandatory IBM Internship",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.technoindiauniversity.ai/",
+   "title": "Home page",
+   "publisher": "Techno India University",
+   "source_type": "official_university",
+   "supports": "B.Tech, M.Tech, MBA and PhD programmes co-designed with Google Cloud and IBM",
+   "anchor": "Google Cloud & IBM",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.lokmattimes.com/business/techno-india-university-west-bengal-in-collaboration-with-ibm-launches-bba-in-business-analytics-and-bca-in-data-science-ai-for-2024/",
+   "title": "TIU in collaboration with IBM launches BBA in Business Analytics and BCA in Data Science & AI",
+   "publisher": "Lokmat Times (ANI press release)",
+   "source_type": "news",
+   "supports": "June 2024: IBM-collaboration BBA and BCA programmes",
+   "anchor": "in collaboration with IBM",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.lokmattimes.com/business/techno-india-university-sets-new-education-standards-with-launch-of-school-of-the-future/",
+   "title": "TIU launches 'School of the Future'",
+   "publisher": "Lokmat Times (ANI press release)",
+   "source_type": "news",
+   "supports": "May 2024: School of the Future; Google and IBM certifications; partnership with Webel Fujisoft Vara CoE",
+   "anchor": "Webel Fujisoft Vara CoE",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.technoindiauniversity.ai/btech-admission-iit-kharagpur-collaboration",
+   "title": "B.Tech CSE admissions with IIT Kharagpur OCN",
+   "publisher": "Techno India University",
+   "source_type": "official_university",
+   "supports": "B.Tech CSE includes IIT Kharagpur Outreach Course Network micro-specialisations; degree awarded by TIU alone",
+   "anchor": "IIT Kharagpur OCN",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://technotimes.info/?p=39873",
+   "title": "Google's Build with AI Transforms Techno India University into an AI Innovation Hub",
+   "publisher": "technotimes.info",
+   "source_type": "news",
+   "supports": "29 March 2026 Build with AI workshop and mini hackathon with Google developer groups",
+   "anchor": "Build with AI",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

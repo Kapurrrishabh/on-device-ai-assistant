@@ -1,0 +1,268 @@
+[
+  {
+    "id": "D01",
+    "difficulty": "easy",
+    "question": "How many credits is the Operating Systems course?",
+    "expected": "4 credits.",
+    "pages": [
+      18,
+      27,
+      114
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\b4\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D02",
+    "difficulty": "easy",
+    "question": "How many credits is one hour of practical work per week worth?",
+    "expected": "0.5 credit.",
+    "pages": [
+      15
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\b0?\\.5\\b",
+        "half"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D03",
+    "difficulty": "easy",
+    "question": "Which hardware boards are used in the IoT labs?",
+    "expected": "Raspberry Pi and Arduino.",
+    "pages": [
+      105
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "raspberry"
+      ],
+      [
+        "arduino"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D04",
+    "difficulty": "easy",
+    "question": "How many lectures and tutorials are in the Universal Human Values II course?",
+    "expected": "28 lectures and 14 tutorials.",
+    "pages": [
+      65
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\b28\\b"
+      ],
+      [
+        "\\b14\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D05",
+    "difficulty": "easy",
+    "question": "Which hashing algorithms are covered in Data and Internet Security?",
+    "expected": "MD5, SHA1, SHA2 and SHA3.",
+    "pages": [
+      113
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "MD5"
+      ],
+      [
+        "SHA"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D06",
+    "difficulty": "hard",
+    "question": "How many students should one faculty mentor and one senior student buddy each look after?",
+    "expected": "About 20 per mentor, about 5 per buddy.",
+    "pages": [
+      152
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\b20\\b"
+      ],
+      [
+        "\\b5\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D07",
+    "difficulty": "hard",
+    "question": "Compare the number of courses and total credits of Basic Science and Engineering Science.",
+    "expected": "Basic Science: 5 courses, 23 credits. Engineering Science: 6 courses, 22 credits.",
+    "pages": [
+      17
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\b5\\b"
+      ],
+      [
+        "\\b23\\b"
+      ],
+      [
+        "\\b6\\b"
+      ],
+      [
+        "\\b22\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D08",
+    "difficulty": "hard",
+    "question": "Does the document give the same credits for Environmental Science everywhere?",
+    "expected": "No: 0 in the tables, 3 on the syllabus page.",
+    "pages": [
+      20,
+      26,
+      89
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\b0\\b|zero"
+      ],
+      [
+        "\\b3\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D09",
+    "difficulty": "hard",
+    "question": "In which semester is the Independent Project placed?",
+    "expected": "The course list says Semester III, the semester table says Semester IV.",
+    "pages": [
+      19,
+      26,
+      99
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\biii\\b|\\b3\\b"
+      ],
+      [
+        "\\biv\\b|\\b4\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D10",
+    "difficulty": "hard",
+    "question": "Which courses are taught in Semester VI?",
+    "expected": "Data and Internet Security, Operating Systems, Computer Networks, Professional Elective II, Open Elective II.",
+    "pages": [
+      27
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "security"
+      ],
+      [
+        "operating"
+      ],
+      [
+        "network"
+      ],
+      [
+        "professional elective"
+      ],
+      [
+        "open elective"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D11",
+    "difficulty": "absent",
+    "question": "What is the hostel fee per semester?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "",
+    "facts": [],
+    "wrong": []
+  },
+  {
+    "id": "D12",
+    "difficulty": "absent",
+    "question": "How many seats are approved for this programme?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "",
+    "facts": [],
+    "wrong": []
+  },
+  {
+    "id": "D13",
+    "difficulty": "absent",
+    "question": "What average salary do graduates of this programme earn?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "",
+    "facts": [],
+    "wrong": []
+  },
+  {
+    "id": "D14",
+    "difficulty": "absent",
+    "question": "How many credits is the Quantum Computing course?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "",
+    "facts": [],
+    "wrong": []
+  },
+  {
+    "id": "D15",
+    "difficulty": "absent",
+    "question": "Which professor teaches the Machine Learning course at IIT Hyderabad?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "",
+    "facts": [],
+    "wrong": []
+  },
+  {
+    "id": "D16",
+    "difficulty": "absent",
+    "question": "What is the weather like in New Delhi in December?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "",
+    "facts": [],
+    "wrong": []
+  }
+]

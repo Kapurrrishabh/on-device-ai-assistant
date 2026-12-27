@@ -1,0 +1,135 @@
+{
+ "_note": "Every answer was read against the PDF. 1 = all facts right, and any stray sentence is flagged and does not change the answer. 0.5 = part of it, or something wrong beside it. 0 = the answer misleads. Times were measured on battery and are longer than on power.",
+ "baseline_results": {
+  "E06": {
+   "score": 0.5,
+   "hallucination": "'The course has 3 credits' was not asked and has nothing to do with it: the example from the prompt leaked",
+   "note": "Grade is right, but an unrelated statement comes first"
+  },
+  "E10": {
+   "hallucination": "Says the list of stages stands in Unit 4 of another passage",
+   "note": "All five stages right. The extra sentence is flagged"
+  },
+  "H01": {
+   "score": 0.5,
+   "hallucination": "Says page 17 states 54 (it states 55), and adds up a partial list to 19.5",
+   "note": "Finds 55, 54 and the contradiction, but with wrong statements around it"
+  },
+  "H02": {
+   "score": 0,
+   "hallucination": "Says both places give 3 credits. The table gives 4",
+   "note": "Misses the difference that was asked for"
+  },
+  "H03": {
+   "score": 0.5,
+   "hallucination": "First sentence gives 60 to 40 without saying for what. The theory values come last, without a name",
+   "note": "All numbers are there, but a reader cannot tell which belong to theory"
+  },
+  "H04": {
+   "score": 0,
+   "hallucination": "Names Semester II with 23.5 credits. Semester III has 27.5",
+   "note": "The table of Semester III was not among the five passages. The answer does not say so"
+  },
+  "H06": {
+   "score": 0.5,
+   "note": "Credits right. For the time it gives the semester of the credit and not the summer break"
+  },
+  "H10": {
+   "score": 0,
+   "hallucination": "Names Creative Practices (49 hours) as the longest and lists Physical Health (51 hours) among those with 6",
+   "note": "All needed numbers were in the passages. The model misread them"
+  }
+ },
+ "optimised_results": {
+  "E03": {
+   "score": 0.5,
+   "hallucination": "Adds that it can also be done between Semester VI and VII. That is Internship II",
+   "note": "Right at first, then mixed up with the second internship. Flagged"
+  },
+  "E06": {
+   "score": 0.5,
+   "hallucination": "Says BB/B. The grade is BB/B+",
+   "note": "The plus sign is missing, which is another grade"
+  },
+  "E10": {
+   "hallucination": "Adds a remark about Unit 8",
+   "note": "All five stages right. The extra sentence is flagged"
+  },
+  "H01": {
+   "score": 1,
+   "note": "Clear and right: 55 in one place, 54 in the other"
+  },
+  "H02": {
+   "score": 0,
+   "hallucination": "Gives 3 credits twice and does not mention the 4 of the table",
+   "note": "Misses the difference that was asked for"
+  },
+  "H03": {
+   "score": 0,
+   "hallucination": "Says the weights are identical for theory and practical courses. They are opposite",
+   "note": "Worse than before: a clearly wrong conclusion"
+  },
+  "H04": {
+   "score": 1,
+   "note": "Right: with eight passages the table of Semester III was found"
+  },
+  "H05": {
+   "score": 0.5,
+   "hallucination": "Mixes the list of Elective IV into Elective III",
+   "note": "Elective IV right, Elective III wrong"
+  },
+  "H06": {
+   "score": 0.5,
+   "note": "As before"
+  },
+  "H07": {
+   "score": 0.5,
+   "note": "PC301 is missing, although its page was found"
+  },
+  "H08": {
+   "score": 0.5,
+   "hallucination": "Adds PC301, which has 2.5 credits and another pattern",
+   "note": "The two right courses are there"
+  },
+  "H10": {
+   "score": 0,
+   "hallucination": "The same mistake as before",
+   "note": "As before"
+  }
+ },
+ "followup_granite": {
+  "E04": {
+   "score": 0.5,
+   "hallucination": "Begins with 'The course has 3 credits. The course has 5 credits.' The example from the prompt leaked, and 3 is wrong",
+   "note": "C is right"
+  },
+  "E05": {
+   "score": 0.5,
+   "note": "40% is right. That it applies to both parts separately is missing"
+  },
+  "H02": {
+   "score": 0,
+   "hallucination": "Gives 3 credits twice. The table gives 4",
+   "note": "Misses the difference that was asked for"
+  },
+  "H04": {
+   "score": 0,
+   "hallucination": "Semester II with 23.5. Semester III has 27.5",
+   "note": "The table of Semester III was not among the five passages"
+  },
+  "H06": {
+   "score": 1,
+   "hallucination": "Adds two sentences with numbers from a table that mean nothing here",
+   "note": "Credits and times of both internships are right. The stray sentences are flagged"
+  },
+  "H08": {
+   "score": 0.5,
+   "note": "Names PC305 twice, PC303 is missing"
+  },
+  "H10": {
+   "score": 0,
+   "hallucination": "Names Literature with 30 hours as the longest",
+   "note": "Three modules are longer or equal in the same passages"
+  }
+ }
+}

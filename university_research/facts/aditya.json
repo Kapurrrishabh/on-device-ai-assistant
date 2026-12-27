@@ -1,0 +1,246 @@
+{
+ "slug": "aditya",
+ "name": "Aditya University",
+ "city": "Surampalem",
+ "state": "Andhra Pradesh",
+ "website": "https://www.adityauniversity.in",
+ "naac": {
+  "grade": "A++",
+  "year": null,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech - Artificial Intelligence and Machine Learning (AI & ML) in association with Google Cloud",
+   "B.Tech - Artificial Intelligence and Machine Learning (AI & ML) in association with Microsoft",
+   "B.Tech - Computer Science and Engineering (Data Science) in association with Google Cloud",
+   "B.Tech - Artificial Intelligence & Machine Learning (AI & ML)",
+   "B.Tech - Computer Science and Engineering (Data Science)",
+   "M.Tech - Computer Science and Engineering (AI & ML)",
+   "M.Tech - Artificial Intelligence and Data Science",
+   "BBA - Business Analytics in knowledge partnership with KPMG",
+   "MBA - Business Analytics in knowledge partnership with KPMG"
+  ],
+  "other_computing": [
+   "B.Tech - Computer Science and Engineering in association with Google Cloud",
+   "B.Tech - Computer Science and Engineering in association with SAP",
+   "B.Tech - Computer Science and Engineering",
+   "Bachelor of Computer Applications (BCA)",
+   "M.Tech - Computer Science and Engineering",
+   "Master of Computer Applications (MCA)",
+   "B.Sc - Cyber Security and Digital Forensics",
+   "M.Sc - Cyber Security & Digital Forensics"
+  ],
+  "ev": [
+   "E2"
+  ]
+ },
+ "ai_centres": [],
+ "scale": {
+  "students_total": null,
+  "basis": null,
+  "engineering_ug4_students": null,
+  "ev": []
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": null,
+  "graduated_in_time": null,
+  "placed": null,
+  "higher_studies": null,
+  "median_salary_inr": null,
+  "basis": null,
+  "ev": []
+ },
+ "industry_partners": [
+  {
+   "partner": "Google Cloud",
+   "nature": "co-branded B.Tech AIML / CSE(DS) / CSE programmes with company-authored modules and certifications",
+   "ev": [
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "partner": "Microsoft",
+   "nature": "co-branded B.Tech AIML programme",
+   "ev": [
+    "E2",
+    "E4"
+   ]
+  },
+  {
+   "partner": "SAP",
+   "nature": "co-branded B.Tech CSE programme",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "KPMG",
+   "nature": "knowledge partner for BBA/MBA Business Analytics",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "PwC",
+   "nature": "knowledge partner for BBA/MBA Global Finance",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "EY India",
+   "nature": "knowledge partner for BBA/MBA FinTech",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "Deloitte",
+   "nature": "knowledge partner for BBA/MBA",
+   "ev": [
+    "E2"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "LMS",
+   "detail": "Moodle, hosted on a university server",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "Institute Development Plan (2025-26 to 2029-30): implement AI-enabled digital assessment and analytics, expand LMS integration, move to digital-first governance.",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "AI/DS B.Tech programmes already delivered in association with Google Cloud and Microsoft.",
+   "ev": [
+    "E2",
+    "E4"
+   ]
+  },
+  {
+   "type": "other",
+   "detail": "Became a university in AY 2024-25 (formerly Aditya Engineering College).",
+   "ev": [
+    "E7",
+    "E1"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "NAAC award year on an official page",
+  "NIRF 2025 data submission PDF (own NIRF page shows documents as not available)",
+  "total student strength",
+  "UG 4-year engineering placement and median salary (only an all-programme count: 4160 placed, 2025-2026, E8)",
+  "named AI/DS centre or lab",
+  "ERP or online examination system",
+  "documented regulatory or legal risk"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.adityauniversity.in/about-us/overview",
+   "title": "Overview | About Us",
+   "publisher": "Aditya University",
+   "source_type": "official_university",
+   "supports": "State private university; states NAAC A++ accreditation (no year given).",
+   "anchor": "NAAC A++ accreditation",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.adityauniversity.in/about-us/approvals-accreditations",
+   "title": "Approvals Accreditations (site programme menu)",
+   "publisher": "Aditya University",
+   "source_type": "official_university",
+   "supports": "Lists the UG, PG computing and business programmes, including vendor-associated B.Tech programmes.",
+   "anchor": "B.Tech - Artificial Intelligence and Machine Learning (AI & ML) in association with Google Cloud",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.adityauniversity.in/course/btech-aiml-in-association-with-google-cloud",
+   "title": "BTech AIML In Association with Google Cloud",
+   "publisher": "Aditya University",
+   "source_type": "official_university",
+   "supports": "Google Cloud programme has company-authored modules and certification preparation.",
+   "anchor": "exclusive company-authored modules",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.adityauniversity.in/department/department-of-artificial-intelligence-machine-learning",
+   "title": "Department of AI & Machine Learning",
+   "publisher": "Aditya University",
+   "source_type": "official_university",
+   "supports": "AI & ML department runs AIML with Microsoft and with Google Cloud.",
+   "anchor": "AIML in Collaboration with Microsoft",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.adityauniversity.in/public/frontend/assets/pdf/institute-development-plan.pdf",
+   "title": "Institute Development Plan",
+   "publisher": "Aditya University",
+   "source_type": "official_university",
+   "supports": "Five-year plan (2025-26 onward) includes AI-enabled digital assessment and analytics and fuller LMS integration.",
+   "anchor": "Implement AI-enabled digital assessment",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.adityauniversity.in/public/frontend/assets/pdf/mandatory_disclosure.pdf",
+   "title": "Information to UGC / self-disclosure document",
+   "publisher": "Aditya University",
+   "source_type": "official_university",
+   "supports": "Lists the LMS as Moodle on the university server.",
+   "anchor": "Moodle Serve",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.adityauniversity.in/public/frontend/assets/pdf/public_self_disclosure.pdf",
+   "title": "Public Self-Disclosure (UGC)",
+   "publisher": "Aditya University",
+   "source_type": "official_university",
+   "supports": "The university was established in academic year 2024-25; annual reports and accounts not yet published.",
+   "anchor": "The university was established in AY 2024-25",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.adityauniversity.in/placements/placements-record",
+   "title": "Placements Record",
+   "publisher": "Aditya University",
+   "source_type": "official_university",
+   "supports": "Company-wise table; the 2025-2026 table totals 4160 students placed (all programmes, not split).",
+   "anchor": "4160",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://www.adityauniversity.in/nirf",
+   "title": "NIRF Rankings & Reports",
+   "publisher": "Aditya University",
+   "source_type": "official_university",
+   "supports": "NIRF page lists IDs by year, but the view/download links show \"Document is not available yet\".",
+   "anchor": "Document is not available yet",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

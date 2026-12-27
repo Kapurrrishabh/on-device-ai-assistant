@@ -1,0 +1,45 @@
+﻿id,difficulty,question,expected,expected_pages,criteria,status,answer,retrieved_pages,cited_pages,citations_valid,page_hit,page_recall,auto_score,score,hallucination,review_note,drafted_claim,draft,seconds,retrieval_s,first_word_s,peak_total_mb,peak_app_mb,peak_ollama_mb,best_similarity,gated,prompt_tokens,answer_tokens
+D17,hard,"Which semester has the lowest total number of credits, and what is that total?",Semester VIII with 16 credits.,27,,Partially supported,"The total number of credits for each semester can be calculated as follows:
+* Semester I: The sum of credits from all courses listed in is 5.5 + 4 + 5 + 3 + 0 + 1 = 18.5. [1]
+* Semester II: The sum of credits from all courses listed in is 5.5 + 4 + 5 + 3 + 3 + 3 = 23.5. [2]
+* Semester VIII: The total credits are explicitly stated as 16 in passage. [3]
+Comparing these values (18.5, 23.5, and 16), the lowest total is 16, which corresponds to Semester VIII.
+Answer: The semester with the lowest total number of credits is Semester VIII, with a total of 16 credits. [3]",25 25 27 15 17 26 27 15,25 25 27,3/3,True,1.0,1.0,1.0,,,True,"Based on the provided passages, the total number of credits for each semester can be calculated as follows:
+
+*   **Semester I**: The sum of credits from all courses listed in [1] is 5.5 + 4 + 5 + 3 + 0 + 1 = **18.5**.
+*   **Semester II**: The sum of credits from all courses listed in [2] is 5.5 + 4 + 5 + 3 + 3 + 3 = **23.5**.
+*   **Semester VIII**: The total credits are explicitly stated as **16** in passage [3].
+
+Comparing these values (18.5, 23.5, and 16), the lowest total is 16, which corresponds to Semester VIII.
+
+Answer: The semester with the lowest total number of credits is **Semester VIII**, with a total of **16** credits [3].",15.553,0.157,4.849,2493,59,2433,0.495,False,2073,205
+D18,hard,How do the total credits of Semester IV and Semester V compare?,"Semester IV 20.5, Semester V 22.",26,,Supported,"The total credits for Semester IV are 20.5, while the total credits for Semester V are 22. [1][4] Therefore, Semester V has more credits than Semester IV. [5]",26 26 26 26 19 27 121 25,26 26 19,3/3,True,1.0,1.0,1.0,,,True,"The total credits for Semester IV are 20.5, while the total credits for Semester V are 22 [1][4]. Therefore, Semester V has more credits than Semester IV.",6.867,0.174,5.193,2482,61,2422,0.541,False,2000,41
+D19,hard,"Do students earn more credits from professional electives or from open electives, and how many from each?","Professional 18, open 15.",15 18 19,,Partially supported,"From the document, Professional Elective Courses (PE) are worth 18 credits, while Open Elective Courses (OE) are worth 15 credits. [2][4] Therefore, students earn more credits from professional electives. [3]
+Interpretation: The total number of credits for Professional Elective Courses is 18, and the total number of credits for Open Elective Courses is 15.",19 18 18 19 117 121 125 121,18 19 18,3/3,True,0.667,1.0,1.0,,,True,"From the document, Professional Elective Courses (PE) are worth 18 credits [2], while Open Elective Courses (OE) are worth 15 credits [4]. Therefore, students earn more credits from professional electives.
+
+Interpretation: The total number of credits for Professional Elective Courses is 18, and the total number of credits for Open Elective Courses is 15.",7.745,0.127,4.015,2492,61,2432,0.57,False,1448,85
+D20,hard,"Which basic science courses carry 5.5 credits, and in which semesters are they taught?",Physics-I in Semester I and Chemistry-I in Semester II.,17 25,,Supported,"The Basic Science (BS) courses carrying 5.5 credits are Physics-I and Chemistry-I. [1] They are both taught in Semester I and Semester II, respectively. [1]
+The course has 23 credits. [1]
+The course has 5.5 credits. [1]
+The course is taught in Semester I. [1]
+The course is taught in Semester II. [1]",17 17 25 25 53 15 17 18,17,1/1,True,1.0,1.0,1.0,,,True,"Based on the provided passages, the Basic Science (BS) courses carrying 5.5 credits are Physics-I [1] and Chemistry-I [1]. They are both taught in Semester I [1] and Semester II [1], respectively.
+
+The course has 23 credits [1].
+The course has 5.5 credits [1].
+The course is taught in Semester I [1].
+The course is taught in Semester II [1].",8.728,0.117,4.972,2463,61,2402,0.633,False,2211,95
+D21,hard,Compare Operating Systems and Computer Networks by credits and by weekly practical hours.,Both 4 credits and 2 practical hours.,18 27 114 116,,Partially supported,"Operating Systems has 4 credits and 5 weekly practical hours. [2][1] Computer Networks has 4 credits and 5 weekly practical hours. [1]
+Not stated: The specific number of weekly practical hours for Operating Systems is not explicitly listed in the provided text, only the total weekly hours (3) are mentioned.",27 114 18 115 116 116 25 115,114 27,2/2,True,1.0,1.0,1.0,,,True,"Operating Systems has 4 credits [2] and 5 weekly practical hours [1]. Computer Networks has 4 credits [1] and 5 weekly practical hours [1].
+
+Not stated: The specific number of weekly practical hours for Operating Systems is not explicitly listed in the provided text, only the total weekly hours (3) are mentioned.",6.536,0.118,3.874,2481,61,2420,0.526,False,1996,71
+D22,hard,How many hours do the Literature module and the Creative Practices module of the induction program get?,30 and 49 hours.,151,,Supported,The Literature module gets 30 hours. [1] The Creative Practices module gets 49 hours. [1],151 151 20 151 150 152 149 20,151,1/1,True,1.0,1.0,1.0,,,True,The Literature module gets 30 hours [1]. The Creative Practices module gets 49 hours [1].,4.151,0.095,3.432,2507,61,2446,0.649,False,1727,24
+D23,hard,"Which audit courses are there, and in which semester is each one taught?","Sports and Yoga (I), Environmental Science (IV), Indian Constitution (V).",20,,Not found,I could not find this in the document.,20 26 26 25 26 26 27 25,,0/0,True,1.0,0.0,0.0,,,True,"The only audit course mentioned is Sports and Yoga (AU101), which is taught in Semester I. There is no mention of any other audit courses or their specific semesters [1].
+
+Not stated: The document does not provide information on the number of credits for these courses, nor does it specify if they are mandatory or non-credit courses beyond stating they are ""mandatory non-credit courses"" [1].",7.534,0.087,4.239,2505,61,2444,0.605,False,2108,86
+D24,hard,Is the Design Thinking course placed in the same semester throughout the document?,"No: the course list says Semester II, the semester table says Semester I.",16 25,,Partially supported,"The Design Thinking course is not placed in the same semester throughout the document. It appears to be a core course for Semester I (specifically mentioned in passages,, and ), while other courses like Programming with Large datasets, IoT and Embedded Computing, Applied AI, Entrepreneurship and Startups, and Indian Constitution are listed under Semester V (passage ). [1][2][3][7] Additionally, there is no mention of a specific semester for the course titled ""Engineering Graphics & Design"" in passage, which might imply it belongs to a different semester or context.
+Not stated: The document does not explicitly state the semester for the course titled ""Engineering Graphics & Design"".",49 49 50 49 50 25 26 7,49 49 50 26,4/4,True,0.5,0.5,0.5,,,True,"The Design Thinking course is not placed in the same semester throughout the document. It appears to be a core course for Semester I (specifically mentioned in passages [1], [2], and [3]), while other courses like Programming with Large datasets, IoT and Embedded Computing, Applied AI, Entrepreneurship and Startups, and Indian Constitution are listed under Semester V (passage [7]). Additionally, there is no mention of a specific semester for the course titled ""Engineering Graphics & Design"" in passage [6], which might imply it belongs to a different semester or context.
+
+Not stated: The document does not explicitly state the semester for the course titled ""Engineering Graphics & Design"".",11.859,0.107,5.28,2504,60,2443,0.62,False,1814,138
+D25,hard,How do the weekly practical hours of Programming for Problem Solving and Applied Digital Logic Design differ?,4 hours and 2 hours.,17 25,,Not found,I could not find this in the document.,79 78 78 77 78 25 25 78,,0/0,True,0.5,0.0,0.0,,,True,"The document does not contain information regarding ""Programming for Problem Solving"" or its specific weekly practical hours; it only mentions that there are normally no defined lab hours for practice problems [1]. However, the course **Applied Digital Logic Design** (ES201) has a total of 2 practical hours per week [4], with specific labs including familiarity with synthesis tools and FPGA boards [3] and implementation of arithmetic circuits [2].
+
+Not stated: ""Programming for Problem Solving""",8.841,0.158,4.775,2484,62,2422,0.567,False,1856,101

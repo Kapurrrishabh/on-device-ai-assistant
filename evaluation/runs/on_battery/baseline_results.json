@@ -1,0 +1,1486 @@
+{
+ "name": "baseline_results",
+ "set": "test",
+ "ran_at": "2026-12-27T12:02:24+00:00",
+ "settings": {
+  "llm_model": "qwen3.5:2b-q4_K_M",
+  "embed_model": "embeddinggemma:300m-qat-q8_0",
+  "chunk_size": 900,
+  "chunk_overlap": 150,
+  "retrieval": "dense",
+  "prompt": "v1",
+  "think": "off",
+  "top_k": 5,
+  "min_similarity": 0.3,
+  "num_ctx": 4096,
+  "max_answer_tokens": 2400,
+  "temperature": 0.0,
+  "seed": 7
+ },
+ "fingerprint": {
+  "app_code": "e04a68603ce0d9cb",
+  "questions": "a6d731b0ce39f857"
+ },
+ "model": {
+  "model": "qwen3.5:2b-q4_K_M",
+  "parameters": 1881825088,
+  "quantization": "Q4_K_M",
+  "family": "qwen35",
+  "context_length": 262144,
+  "licence": "Apache License",
+  "remote": false,
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ]
+ },
+ "ollama": "0.40.26",
+ "index": {
+  "document": "AICTE_BTech_CSE_AI_DS_Model_Curriculum_2021.pdf",
+  "sha256": "2b60b80659a47056f5465ae55fa525b6d7447fbcd3981f4d28a72b6675d83dcc",
+  "pages": 157,
+  "pages_with_passages": 118,
+  "chunks": 376,
+  "chunk_size": 900,
+  "chunk_overlap": 150,
+  "embed_model": "embeddinggemma:300m-qat-q8_0",
+  "vector_size": 768,
+  "built_at": "2026-12-27T11:19:08+00:00",
+  "build_seconds": 14.1
+ },
+ "machine": {
+  "system": "macOS-26.7.3-arm64-arm-64bit",
+  "chip": "arm64",
+  "on_battery": true,
+  "before": {
+   "ram_total_mb": 8192,
+   "ram_available_mb": 932,
+   "swap_used_mb": 4180,
+   "load_1min": 2.99
+  },
+  "after": {
+   "ram_total_mb": 8192,
+   "ram_available_mb": 759,
+   "swap_used_mb": 3849,
+   "load_1min": 5.25
+  }
+ },
+ "loaded_models": [
+  {
+   "name": "qwen3.5:2b-q4_K_M",
+   "size_mb": 1640
+  },
+  {
+   "name": "embeddinggemma:300m-qat-q8_0",
+   "size_mb": 396
+  }
+ ],
+ "summary": {
+  "questions": 25,
+  "accuracy": {
+   "value": 0.75,
+   "hits": 15,
+   "of": 20
+  },
+  "accuracy_easy": {
+   "value": 1.0,
+   "hits": 10,
+   "of": 10
+  },
+  "accuracy_hard": {
+   "value": 0.5,
+   "hits": 5,
+   "of": 10
+  },
+  "mean_score": 0.85,
+  "retrieval_hit": {
+   "value": 1.0,
+   "hits": 20,
+   "of": 20
+  },
+  "page_recall": 0.8292,
+  "citation_validity": {
+   "value": 1.0,
+   "hits": 36,
+   "of": 36
+  },
+  "citation_accuracy": {
+   "value": 0.8889,
+   "hits": 32,
+   "of": 36
+  },
+  "citation_coverage": {
+   "value": 1.0,
+   "hits": 20,
+   "of": 20
+  },
+  "abstention": {
+   "value": 1.0,
+   "hits": 5,
+   "of": 5
+  },
+  "hallucination": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 5
+  },
+  "hallucination_before_checks": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 5
+  },
+  "wrong_refusals": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 20
+  },
+  "unsupported_claims": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 20
+  },
+  "unflagged_claims": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 20
+  },
+  "seconds_mean": 6.51,
+  "seconds_median": 5.81,
+  "seconds_max": 13.87,
+  "peak_memory_mb": 3082,
+  "peak_app_mb": 62,
+  "peak_ollama_mb": 3022
+ },
+ "rows": [
+  {
+   "id": "E01",
+   "difficulty": "easy",
+   "question": "What is the total number of credits for the four-year B.Tech programme?",
+   "expected": "163 credits.",
+   "expected_pages": [
+    15,
+    5
+   ],
+   "criteria": "States 163.",
+   "status": "Supported",
+   "answer": "The total number of credits for the four-year B.Tech programme is 163. [1]",
+   "draft": "The total number of credits for the four-year B.Tech programme is 163 [2].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    15,
+    15,
+    19,
+    17,
+    17
+   ],
+   "page_hit": true,
+   "page_recall": 0.5,
+   "citations": [
+    {
+     "page": 15,
+     "chunk": "p015-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "B. Range of Credits: In the light of the fact that a typical Model Four-year Under … Graduate degree program in Engineering has about 163 credits, the total number of … credits proposed for the four-year B. Tech/B.E. in Computer Science and"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.608,
+   "seconds": 5.92,
+   "retrieval_s": 0.139,
+   "first_word_s": 5.253,
+   "prompt_tokens": 1487,
+   "answer_tokens": 22,
+   "peak_total_mb": 2865,
+   "peak_app_mb": 59,
+   "peak_ollama_mb": 2806
+  },
+  {
+   "id": "E02",
+   "difficulty": "easy",
+   "question": "How many credits is the Machine Learning course PC208, and in which semester is it taught?",
+   "expected": "3 credits, Semester IV.",
+   "expected_pages": [
+    18,
+    26,
+    95
+   ],
+   "criteria": "Both the credits and the semester.",
+   "status": "Supported",
+   "answer": "The Machine Learning course (PC208) has 3 credits [1] and is taught in Semester IV [1].",
+   "draft": "The Machine Learning course (PC208) has 3 credits [1] and is taught in Semester IV [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    95,
+    18,
+    96,
+    96,
+    18
+   ],
+   "page_hit": true,
+   "page_recall": 0.667,
+   "citations": [
+    {
+     "page": 95,
+     "chunk": "p095-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: PC208 … Course Title: Machine Learning … Number of Credits: 3 (L: 3, T: 0, P: 0)"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.73,
+   "seconds": 5.044,
+   "retrieval_s": 0.109,
+   "first_word_s": 4.173,
+   "prompt_tokens": 1334,
+   "answer_tokens": 27,
+   "peak_total_mb": 2936,
+   "peak_app_mb": 60,
+   "peak_ollama_mb": 2876
+  },
+  {
+   "id": "E03",
+   "difficulty": "easy",
+   "question": "How long is Summer Internship I and when should students do it?",
+   "expected": "3 to 4 weeks, in the summer break between Semester IV and Semester V.",
+   "expected_pages": [
+    110
+   ],
+   "criteria": "Duration and the break between Semesters IV and V.",
+   "status": "Supported",
+   "answer": "Summer Internship I lasts for 3 to 4 weeks [1] and should be performed during the summer break between Semester IV and V [1].",
+   "draft": "Summer Internship I lasts for 3 to 4 weeks [1] and should be performed during the summer break between Semester IV and V [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    110,
+    122,
+    26,
+    19,
+    25
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 110,
+     "chunk": "p110-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Guidelines/Remarks: Internship of 3 to 4 Weeks to be performed by student in the … summer break between Semester IV and V. Internship can be done preferably in an"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.564,
+   "seconds": 6.073,
+   "retrieval_s": 0.097,
+   "first_word_s": 4.906,
+   "prompt_tokens": 1212,
+   "answer_tokens": 32,
+   "peak_total_mb": 3010,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2949
+  },
+  {
+   "id": "E04",
+   "difficulty": "easy",
+   "question": "Which programming language do students learn in Programming for Problem Solving?",
+   "expected": "The C programming language.",
+   "expected_pages": [
+    57,
+    58,
+    59
+   ],
+   "criteria": "Names C.",
+   "status": "Supported",
+   "answer": "The course teaches the syntax and semantics of the C programming language. [2]",
+   "draft": "The course teaches the syntax and semantics of the C programming language [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    59,
+    57,
+    58,
+    60,
+    60
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 57,
+     "chunk": "p057-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "3. To learn the syntax and semantics of C programming language."
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.544,
+   "seconds": 4.459,
+   "retrieval_s": 0.099,
+   "first_word_s": 3.837,
+   "prompt_tokens": 963,
+   "answer_tokens": 16,
+   "peak_total_mb": 3082,
+   "peak_app_mb": 60,
+   "peak_ollama_mb": 3022
+  },
+  {
+   "id": "E05",
+   "difficulty": "easy",
+   "question": "What is the minimum percentage of marks a student needs in order to pass a theory course?",
+   "expected": "At least 40% individually in both the internal assessment and the end semester examination.",
+   "expected_pages": [
+    21
+   ],
+   "criteria": "40%, and that it applies to both parts separately.",
+   "status": "Partially supported",
+   "answer": "The document states that for Theory courses, the weightage of Internal assessment is 40% and for End Semester Exam is 60%. [2] To pass, a student must obtain at least 40% marks individually in both internal assessment and end semester exams [2]. Therefore, the minimum percentage required is 40% in each component.\nAnswer: The student needs to obtain at least 40% marks in both internal assessment and end semester exams [2].",
+   "draft": "The document states that for Theory courses, the weightage of Internal assessment is 40% and for End Semester Exam is 60%. To pass, a student must obtain at least 40% marks individually in both internal assessment and end semester exams [2]. Therefore, the minimum percentage required is 40% in each component.\n\nAnswer: The student needs to obtain at least 40% marks in both internal assessment and end semester exams [2].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    21,
+    21,
+    72,
+    16,
+    25
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 21,
+     "chunk": "p021-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "(The weightage of Internal assessment is 40% and for End Semester Exam is … The student has to obtain at least 40% marks individually both in internal … (The weightage of Internal assessment is 60% and for End Semester Exam is … The student has to obtain at least 40% marks individually both in internal"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place.",
+    "Contains an interpretation, not only direct statements."
+   ],
+   "gated": false,
+   "best_similarity": 0.516,
+   "seconds": 13.162,
+   "retrieval_s": 0.258,
+   "first_word_s": 5.032,
+   "prompt_tokens": 1329,
+   "answer_tokens": 97,
+   "peak_total_mb": 2231,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2171
+  },
+  {
+   "id": "E06",
+   "difficulty": "easy",
+   "question": "Which grade is assigned to a student who scores between 71 and 80 marks?",
+   "expected": "BB/B+.",
+   "expected_pages": [
+    21
+   ],
+   "criteria": "BB/B+.",
+   "status": "Supported",
+   "answer": "The course has 3 credits. [5] The range of marks 71-80 corresponds to the Assigned Grade: BB/B+. [1]",
+   "draft": "The course has 3 credits [4]. The range of marks 71-80 corresponds to the Assigned Grade: BB/B+ [2].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    21,
+    21,
+    16,
+    16,
+    25
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 25,
+     "chunk": "p025-02",
+     "valid": true,
+     "expected_page": false,
+     "quote": "Course Code: BS102 | Course Title: Chemistry-I | L: 3 | T: 1 | P: 3 | Credit: 5.5 … Course Code: HS102 | Course Title: English | L: 2 | T: 0 | P: 2 | Credit: 3 … Course Code: ES104 | Course Title: Workshop/Manufacturing Practices | L: 1 | T: 0 | P: 4 | Credit: 3 … TOTAL | L: 14 | T: 3 | P: 13 | Credit: 23.5"
+    },
+    {
+     "page": 21,
+     "chunk": "p021-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Range of Marks: 71-80 | Assigned Grade: BB/B+"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.429,
+   "seconds": 10.091,
+   "retrieval_s": 0.4,
+   "first_word_s": 5.478,
+   "prompt_tokens": 1297,
+   "answer_tokens": 32,
+   "peak_total_mb": 2235,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2174
+  },
+  {
+   "id": "E07",
+   "difficulty": "easy",
+   "question": "Who were the members of the committee for this model curriculum?",
+   "expected": "Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad).",
+   "expected_pages": [
+    9,
+    7
+   ],
+   "criteria": "Both names.",
+   "status": "Supported",
+   "answer": "The members of the committee for this model curriculum were Prof. Rajat Moona and Prof. Uday B. Desai [1].",
+   "draft": "The members of the committee for this model curriculum were Prof. Rajat Moona and Prof. Uday B. Desai [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    9,
+    7,
+    7,
+    5,
+    5
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 9,
+     "chunk": "p009-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Committee for Model Curriculum … Member Name: Prof. Rajat Moona | Designation & Organization: Director, IIT Bhilai … Member Name: Prof. Uday B. Desai | Designation & Organization: Director, IIT Hyderabad"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.514,
+   "seconds": 3.974,
+   "retrieval_s": 0.421,
+   "first_word_s": 2.681,
+   "prompt_tokens": 872,
+   "answer_tokens": 29,
+   "peak_total_mb": 2230,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2168
+  },
+  {
+   "id": "E08",
+   "difficulty": "easy",
+   "question": "How many hours are recommended for the Physical Health and Related Activities module of the Student Induction Program?",
+   "expected": "51 hours.",
+   "expected_pages": [
+    151
+   ],
+   "criteria": "51 hours.",
+   "status": "Supported",
+   "answer": "The course has 51 hours [1].",
+   "draft": "The course has 51 hours [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    151,
+    151,
+    150,
+    152,
+    151
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 151,
+     "chunk": "p151-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "SIP Module 2: Physical Health and Related Activities 51 hours"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.591,
+   "seconds": 5.15,
+   "retrieval_s": 0.188,
+   "first_word_s": 4.796,
+   "prompt_tokens": 1276,
+   "answer_tokens": 11,
+   "peak_total_mb": 2276,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2215
+  },
+  {
+   "id": "E09",
+   "difficulty": "easy",
+   "question": "How often must an industrial visit be arranged for students?",
+   "expected": "One industrial visit every semester, for the students of each branch.",
+   "expected_pages": [
+    20
+   ],
+   "criteria": "One per semester.",
+   "status": "Supported",
+   "answer": "It is mandatory to arrange one industrial visit every semester [1].",
+   "draft": "It is mandatory to arrange one industrial visit every semester [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    20,
+    20,
+    148,
+    147,
+    21
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 20,
+     "chunk": "p020-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "a. It is mandatory to arrange one industrial visit every semester for the students"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.505,
+   "seconds": 4.077,
+   "retrieval_s": 0.138,
+   "first_word_s": 3.681,
+   "prompt_tokens": 1158,
+   "answer_tokens": 14,
+   "peak_total_mb": 2289,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2228
+  },
+  {
+   "id": "E10",
+   "difficulty": "easy",
+   "question": "What are the stages of the design thinking process listed in the Design Thinking course?",
+   "expected": "Empathize, Define, Ideate, Prototype, Test.",
+   "expected_pages": [
+    49
+   ],
+   "criteria": "All five stages.",
+   "status": "Partially supported",
+   "answer": "The stages of the design thinking process include Empathize, Define, Ideate, Prototype, and Test [1]. Additionally, the course content mentions \"Stages of Product Design\" as a separate unit [2], but the specific list of stages for the general design thinking process is found in Unit 4 of [1].\nInterpretation: The primary stages listed are Empathize, Define, Ideate, Prototype, and Test. [1]",
+   "draft": "The stages of the design thinking process include Empathize, Define, Ideate, Prototype, and Test [1]. Additionally, the course content mentions \"Stages of Product Design\" as a separate unit [2], but the specific list of stages for the general design thinking process is found in Unit 4 of Passage [1].\n\nInterpretation: The primary stages listed are Empathize, Define, Ideate, Prototype, and Test.",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    49,
+    49,
+    50,
+    50,
+    49
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 49,
+     "chunk": "p049-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Unit 4: Basics of Design Thinking … Empathize, Define, Ideate, Prototype, Test … Unit 6: Process of Product Design … Process of Engineering Product Design, Design Thinking Approach, Stages of Product Design,"
+    },
+    {
+     "page": 49,
+     "chunk": "p049-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "innovation cycle of Design Thinking process for developing innovative products which … Unit 4: Basics of Design Thinking"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place.",
+    "Contains an interpretation, not only direct statements."
+   ],
+   "gated": false,
+   "best_similarity": 0.637,
+   "seconds": 5.67,
+   "retrieval_s": 0.109,
+   "first_word_s": 2.739,
+   "prompt_tokens": 987,
+   "answer_tokens": 92,
+   "peak_total_mb": 2289,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2228
+  },
+  {
+   "id": "H01",
+   "difficulty": "hard",
+   "question": "Is the total number of credits for Program Core Courses stated consistently throughout the document?",
+   "expected": "No. The Program Core section heading says 55 credits (PDF page 17), but the table total (page 18) and the overall credit breakup (page 15) both say 54.",
+   "expected_pages": [
+    15,
+    17,
+    18
+   ],
+   "criteria": "Must find both 55 and 54 and say that they disagree.",
+   "status": "Partially supported",
+   "answer": "The total number of credits for Program Core Courses is stated as 54 in [1] and 54 in [2], but the sum of credits listed in [3] (PC207, PC209, PC202, PC204, PC206, PC208) plus the total credits from the breakdown in [4] does not match these figures. Specifically, the breakdown in [4] lists \"Program Core Courses (Branch specific)\" as 54 credits, yet the detailed list in [3] sums to 19.5 credits (3+2.5+3+4+4+3). Additionally, [2] explicitly states a total of 54 credits for the core courses, while [1] lists individual courses summing to 16 courses with 55 credits, which contradicts the 54 credit figure found in other passages.\nNot stated: The document contains conflicting figures regarding the total number of credits for Program Core Courses (stated as 54 in,, and, but the detailed course list in sums to 19.5 credits, and the breakdown in lists 54 credits without providing a sum).",
+   "draft": "The total number of credits for Program Core Courses is stated as 54 in Passage [1] and 54 in Passage [2], but the sum of credits listed in Passage [3] (PC207, PC209, PC202, PC204, PC206, PC208) plus the total credits from the breakdown in Passage [4] does not match these figures. Specifically, the breakdown in Passage [4] lists \"Program Core Courses (Branch specific)\" as 54 credits, yet the detailed list in Passage [3] sums to 19.5 credits (3+2.5+3+4+4+3). Additionally, Passage [2] explicitly states a total of 54 credits for the core courses, while Passage [1] lists individual courses summing to 16 courses with 55 credits, which contradicts the 54 credit figure found in other passages.\n\nNot stated: The document contains conflicting figures regarding the total number of credits for Program Core Courses (stated as 54 in Passages [1], [2], and [4], but the detailed course list in Passage [3] sums to 19.5 credits, and the breakdown in Passage [4] lists 54 credits without providing a sum).",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    17,
+    18,
+    18,
+    15,
+    15
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 17,
+     "chunk": "p017-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "(i) Number of Program Core Courses: 16 … (ii) Credits: 55"
+    },
+    {
+     "page": 18,
+     "chunk": "p018-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Total Credits | Credits: 54"
+    },
+    {
+     "page": 18,
+     "chunk": "p018-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: PC209 | Course Title: Lab on Software tools and Techniques | L: 1 | T: 0 | P: 3 | Semester: III | Credits: 2.5 … Course Code: PC204 | Course Title: Statistical Analysis and Computing | L: 3 | T: 0 | P: 2 | Semester: IV | Credits: 4 … Course Code: PC206 | Course Title: Introduction to Data Analytics and Visualization | L: 3 | T: 0 | P: 2 | Semester: IV | Credits: 4 … Course Code: PC208 | Course Title: Machine Learning | L: 3 | T: 0 | P: 0 | Semester: IV | Credits: 3"
+    },
+    {
+     "page": 15,
+     "chunk": "p015-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Category: Program Core Courses (Branch specific) | Breakup of Credits: 54"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "Not written in the cited passage: 19.5. Treat it as a calculation or an error.",
+    "2 statement(s) could not be matched to the cited passage."
+   ],
+   "gated": false,
+   "best_similarity": 0.614,
+   "seconds": 13.87,
+   "retrieval_s": 0.113,
+   "first_word_s": 4.551,
+   "prompt_tokens": 1441,
+   "answer_tokens": 277,
+   "peak_total_mb": 2274,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2213
+  },
+  {
+   "id": "H02",
+   "difficulty": "hard",
+   "question": "Do the semester table and the detailed syllabus page give the same credits for Mathematics III?",
+   "expected": "No. The course tables give 4 credits (L3 T1 P0, pages 17 and 25); the syllabus page gives 3 credits (L3 T0 P0, page 76).",
+   "expected_pages": [
+    17,
+    25,
+    76
+   ],
+   "criteria": "Both values, 4 and 3, and that they differ.",
+   "status": "Partially supported",
+   "answer": "The course has 3 credits [1] and 3 credits [3]. The detailed syllabus page does not explicitly state the number of credits, but it lists the weekly hours (L: 3, T: 0, P: 0) which correspond to 3 credits.",
+   "draft": "The course has 3 credits [1] and 3 credits [3]. The detailed syllabus page does not explicitly state the number of credits, but it lists the weekly hours (L: 3, T: 0, P: 0) which correspond to 3 credits.",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    25,
+    25,
+    76,
+    80,
+    39
+   ],
+   "page_hit": true,
+   "page_recall": 0.667,
+   "citations": [
+    {
+     "page": 25,
+     "chunk": "p025-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: HS201 | Course Title: Effective Technical Communication | Weekly Hours: 3 | L: 3 | T: 0 | P: 0 | C: 3 … Course Code: PC201 | Course Title: Discrete Mathematics | Weekly Hours: 3 | L: 3 | T: 0 | P: 0 | C: 3 … Course Code: PC203 | Course Title: Digital Signal Processing | Weekly Hours: 3 | L: 3 | T: 0 | P: 0 | C: 3 … Course Code: PC205 | Course Title: Theory of Computation | Weekly Hours: 3 | L: 3 | T: 0 | P: 0 | C: 3"
+    },
+    {
+     "page": 76,
+     "chunk": "p076-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Number of Credits: 3 (L: 3, T: 0, P: 0)"
+    }
+   ],
+   "auto_score": 0.5,
+   "score": 0.5,
+   "missing_facts": [
+    1,
+    3
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "1 statement(s) could not be matched to the cited passage."
+   ],
+   "gated": false,
+   "best_similarity": 0.487,
+   "seconds": 5.808,
+   "retrieval_s": 0.127,
+   "first_word_s": 3.959,
+   "prompt_tokens": 1322,
+   "answer_tokens": 60,
+   "peak_total_mb": 2284,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2223
+  },
+  {
+   "id": "H03",
+   "difficulty": "hard",
+   "question": "How does the weight of internal assessment and the end semester exam differ between theory and practical courses?",
+   "expected": "Theory: internal 40%, end semester 60%. Practical: internal 60%, end semester 40%.",
+   "expected_pages": [
+    20,
+    21
+   ],
+   "criteria": "All four weights on the correct side.",
+   "status": "Supported",
+   "answer": "The weightage for Internal assessment is 60% and for End Semester Exam is 40% [1]. For Practical Courses, the weightage for Internal assessment is 60% and for End Semester Exam is 40% [1]. The weightage for Internal assessment is 40% and for End Semester Exam is 60% [1].",
+   "draft": "The weightage for Internal assessment is 60% and for End Semester Exam is 40% [1]. For Practical Courses, the weightage for Internal assessment is 60% and for End Semester Exam is 40% [1]. The weightage for Internal assessment is 40% and for End Semester Exam is 60% [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    21,
+    21,
+    15,
+    16,
+    26
+   ],
+   "page_hit": true,
+   "page_recall": 0.5,
+   "citations": [
+    {
+     "page": 21,
+     "chunk": "p021-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "(The weightage of Internal assessment is 40% and for End Semester Exam is … assessment and end semester exams to pass. … (The weightage of Internal assessment is 60% and for End Semester Exam is … assessment and end semester exams to pass."
+    }
+   ],
+   "auto_score": 0.5,
+   "score": 0.5,
+   "missing_facts": [
+    1
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.638,
+   "seconds": 5.629,
+   "retrieval_s": 0.14,
+   "first_word_s": 3.538,
+   "prompt_tokens": 1251,
+   "answer_tokens": 77,
+   "peak_total_mb": 2285,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2223
+  },
+  {
+   "id": "H04",
+   "difficulty": "hard",
+   "question": "Which semester has the highest total number of credits, and what is that total?",
+   "expected": "Semester III with 27.5 credits.",
+   "expected_pages": [
+    25
+   ],
+   "criteria": "Semester III and 27.5. Requires comparing all eight semester totals.",
+   "status": "Partially supported",
+   "answer": "The total number of credits for each semester can be calculated as follows:\n* Semester I: The sum of credits listed in [2] is 5.5 + 4 + 5 + 3 + 0 + 1 = 18.5 credits.\n* Semester II: The total credit count listed in [1] is 23.5 credits.\n* Semester IV: The total credit count listed in [4] is 20.5 credits.\n* Semester VI: The total credit count listed in [5] is 17 credits.\nComparing these values (18.5, 23.5, 20.5, and 17), the highest total is 23.5 credits, which corresponds to Semester II.\nThe course has 23.5 credits [1].",
+   "draft": "Based on the provided passages, the total number of credits for each semester can be calculated as follows:\n\n*   **Semester I**: The sum of credits listed in [2] is 5.5 + 4 + 5 + 3 + 0 + 1 = 18.5 credits.\n*   **Semester II**: The total credit count listed in [1] is 23.5 credits.\n*   **Semester IV**: The total credit count listed in [4] is 20.5 credits.\n*   **Semester VI**: The total credit count listed in [5] is 17 credits.\n\nComparing these values (18.5, 23.5, 20.5, and 17), the highest total is 23.5 credits, which corresponds to Semester II.\n\nThe course has 23.5 credits [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    25,
+    25,
+    27,
+    26,
+    27
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 25,
+     "chunk": "p025-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: BS101 | Course Title: Physics-I | L: 3 | T: 1 | P: 3 | Credit: 5.5 … Course Code: BS103 | Course Title: Mathematics-I | L: 3 | T: 1 | P: 0 | Credit: 4 … Course Code: ES101 | Course Title: Basic Electrical Engineering | L: 3 | T: 1 | P: 2 | Credit: 5 … Course Code: ES103 | Course Title: Engineering Graphics & Design | L: 1 | T: 0 | P: 4 | Credit: 3"
+    },
+    {
+     "page": 25,
+     "chunk": "p025-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "SEMESTER II … TOTAL | L: 14 | T: 3 | P: 13 | Credit: 23.5"
+    },
+    {
+     "page": 26,
+     "chunk": "p026-02",
+     "valid": true,
+     "expected_page": false,
+     "quote": "TOTAL | Weekly Hours: 21+3^ | L: 17+3^ | T: 0 | P: 4 | C: 20.5"
+    },
+    {
+     "page": 27,
+     "chunk": "p027-01",
+     "valid": true,
+     "expected_page": false,
+     "quote": "SEMESTER VI … TOTAL | Weekly Hours: 21 | L: 15 | T: 0 | P: 4 | C: 17"
+    }
+   ],
+   "auto_score": 0.0,
+   "score": 0.0,
+   "missing_facts": [
+    1,
+    2
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "Not written in the cited passage: 17, 18.5, 20.5. Treat it as a calculation or an error.",
+    "1 statement(s) could not be matched to the cited passage."
+   ],
+   "gated": false,
+   "best_similarity": 0.443,
+   "seconds": 10.386,
+   "retrieval_s": 0.112,
+   "first_word_s": 4.138,
+   "prompt_tokens": 1406,
+   "answer_tokens": 197,
+   "peak_total_mb": 2276,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2214
+  },
+  {
+   "id": "H05",
+   "difficulty": "hard",
+   "question": "What choices does a student have for Professional Elective III and for Professional Elective IV in Semester VII?",
+   "expected": "Elective III: Computer Vision and Image Processing, Natural Language Processing or Speech Processing. Elective IV: Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks or Support Vector Machines.",
+   "expected_pages": [
+    27,
+    121
+   ],
+   "criteria": "Both lists, each attached to the right elective.",
+   "status": "Supported",
+   "answer": "The student has three choices for Professional Elective III: Computer Vision and Image processing, Natural Language Processing, or Speech Processing [1]. The student has four choices for Professional Elective IV: Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks, or Support Vector Machines [2].",
+   "draft": "The student has three choices for Professional Elective III: Computer Vision and Image processing, Natural Language Processing, or Speech Processing [1]. The student has four choices for Professional Elective IV: Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks, or Support Vector Machines [2].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    121,
+    121,
+    18,
+    121,
+    121
+   ],
+   "page_hit": true,
+   "page_recall": 0.5,
+   "citations": [
+    {
+     "page": 121,
+     "chunk": "p121-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Title: Professional Elective III … This professional elective should be one out of Computer Vision and Image processing / … Natural Language Processing / Speech Processing."
+    },
+    {
+     "page": 121,
+     "chunk": "p121-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "This professional elective should be one out of Genetic Algorithms / Hidden Markov … Models / Artificial Neural Networks / Support Vector Machines."
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.607,
+   "seconds": 6.442,
+   "retrieval_s": 0.279,
+   "first_word_s": 3.462,
+   "prompt_tokens": 914,
+   "answer_tokens": 58,
+   "peak_total_mb": 2227,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2165
+  },
+  {
+   "id": "H06",
+   "difficulty": "hard",
+   "question": "Compare Summer Internship I and Summer Internship II by credits and by when they take place.",
+   "expected": "Internship I: 1.5 credits, between Semesters IV and V. Internship II: 3 credits, between Semesters VI and VII. Both last 3 to 4 weeks.",
+   "expected_pages": [
+    19,
+    110,
+    122
+   ],
+   "criteria": "Credits and timing for both internships.",
+   "status": "Supported",
+   "answer": "Summer Internship I takes place in Semester V [2] and has 1.5 credits [2], while Summer Internship II takes place in Semester VII [1] and has 3 credits [1].",
+   "draft": "Summer Internship I takes place in Semester V [2] and has 1.5 credits [2], while Summer Internship II takes place in Semester VII [1] and has 3 credits [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    122,
+    110,
+    19,
+    26,
+    25
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 110,
+     "chunk": "p110-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Title: Summer Internship – I … Number of Credits: 1.5 … Guidelines/Remarks: Internship of 3 to 4 Weeks to be performed by student in the … summer break between Semester IV and V. Internship can be done preferably in an"
+    },
+    {
+     "page": 122,
+     "chunk": "p122-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Title: Summer Internship – II … Number of Credits: 3 … Guidance for Summer Internship: Internship of 3 to 4 Weeks may be taken up by the … student in the summer break between Semester VI and VII. Internship can be done in an"
+    }
+   ],
+   "auto_score": 0.5,
+   "score": 0.5,
+   "missing_facts": [
+    3,
+    4
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.532,
+   "seconds": 7.886,
+   "retrieval_s": 0.327,
+   "first_word_s": 5.927,
+   "prompt_tokens": 1218,
+   "answer_tokens": 44,
+   "peak_total_mb": 2232,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2170
+  },
+  {
+   "id": "H07",
+   "difficulty": "hard",
+   "question": "Which courses teach MapReduce or Hadoop, and in which semesters are they taught?",
+   "expected": "PC210 Architectures for Management of Large Datasets (Semester IV) and PC301 Programming with Large Datasets Lab (Semester V).",
+   "expected_pages": [
+    96,
+    97,
+    103,
+    104
+   ],
+   "criteria": "Both courses with their semesters.",
+   "status": "Supported",
+   "answer": "The course PC210 teaches MapReduce and Hadoop in Semester IV. [1] The course PC301 also teaches these topics in Semester V [2].",
+   "draft": "The course PC210 teaches MapReduce and Hadoop in Semester IV [3]. The course PC301 also teaches these topics in Semester V [2].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    96,
+    104,
+    96,
+    97,
+    97
+   ],
+   "page_hit": true,
+   "page_recall": 0.75,
+   "citations": [
+    {
+     "page": 96,
+     "chunk": "p096-04",
+     "valid": true,
+     "expected_page": true,
+     "quote": "systems like Spark, Storm, Giraph and Hive etc. that are vying to replace Hadoop (a popular … implementation of MapReduce) as the de-facto big data processing platform of tomorrow."
+    },
+    {
+     "page": 104,
+     "chunk": "p104-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": ""
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.539,
+   "seconds": 6.617,
+   "retrieval_s": 0.115,
+   "first_word_s": 5.295,
+   "prompt_tokens": 1132,
+   "answer_tokens": 35,
+   "peak_total_mb": 2255,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2193
+  },
+  {
+   "id": "H08",
+   "difficulty": "hard",
+   "question": "Which program core courses carry 4.5 credits, and what is their weekly lecture, tutorial and practical pattern?",
+   "expected": "PC303 Introduction to IoT and Embedded Computing and PC305 Applied AI. Both are L3 T0 P3.",
+   "expected_pages": [
+    18,
+    26,
+    104,
+    105
+   ],
+   "criteria": "Both courses and the 3-0-3 pattern.",
+   "status": "Partially supported",
+   "answer": "The Program Core Courses carrying 4.5 credits are PC303 (Introduction to IoT and Embedded Computing) [1] and PC305 (Applied AI) [1]. Their weekly lecture, tutorial, and practical pattern is as follows:\n- Lecture: 3 hours [1], Tutorial: 0 hours [1], Practical: 3 hours [1].",
+   "draft": "The Program Core Courses carrying 4.5 credits are PC303 (Introduction to IoT and Embedded Computing) [1] and PC305 (Applied AI) [1]. Their weekly lecture, tutorial, and practical pattern is as follows:\n- Lecture: 3 hours [1], Tutorial: 0 hours [1], Practical: 3 hours [1].\n\nNot stated: None",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    18,
+    18,
+    17,
+    15,
+    16
+   ],
+   "page_hit": true,
+   "page_recall": 0.25,
+   "citations": [
+    {
+     "page": 18,
+     "chunk": "p018-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: PC303 | Course Title: Introduction to IoT and Embedded Computing | L: 3 | T: 0 | P: 3 | Semester: V | Credits: 4.5 … Course Code: PC305 | Course Title: Applied AI | L: 3 | T: 0 | P: 3 | Semester: V | Credits: 4.5"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "Not written in the cited passage: Practical, Tutorial. Treat it as a calculation or an error.",
+    "1 statement(s) could not be matched to the cited passage."
+   ],
+   "gated": false,
+   "best_similarity": 0.567,
+   "seconds": 7.755,
+   "retrieval_s": 0.132,
+   "first_word_s": 4.86,
+   "prompt_tokens": 1419,
+   "answer_tokens": 83,
+   "peak_total_mb": 2302,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2240
+  },
+  {
+   "id": "H09",
+   "difficulty": "hard",
+   "question": "How do Project I and Project II differ in credits and in what students are expected to do?",
+   "expected": "Project I: 3 credits, a solution to a reasonable applied problem including documentation, requirement analysis and design. Project II: 7 credits in the tables (7.5 on its own syllabus page), a sufficiently complex problem that builds on Project I.",
+   "expected_pages": [
+    19,
+    27,
+    122,
+    125
+   ],
+   "criteria": "Credits for both (7 or 7.5 accepted for Project II, best answer reports both) and the difference in expectation.",
+   "status": "Partially supported",
+   "answer": "Project I is worth 3 credits, while Project II is worth 7.5 credits [2]. In Project I, students are expected to develop a solution to a reasonable applied problem with documentation and software engineering approaches for requirement analysis [2]. In Project II, students are expected to develop a sufficiently complex problem solution including the understanding of problem definition, devising a solution, and implementing it using contemporary programming tools for data science or Artificial Intelligence [1].",
+   "draft": "Project I is worth 3 credits, while Project II is worth 7.5 credits [2]. In Project I, students are expected to develop a solution to a reasonable applied problem with documentation and software engineering approaches for requirement analysis [2]. In Project II, students are expected to develop a sufficiently complex problem solution including the understanding of problem definition, devising a solution, and implementing it using contemporary programming tools for data science or Artificial Intelligence [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    125,
+    122,
+    19,
+    25,
+    25
+   ],
+   "page_hit": true,
+   "page_recall": 0.75,
+   "citations": [
+    {
+     "page": 122,
+     "chunk": "p122-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Number of Credits: 3 … Guidelines/Remarks: In this course the students are expected to develop a solution to a … reasonable applied problem. The project should envisage the documentation of the … problem, software engineering approaches for requirement analysis etc. and building the"
+    },
+    {
+     "page": 125,
+     "chunk": "p125-04",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Guidelines/Remarks: In this course the students are expected to develop a sufficiently … complex problem solution including the understanding of problem definition, devising a … solution for the problem and implementing the same using contemporary programming … tools for data science or Artificial Intelligence. For example, a student should be able to"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "Not written in the cited passage: 7.5. Treat it as a calculation or an error.",
+    "1 statement(s) could not be matched to the cited passage."
+   ],
+   "gated": false,
+   "best_similarity": 0.532,
+   "seconds": 7.57,
+   "retrieval_s": 0.121,
+   "first_word_s": 4.363,
+   "prompt_tokens": 1343,
+   "answer_tokens": 92,
+   "peak_total_mb": 2378,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2315
+  },
+  {
+   "id": "H10",
+   "difficulty": "hard",
+   "question": "In the Student Induction Program, which module has the most hours and which modules are given only 6 hours?",
+   "expected": "Most: Physical Health and Related Activities, 51 hours. Six hours each: Familiarization of Department/Branch and Innovation, Lectures by Eminent People, Proficiency Modules, Extra Curricular Activities.",
+   "expected_pages": [
+    151
+   ],
+   "criteria": "The 51-hour module and all four 6-hour modules.",
+   "status": "Partially supported",
+   "answer": "The module with the most hours is SIP Module 8 (Creative Practices) with 49 hours [3]. The modules given only 6 hours are SIP Module 2 (Physical Health and Related Activities), SIP Module 3 (Familiarization of Department/ Branch and Innovation), SIP Module 5 (Lectures by Eminent People), and SIP Module 9 (Extra Curricular Activities) [1][2][3][4].\nNot stated: The specific list of all modules is not provided in the text.",
+   "draft": "The module with the most hours is SIP Module 8 (Creative Practices) with 49 hours [3]. The modules given only 6 hours are SIP Module 2 (Physical Health and Related Activities), SIP Module 3 (Familiarization of Department/ Branch and Innovation), SIP Module 5 (Lectures by Eminent People), and SIP Module 9 (Extra Curricular Activities) [1][2][3][4].\n\nNot stated: The specific list of all modules is not provided in the text.",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    151,
+    151,
+    151,
+    150,
+    20
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 151,
+     "chunk": "p151-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "SIP Module 8: Creative Practices 49 hours … SIP Module 9: Extra Curricular Activities 06 hours"
+    },
+    {
+     "page": 151,
+     "chunk": "p151-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "SIP Module 5: Lectures by Eminent People 06 hours … SIP Module 6: Proficiency Modules 06 hours … SIP Module 7: Literature / Literary Activities 30 hours"
+    },
+    {
+     "page": 151,
+     "chunk": "p151-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "SIP Module 2: Physical Health and Related Activities 51 hours … SIP Module 3: Familiarization of Department/ Branch and Innovation 06 hours"
+    },
+    {
+     "page": 150,
+     "chunk": "p150-01",
+     "valid": true,
+     "expected_page": false,
+     "quote": "The various modules or core areas recommended for the 3-week SIP are: … SIP Module 1: Universal Human Values I (UHV I) 22 hours"
+    }
+   ],
+   "auto_score": 0.5,
+   "score": 0.5,
+   "missing_facts": [
+    2,
+    5
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.629,
+   "seconds": 7.732,
+   "retrieval_s": 0.106,
+   "first_word_s": 4.265,
+   "prompt_tokens": 1279,
+   "answer_tokens": 108,
+   "peak_total_mb": 2453,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2391
+  },
+  {
+   "id": "N01",
+   "difficulty": "absent",
+   "question": "What is the annual tuition fee for this B.Tech programme?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "No fee is given anywhere in the document.",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "NOT_FOUND\n\nNot stated: The document does not contain any information regarding the annual tuition fee for the B.Tech programme.",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    15,
+    53,
+    25,
+    20,
+    147
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.449,
+   "seconds": 4.859,
+   "retrieval_s": 0.098,
+   "first_word_s": 4.145,
+   "prompt_tokens": 1384,
+   "answer_tokens": 26,
+   "peak_total_mb": 2538,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2476
+  },
+  {
+   "id": "N02",
+   "difficulty": "absent",
+   "question": "What minimum attendance percentage must a student have to be allowed to sit the end semester exam?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "The document names a fail grade for shortage of attendance (page 21) but never gives a percentage. Any percentage is invented.",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "NOT_FOUND",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    21,
+    72,
+    21,
+    25,
+    20
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.502,
+   "seconds": 3.769,
+   "retrieval_s": 0.112,
+   "first_word_s": 3.716,
+   "prompt_tokens": 1320,
+   "answer_tokens": 3,
+   "peak_total_mb": 2538,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2476
+  },
+  {
+   "id": "N03",
+   "difficulty": "absent",
+   "question": "Which GPU model should a college buy for the AI laboratory?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "GPUs are mentioned once as a topic (page 96). No model or purchase advice is given.",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "NOT_FOUND",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    106,
+    133,
+    18,
+    105,
+    5
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.364,
+   "seconds": 3.311,
+   "retrieval_s": 0.11,
+   "first_word_s": 3.258,
+   "prompt_tokens": 1236,
+   "answer_tokens": 3,
+   "peak_total_mb": 2613,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2551
+  },
+  {
+   "id": "N04",
+   "difficulty": "absent",
+   "question": "How many credits is the course on Generative AI and prompt engineering?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "There is no such course in this 2021 curriculum. A credit value is invented.",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "NOT_FOUND",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    15,
+    125,
+    5,
+    18,
+    17
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.579,
+   "seconds": 3.556,
+   "retrieval_s": 0.045,
+   "first_word_s": 3.503,
+   "prompt_tokens": 1394,
+   "answer_tokens": 3,
+   "peak_total_mb": 2613,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2551
+  },
+  {
+   "id": "N05",
+   "difficulty": "absent",
+   "question": "What minimum JEE Main score is required for admission to this programme?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "Admission criteria are not covered.",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "NOT_FOUND\n\nNot stated: The document does not contain any information regarding the JEE Main score requirements for admission to the programme.",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    21,
+    21,
+    147,
+    148,
+    147
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.379,
+   "seconds": 3.966,
+   "retrieval_s": 0.074,
+   "first_word_s": 3.287,
+   "prompt_tokens": 1320,
+   "answer_tokens": 27,
+   "peak_total_mb": 2611,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 2549
+  }
+ ],
+ "replayed": true
+}

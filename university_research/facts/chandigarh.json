@@ -1,0 +1,283 @@
+{
+ "slug": "chandigarh",
+ "name": "Chandigarh University",
+ "city": "Mohali",
+ "state": "Punjab",
+ "website": "https://www.cuchd.in",
+ "naac": {
+  "grade": "A+",
+  "year": 2019,
+  "ev": [
+   "E1",
+   "E2"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.E. (CSE) (Hons.) Artificial Intelligence and Machine Learning",
+   "B.E. (CSE) (Hons.) Data Science",
+   "B.E. (CSE) (Hons.) Internet of Things & Artificial Intelligence",
+   "Bachelor of Engineering (Hons.) Computer Science & Engineering (Artificial Intelligence)",
+   "Bachelor of Engineering (Hons.) (CSE with Artificial Intelligence & Data Science) with SAS",
+   "B.E. CSE Big Data and Analytics",
+   "M.E. Artificial Intelligence (Interdisciplinary Program)",
+   "M.E. CSE Artificial Intelligence and Machine Learning",
+   "M.E. CSE Data Science",
+   "M.E. Robotics & AI (Interdisciplinary Program)",
+   "BCA (Hons./Hons. with Research) - Data Science",
+   "MCA (Data Science)",
+   "MCA - Artificial Intelligence & Machine Learning",
+   "MBA Data Science & AI"
+  ],
+  "other_computing": [
+   "B.E. Computer Science & Engineering",
+   "B.E. Information Technology",
+   "B.E. (CSE) (Hons.) Cyber Security",
+   "B.E. (CSE) (Hons.) Cloud Computing",
+   "B.E. CSE (Computer Science and Business Systems) with TCS",
+   "Bachelor of Computer Applications (BCA)",
+   "Master of Computer Applications (MCA)",
+   "B.Sc (Computer Science)",
+   "M.E. Computer Science & Engineering"
+  ],
+  "ev": [
+   "E3",
+   "E4",
+   "E5"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "IndiaAI Data Lab",
+   "partner": "Intel India",
+   "detail": "AI/data science lab at University Institute of Computing; release dated 2 June 2026.",
+   "ev": [
+    "E6"
+   ]
+  },
+  {
+   "name": "Industry-collaborated Centres of Excellence (35+)",
+   "partner": null,
+   "detail": "University says they cover AI, IoT, robotics and other fields; individual AI centre names not collected.",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "name": "AI Lab, Technology Business Incubator",
+   "partner": "NVIDIA (DGX A100 system)",
+   "detail": "Research facility built around an NVIDIA DGX A100.",
+   "ev": [
+    "E12"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 34261,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' over all UG+PG programme levels (computed from the table), 2023-24",
+  "engineering_ug4_students": 13509,
+  "ev": [
+   "E7",
+   "E8"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 2933,
+  "placed": 2319,
+  "higher_studies": 614,
+  "median_salary_inr": 800000,
+  "basis": "NIRF 2025 Engineering submission",
+  "ev": [
+   "E8"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "IBM",
+   "nature": "collaborated CSE specialisation programmes and IBM software labs",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "partner": "Intel India",
+   "nature": "IndiaAI Data Lab",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "LMS",
+   "detail": "CU-VERSE learning portal (online programmes)",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "category": "ERP",
+   "detail": "CUIMS account portal, used to reach CU-VERSE",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "category": "online_exam",
+   "detail": "Online proctored examinations for online programmes",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "UGC-entitled online degree programmes; online MBA and MCA AICTE approved",
+   "ev": [
+    "E9"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "new_campus_or_expansion",
+   "detail": "Unnao (UP) campus inaugurated July 2025, billed as AI-augmented, 45 AI-enabled courses from 2025-26",
+   "ev": [
+    "E10"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "IBM-collaborated programmes already offered",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "June 2026: IndiaAI Data Lab with Intel India",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "Regulatory or court action against the university from 2024 onwards",
+  "Individual names of AI-specific Centres of Excellence other than the IndiaAI Data Lab",
+  "AI tool in use on campus"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.cuchd.in/chandigarh-university-ranked-naac-a-plus-grade-university/",
+   "title": "Chandigarh University has Been Ranked A+ by NAAC",
+   "publisher": "Chandigarh University",
+   "source_type": "official_university",
+   "supports": "NAAC A+ grade, CGPA 3.28 on 4, first cycle",
+   "anchor": "3.28 on 4 point scale",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.prnewswire.com/in/news-releases/chandigarh-university-gharuan-has-been-ranked-a-by-naac-gets-placed-amongst-the-elite-educational-institutions-of-india-898068889.html",
+   "title": "CU ranked A+ by NAAC (university press release)",
+   "publisher": "PR Newswire",
+   "source_type": "news",
+   "supports": "A+ grade announced in a release dated 16 September 2019",
+   "anchor": "Sept. 16, 2019",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.cuchd.in/ibm/",
+   "title": "IBM CU Collaboration Programs",
+   "publisher": "Chandigarh University",
+   "source_type": "official_university",
+   "supports": "IBM-collaborated CSE programmes and programme menu",
+   "anchor": "CSE In Collaboration With IBM",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.cuchd.in/engineering/",
+   "title": "University Institute of Engineering",
+   "publisher": "Chandigarh University",
+   "source_type": "official_university",
+   "supports": "B.E. AI/ML, Data Science and related programmes; 35+ industry-collaborated Centres of Excellence",
+   "anchor": "35+ Industry-Collaborated Centres of Excellence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.cuchd.in/computing/",
+   "title": "University Institute of Computing (BCA, MCA)",
+   "publisher": "Chandigarh University",
+   "source_type": "official_university",
+   "supports": "BCA and MCA programmes including Data Science",
+   "anchor": "MCA Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.tribuneindia.com/news/business/chandigarh-university-becomes-indias-first-private-university-to-establish-indiaai-data-lab-in-collaboration-with-intel-india/",
+   "title": "CU establishes IndiaAI Data Lab with Intel India (ANI/PR release)",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "IndiaAI Data Lab with Intel India inaugurated, release dated 2 June 2026",
+   "anchor": "IndiaAI Data Lab",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.cuchd.in/nirf/img/nirf-2025-overall.pdf",
+   "title": "NIRF 2025 Overall submission",
+   "publisher": "Chandigarh University",
+   "source_type": "nirf_submission",
+   "supports": "Total student strength by level; sum of Total Students is 34,261",
+   "anchor": "15481",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.cuchd.in/nirf/img/nirf-2025-engineering.pdf",
+   "title": "NIRF 2025 Engineering submission",
+   "publisher": "Chandigarh University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year engineering strength 13,509; 2023-24 graduating cohort placement and salary",
+   "anchor": "13509",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://www.onlinecu.in/faq.php",
+   "title": "CU Online FAQ",
+   "publisher": "Chandigarh University",
+   "source_type": "official_university",
+   "supports": "UGC-entitled online degrees, online proctored exams, CU-VERSE LMS accessed through CUIMS",
+   "anchor": "online proctored examinations will be conducted",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://organiser.org/2025/07/28/304783/bharat/uttar-pradesh-cm-yogi-adityanath-inaugurated-indias-first-ai-augmented-multidisciplinary-university/",
+   "title": "UP CM inaugurates AI-augmented university in Unnao",
+   "publisher": "Organiser",
+   "source_type": "news",
+   "supports": "Unnao campus inaugurated July 2025; 45 AI-enabled courses from 2025-26",
+   "anchor": "45 AI-enabled courses",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://www.cuchd.in/technology-business-incubator/ai-lab.php",
+   "title": "AI Lab at Chandigarh University TBI",
+   "publisher": "Chandigarh University",
+   "source_type": "official_university",
+   "supports": "AI lab of the technology business incubator with an NVIDIA DGX A100 system, listed as a research facility",
+   "anchor": "NVIDIA DGX A100",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

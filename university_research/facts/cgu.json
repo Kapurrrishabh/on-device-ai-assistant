@@ -1,0 +1,278 @@
+{
+ "slug": "cgu",
+ "name": "C.V. Raman Global University",
+ "city": "Bhubaneswar",
+ "state": "Odisha",
+ "website": "https://cgu-odisha.ac.in",
+ "naac": {
+  "grade": "A",
+  "year": null,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech in Computer Sc. Engineering (AI & Machine Learning)",
+   "B.Tech in Computer Sc. Engineering (Data Science)",
+   "B.Tech in Artificial Intelligence and Data Science",
+   "B.Tech in Robotics and Artificial Intelligence",
+   "M.sc CSIT (AIML)"
+  ],
+  "other_computing": [
+   "B.Tech. – Computer Science & Engineering",
+   "B.Tech in Computer Sc. & IT",
+   "B.Tech in Computer Engineering",
+   "B.Tech in Cloud Computing",
+   "BCA - Bachelor of Computer Applications",
+   "M Tech - Computer Science Engineering",
+   "MCA - Master of Computer Applications",
+   "M.Sc - CS & IT (IOT & Cyber Security)",
+   "M.Sc - CS (Cloud Computing)"
+  ],
+  "ev": [
+   "E2",
+   "E3"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "C. V. Raman AI ML CoE",
+   "partner": null,
+   "detail": "Listed Centre of Excellence; its page has placeholder text only",
+   "ev": [
+    "E5",
+    "E6"
+   ]
+  },
+  {
+   "name": "Artificial Intelligence and High-Performance Computing laboratory (CSE department)",
+   "partner": null,
+   "detail": "Departmental lab; B.Tech AI&ML lab list also names an HPC Lab and a Google Lab",
+   "ev": [
+    "E4",
+    "E7"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 5242,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' (UG 4-year 4978 + PG 2-year 264), 2023-24",
+  "engineering_ug4_students": 4978,
+  "ev": [
+   "E8",
+   "E9"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 1158,
+  "placed": 1062,
+  "higher_studies": 88,
+  "median_salary_inr": 645000,
+  "basis": "NIRF 2025 Engineering submission",
+  "ev": [
+   "E9"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "Siemens",
+   "nature": "Centre of Excellence",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "Cisco",
+   "nature": "Centre of Excellence",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "IBM",
+   "nature": "computing department industry partner (curriculum design / academy partner)",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "partner": "NASSCOM",
+   "nature": "computing department industry partner",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "partner": "AWS",
+   "nature": "computing department industry partner",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "partner": "Google",
+   "nature": "computing department industry partner; Google Lab listed",
+   "ev": [
+    "E7"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "ERP",
+   "detail": "Business ERP and student life-cycle web portal",
+   "ev": [
+    "E11"
+   ]
+  },
+  {
+   "category": "LMS",
+   "detail": "05-07-2023 MoU-list entry: cloud campus management, learning management and examination management system (ERP); vendor name not captured",
+   "ev": [
+    "E10"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "other",
+   "detail": "States 25 Centres of Excellence with industry partnerships (annual report).",
+   "ev": [
+    "E12"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "NAAC grade and year on an official page (grade taken from Wikipedia)",
+  "NIRF PDF on nirfindia.org (403; used the university-hosted copy)",
+  "dated 2024-or-later AI announcement or expansion",
+  "name of the LMS/ERP vendor",
+  "documented regulatory or legal risk"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://en.wikipedia.org/wiki/C._V._Raman_Global_University",
+   "title": "C. V. Raman Global University",
+   "publisher": "Wikipedia",
+   "source_type": "aggregator",
+   "supports": "Rated \"A\" by NAAC (no year).",
+   "anchor": "National Assessment and Accreditation Council",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://cgu-odisha.ac.in/academic/programme-of-2026-27/program/",
+   "title": "Programme list",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "official_university",
+   "supports": "UG and PG programmes listed, including M.Sc CSIT (AIML), BCA, MCA.",
+   "anchor": "M.sc CSIT (AIML)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://cgu-odisha.ac.in/wp-content/uploads/2025/04/CGU-Annual-Reports-Final.pdf",
+   "title": "CGU Annual Report",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "official_university",
+   "supports": "Lists B.Tech specialisations including AI & ML, Data Science, AI & Data Science, Robotics and AI.",
+   "anchor": "B.Tech in Artificial Intelligence and Data",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://cgu-odisha.ac.in/department-of-computer-science-and-engineering/",
+   "title": "Department of Computer Science and Engineering",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "official_university",
+   "supports": "CSE department has laboratories in AI and High-Performance Computing among others.",
+   "anchor": "Artificial Intelligence and High-Performance Computing",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://cgu-odisha.ac.in/coe/",
+   "title": "Centres of Excellence",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "official_university",
+   "supports": "CoE list includes Siemens, Cisco, Robotics, Cloud Computing, AI ML and others.",
+   "anchor": "National Instruments",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://cgu-odisha.ac.in/ai-ml/",
+   "title": "AI ML Centre of Excellence",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "official_university",
+   "supports": "A \"C. V. Raman AI ML CoE\" page exists; its body text is still placeholder text.",
+   "anchor": "C. V. Raman AI ML CoE",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://cgu-odisha.ac.in/b-tech-artificial-intelligence-machine-learning/",
+   "title": "B.Tech (AI & ML)",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "official_university",
+   "supports": "Department is associated with NASSCOM, IBM, MARCRAFT, AWS and Google (curriculum design to academy partner); lab list includes HPC Lab and Google Lab.",
+   "anchor": "NASSCOM, IBM, MARCRAFT, AWS and Google",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://cgu-odisha.ac.in/wp-content/uploads/2025/02/C.V.-Raman-Global-University-Odisha20250217-Overall-Copy-1.pdf",
+   "title": "NIRF 2025 Overall submission",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "nirf_submission",
+   "supports": "Total students: UG 4-year 4978, PG 2-year 264 (2023-24).",
+   "anchor": "4978",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://cgu-odisha.ac.in/wp-content/uploads/2025/02/C.V.-Raman-Global-University-Odisha20250217-Engg-Copy-1.pdf",
+   "title": "NIRF 2025 Engineering submission",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year, graduating 2023-24: 1158 graduated in time, 1062 placed, median Rs 645000, 88 higher studies; 4978 students.",
+   "anchor": "645000",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://cgu-odisha.ac.in/wp-content/uploads/2025/04/CGU-Annual-Reports-Final.pdf",
+   "title": "CGU Annual Report",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "official_university",
+   "supports": "MoU list: proposal dated 05-07-2023 for cloud campus management, learning management and examination management (ERP).",
+   "anchor": "Assessment Management(ERP)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://cgu-odisha.ac.in/wp-content/uploads/2025/04/CGU-Annual-Reports-Final.pdf",
+   "title": "CGU Annual Report",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "official_university",
+   "supports": "IT infrastructure includes a business ERP, student life-cycle web portal and e-library.",
+   "anchor": "Business ERP",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://cgu-odisha.ac.in/wp-content/uploads/2025/04/CGU-Annual-Reports-Final.pdf",
+   "title": "CGU Annual Report",
+   "publisher": "C.V. Raman Global University",
+   "source_type": "official_university",
+   "supports": "CGU states it has 25 Centres of Excellence, R&D labs, AICTE IDEA lab and incubation centre.",
+   "anchor": "CGU has 25 Centres of Excellence",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

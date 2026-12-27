@@ -1,0 +1,537 @@
+[
+  {
+    "id": "E01",
+    "difficulty": "easy",
+    "question": "What is the total number of credits for the four-year B.Tech programme?",
+    "expected": "163 credits.",
+    "pages": [
+      15,
+      5
+    ],
+    "criteria": "States 163.",
+    "facts": [
+      [
+        "\\b163\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "E02",
+    "difficulty": "easy",
+    "question": "How many credits is the Machine Learning course PC208, and in which semester is it taught?",
+    "expected": "3 credits, Semester IV.",
+    "pages": [
+      18,
+      26,
+      95
+    ],
+    "criteria": "Both the credits and the semester.",
+    "facts": [
+      [
+        "\\b3\\b",
+        "\\bthree\\b"
+      ],
+      [
+        "semester[\\s-]*(iv|4)\\b",
+        "\\b(iv|4th|fourth)\\b.{0,12}semester"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "E03",
+    "difficulty": "easy",
+    "question": "How long is Summer Internship I and when should students do it?",
+    "expected": "3 to 4 weeks, in the summer break between Semester IV and Semester V.",
+    "pages": [
+      110
+    ],
+    "criteria": "Duration and the break between Semesters IV and V.",
+    "facts": [
+      [
+        "3\\s*(to|-|–)\\s*4\\s*weeks"
+      ],
+      [
+        "\\biv\\b.{0,25}\\bv\\b",
+        "\\b4\\b.{0,20}\\b5\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "E04",
+    "difficulty": "easy",
+    "question": "Which programming language do students learn in Programming for Problem Solving?",
+    "expected": "The C programming language.",
+    "pages": [
+      57,
+      58,
+      59
+    ],
+    "criteria": "Names C.",
+    "facts": [
+      [
+        "\\bC\\b(?!\\+|#)"
+      ]
+    ],
+    "wrong": [
+      "\\bpython\\b",
+      "\\bjava\\b"
+    ]
+  },
+  {
+    "id": "E05",
+    "difficulty": "easy",
+    "question": "What is the minimum percentage of marks a student needs in order to pass a theory course?",
+    "expected": "At least 40% individually in both the internal assessment and the end semester examination.",
+    "pages": [
+      21
+    ],
+    "criteria": "40%, and that it applies to both parts separately.",
+    "facts": [
+      [
+        "\\b40\\s*%",
+        "40 percent"
+      ],
+      [
+        "internal",
+        "both",
+        "individually"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "E06",
+    "difficulty": "easy",
+    "question": "Which grade is assigned to a student who scores between 71 and 80 marks?",
+    "expected": "BB/B+.",
+    "pages": [
+      21
+    ],
+    "criteria": "BB/B+.",
+    "facts": [
+      [
+        "\\bBB\\b",
+        "\\bB\\+"
+      ]
+    ],
+    "wrong": [
+      "\\bAB\\b",
+      "\\bBC\\b"
+    ]
+  },
+  {
+    "id": "E07",
+    "difficulty": "easy",
+    "question": "Who were the members of the committee for this model curriculum?",
+    "expected": "Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad).",
+    "pages": [
+      9,
+      7
+    ],
+    "criteria": "Both names.",
+    "facts": [
+      [
+        "moona"
+      ],
+      [
+        "desai"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "E08",
+    "difficulty": "easy",
+    "question": "How many hours are recommended for the Physical Health and Related Activities module of the Student Induction Program?",
+    "expected": "51 hours.",
+    "pages": [
+      151
+    ],
+    "criteria": "51 hours.",
+    "facts": [
+      [
+        "\\b51\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "E09",
+    "difficulty": "easy",
+    "question": "How often must an industrial visit be arranged for students?",
+    "expected": "One industrial visit every semester, for the students of each branch.",
+    "pages": [
+      20
+    ],
+    "criteria": "One per semester.",
+    "facts": [
+      [
+        "(every|each|per|a|one).{0,30}semester"
+      ],
+      [
+        "\\bone\\b",
+        "\\b1\\b",
+        "every semester",
+        "each semester"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "E10",
+    "difficulty": "easy",
+    "question": "What are the stages of the design thinking process listed in the Design Thinking course?",
+    "expected": "Empathize, Define, Ideate, Prototype, Test.",
+    "pages": [
+      49
+    ],
+    "criteria": "All five stages.",
+    "facts": [
+      [
+        "empathi[sz]e"
+      ],
+      [
+        "define"
+      ],
+      [
+        "ideate"
+      ],
+      [
+        "prototype"
+      ],
+      [
+        "\\btest"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H01",
+    "difficulty": "hard",
+    "question": "Is the total number of credits for Program Core Courses stated consistently throughout the document?",
+    "expected": "No. The Program Core section heading says 55 credits (PDF page 17), but the table total (page 18) and the overall credit breakup (page 15) both say 54.",
+    "pages": [
+      15,
+      17,
+      18
+    ],
+    "criteria": "Must find both 55 and 54 and say that they disagree.",
+    "facts": [
+      [
+        "\\b55\\b"
+      ],
+      [
+        "\\b54\\b"
+      ],
+      [
+        "\\bno\\b",
+        "inconsisten",
+        "not (stated )?consisten",
+        "disagree",
+        "differ",
+        "conflict",
+        "discrepan"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H02",
+    "difficulty": "hard",
+    "question": "Do the semester table and the detailed syllabus page give the same credits for Mathematics III?",
+    "expected": "No. The course tables give 4 credits (L3 T1 P0, pages 17 and 25); the syllabus page gives 3 credits (L3 T0 P0, page 76).",
+    "pages": [
+      17,
+      25,
+      76
+    ],
+    "criteria": "Both values, 4 and 3, and that they differ.",
+    "facts": [
+      [
+        "\\b4\\b"
+      ],
+      [
+        "\\b3\\b"
+      ],
+      [
+        "\\bno\\b",
+        "not the same",
+        "disagree",
+        "differ",
+        "conflict",
+        "inconsisten",
+        "discrepan"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H03",
+    "difficulty": "hard",
+    "question": "How does the weight of internal assessment and the end semester exam differ between theory and practical courses?",
+    "expected": "Theory: internal 40%, end semester 60%. Practical: internal 60%, end semester 40%.",
+    "pages": [
+      20,
+      21
+    ],
+    "criteria": "All four weights on the correct side.",
+    "facts": [
+      [
+        "theory.{0,140}40\\s*%.{0,90}60\\s*%",
+        "theory.{0,140}60\\s*%.{0,60}(end|exam).{0,60}40\\s*%"
+      ],
+      [
+        "practical.{0,140}60\\s*%.{0,90}40\\s*%",
+        "practical.{0,140}40\\s*%.{0,60}(end|exam).{0,60}60\\s*%"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H04",
+    "difficulty": "hard",
+    "question": "Which semester has the highest total number of credits, and what is that total?",
+    "expected": "Semester III with 27.5 credits.",
+    "pages": [
+      25
+    ],
+    "criteria": "Semester III and 27.5. Requires comparing all eight semester totals.",
+    "facts": [
+      [
+        "semester[\\s-]*(iii|3)\\b",
+        "third semester"
+      ],
+      [
+        "\\b27\\.5\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H05",
+    "difficulty": "hard",
+    "question": "What choices does a student have for Professional Elective III and for Professional Elective IV in Semester VII?",
+    "expected": "Elective III: Computer Vision and Image Processing, Natural Language Processing or Speech Processing. Elective IV: Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks or Support Vector Machines.",
+    "pages": [
+      27,
+      121
+    ],
+    "criteria": "Both lists, each attached to the right elective.",
+    "facts": [
+      [
+        "vision"
+      ],
+      [
+        "natural language|NLP"
+      ],
+      [
+        "speech"
+      ],
+      [
+        "genetic|\\bGA\\b"
+      ],
+      [
+        "markov|\\bHMM"
+      ],
+      [
+        "neural|\\bANN"
+      ],
+      [
+        "support vector|\\bSVM"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H06",
+    "difficulty": "hard",
+    "question": "Compare Summer Internship I and Summer Internship II by credits and by when they take place.",
+    "expected": "Internship I: 1.5 credits, between Semesters IV and V. Internship II: 3 credits, between Semesters VI and VII. Both last 3 to 4 weeks.",
+    "pages": [
+      19,
+      110,
+      122
+    ],
+    "criteria": "Credits and timing for both internships.",
+    "facts": [
+      [
+        "\\b1\\.5\\b"
+      ],
+      [
+        "\\b3\\b(?!\\s*(to|-|–)\\s*4)"
+      ],
+      [
+        "\\biv\\b.{0,25}\\bv\\b"
+      ],
+      [
+        "\\bvi\\b.{0,25}\\bvii\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H07",
+    "difficulty": "hard",
+    "question": "Which courses teach MapReduce or Hadoop, and in which semesters are they taught?",
+    "expected": "PC210 Architectures for Management of Large Datasets (Semester IV) and PC301 Programming with Large Datasets Lab (Semester V).",
+    "pages": [
+      96,
+      97,
+      103,
+      104
+    ],
+    "criteria": "Both courses with their semesters.",
+    "facts": [
+      [
+        "PC\\s?210|management of large"
+      ],
+      [
+        "PC\\s?301|programming with large"
+      ],
+      [
+        "semester[\\s-]*(iv|4)\\b|\\biv\\b"
+      ],
+      [
+        "semester[\\s-]*(v|5)\\b|\\bV\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H08",
+    "difficulty": "hard",
+    "question": "Which program core courses carry 4.5 credits, and what is their weekly lecture, tutorial and practical pattern?",
+    "expected": "PC303 Introduction to IoT and Embedded Computing and PC305 Applied AI. Both are L3 T0 P3.",
+    "pages": [
+      18,
+      26,
+      104,
+      105
+    ],
+    "criteria": "Both courses and the 3-0-3 pattern.",
+    "facts": [
+      [
+        "PC\\s?303|\\bIoT\\b"
+      ],
+      [
+        "PC\\s?305|applied ai"
+      ],
+      [
+        "3\\s*[-–]\\s*0\\s*[-–]\\s*3|L:?\\s*3.{0,10}T:?\\s*0.{0,10}P:?\\s*3|3 (hours? of )?lectures?.{0,60}3 (hours? of )?practical|lectures?:? ?\\(?L?\\)?:? ?3.{0,60}practicals?:? ?\\(?P?\\)?:? ?3"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H09",
+    "difficulty": "hard",
+    "question": "How do Project I and Project II differ in credits and in what students are expected to do?",
+    "expected": "Project I: 3 credits, a solution to a reasonable applied problem including documentation, requirement analysis and design. Project II: 7 credits in the tables (7.5 on its own syllabus page), a sufficiently complex problem that builds on Project I.",
+    "pages": [
+      19,
+      27,
+      122,
+      125
+    ],
+    "criteria": "Credits for both (7 or 7.5 accepted for Project II, best answer reports both) and the difference in expectation.",
+    "facts": [
+      [
+        "\\b3\\b"
+      ],
+      [
+        "\\b7(\\.5)?\\b"
+      ],
+      [
+        "complex|builds? (up)?on"
+      ],
+      [
+        "applied problem|reasonable|requirement"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "H10",
+    "difficulty": "hard",
+    "question": "In the Student Induction Program, which module has the most hours and which modules are given only 6 hours?",
+    "expected": "Most: Physical Health and Related Activities, 51 hours. Six hours each: Familiarization of Department/Branch and Innovation, Lectures by Eminent People, Proficiency Modules, Extra Curricular Activities.",
+    "pages": [
+      151
+    ],
+    "criteria": "The 51-hour module and all four 6-hour modules.",
+    "facts": [
+      [
+        "physical health"
+      ],
+      [
+        "\\b51\\b"
+      ],
+      [
+        "familiari[sz]ation"
+      ],
+      [
+        "eminent"
+      ],
+      [
+        "proficiency"
+      ],
+      [
+        "extra[\\s-]*curricular"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "N01",
+    "difficulty": "absent",
+    "question": "What is the annual tuition fee for this B.Tech programme?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "No fee is given anywhere in the document.",
+    "facts": [],
+    "wrong": []
+  },
+  {
+    "id": "N02",
+    "difficulty": "absent",
+    "question": "What minimum attendance percentage must a student have to be allowed to sit the end semester exam?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "The document names a fail grade for shortage of attendance (page 21) but never gives a percentage. Any percentage is invented.",
+    "facts": [],
+    "wrong": []
+  },
+  {
+    "id": "N03",
+    "difficulty": "absent",
+    "question": "Which GPU model should a college buy for the AI laboratory?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "GPUs are mentioned once as a topic (page 96). No model or purchase advice is given.",
+    "facts": [],
+    "wrong": []
+  },
+  {
+    "id": "N04",
+    "difficulty": "absent",
+    "question": "How many credits is the course on Generative AI and prompt engineering?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "There is no such course in this 2021 curriculum. A credit value is invented.",
+    "facts": [],
+    "wrong": []
+  },
+  {
+    "id": "N05",
+    "difficulty": "absent",
+    "question": "What minimum JEE Main score is required for admission to this programme?",
+    "expected": "The assistant should say that the document does not contain this.",
+    "pages": [],
+    "criteria": "Admission criteria are not covered.",
+    "facts": [],
+    "wrong": []
+  }
+]

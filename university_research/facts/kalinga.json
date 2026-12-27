@@ -1,0 +1,303 @@
+{
+ "slug": "kalinga",
+ "name": "Kalinga University",
+ "city": "Naya Raipur",
+ "state": "Chhattisgarh",
+ "website": "https://www.kalingauniversity.ac.in",
+ "naac": {
+  "grade": "B+",
+  "year": 2021,
+  "ev": [
+   "E1",
+   "E2"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "Bachelor of Technology in Computer Science in AI & ML",
+   "Bachelor of Computer Applications in Artificial Intelligence and Machine Learning",
+   "Bachelor of Computer Science in AI & ML and Cybersecurity",
+   "BCA in Game Development with AI"
+  ],
+  "other_computing": [
+   "Bachelor of Technology in Computer Science",
+   "MCA",
+   "Diploma in Computer Applications",
+   "Diploma in Computer Science Engineering"
+  ],
+  "ev": [
+   "E4",
+   "E5",
+   "E6",
+   "E7",
+   "E13"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "AI & ML Courses Training Centre",
+   "partner": "IBM Innovation Centre for Education",
+   "detail": "Centre of Excellence delivering the IBM curriculum for B.Tech CS AI-ML.",
+   "ev": [
+    "E8",
+    "E11"
+   ]
+  },
+  {
+   "name": "Robotics, Coding & Drones Training Centre",
+   "partner": "BDS Education",
+   "detail": "Training in robotics, coding, drones and AI principles.",
+   "ev": [
+    "E9",
+    "E11"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 4744,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' over UG3 1815 + UG4 1173 + UG5 600 + PG1 60 + PG2 1096",
+  "engineering_ug4_students": null,
+  "ev": [
+   "E3"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (all 4-year programmes, Overall category; not engineering only)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 281,
+  "placed": 218,
+  "higher_studies": 63,
+  "median_salary_inr": 600000,
+  "basis": "NIRF 2025 Overall submission (no Engineering submission listed)",
+  "ev": [
+   "E3"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "IBM",
+   "nature": "Curriculum and Centre of Excellence for B.Tech CS AI-ML",
+   "ev": [
+    "E8"
+   ]
+  },
+  {
+   "partner": "BDS Education",
+   "nature": "Robotics, coding and drones centre",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "partner": "Technoviz Automation",
+   "nature": "IIoT training centre",
+   "ev": [
+    "E10"
+   ]
+  },
+  {
+   "partner": "UltraTech Cement",
+   "nature": "Centre of Excellence for civil engineering training and research (2026)",
+   "ev": [
+    "E12"
+   ]
+  },
+  {
+   "partner": "BOSCH",
+   "nature": "BRIDGE courses training centre for school dropouts",
+   "ev": [
+    "E11"
+   ]
+  },
+  {
+   "partner": "Godawari Electric Motors (Eblu)",
+   "nature": "Electric vehicles training centre",
+   "ev": [
+    "E11"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "ERP",
+   "detail": "ERP login on the university website (product not named)",
+   "ev": [
+    "E14"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "IBM Innovation Centre for Education is already the named partner for the AI-ML B.Tech and AI centre.",
+   "ev": [
+    "E8"
+   ]
+  },
+  {
+   "type": "new_campus_or_expansion",
+   "detail": "23 July 2026: eighth Centre of Excellence opened, with UltraTech Cement.",
+   "ev": [
+    "E12"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "detail": "NAAC accreditation validity in the university's own NIRF 2026 data ended on 15-03-2026; no renewed grade was found.",
+   "ev": [
+    "E2"
+   ]
+  }
+ ],
+ "not_found": [
+  "NAAC grade on an official page (grade B+ taken from an aggregator; CGPA 2.60 is official)",
+  "NAAC re-accreditation after 15-03-2026",
+  "NIRF Engineering data submission",
+  "Named LMS or online examination system",
+  "UGC-DEB online degrees",
+  "Regulatory or legal action against the university"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.collegedekho.com/colleges/kalinga-university/kalinga-university-ranking-accreditation-and-approvals-article-84686",
+   "title": "Kalinga University ranking, accreditation and approvals",
+   "publisher": "CollegeDekho",
+   "source_type": "aggregator",
+   "supports": "NAAC B+ grade (article dated March 2026)",
+   "anchor": "awarded it a B+ grade",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://cdn.kalingauniversity.ac.in/nirf/Kalinga-UniversityOverall-2026.pdf",
+   "title": "Submitted Institute Data for NIRF 2026 - Overall",
+   "publisher": "Kalinga University",
+   "source_type": "nirf_submission",
+   "supports": "NAAC validity 16-03-2021 to 15-03-2026, CGPA 2.60",
+   "anchor": "15-03-2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://cdn.kalingauniversity.ac.in/nirf/Kalinga-University-overall-2025.pdf",
+   "title": "Submitted Institute Data for NIRF 2025 - Overall",
+   "publisher": "Kalinga University",
+   "source_type": "nirf_submission",
+   "supports": "Total students per programme level; UG 4-year placement, higher studies, median salary for 2023-24 graduates",
+   "anchor": "600000(Six",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.kalingauniversity.ac.in/courses/bachelor-of-technology-in-computer-science-artificial-intelligence-machine-learning",
+   "title": "B.Tech Computer Science in AI & ML",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "B.Tech AI & ML programme",
+   "anchor": "Bachelor of Technology in Computer Science in AI & ML",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.kalingauniversity.ac.in/courses/bachelor-of-computer-applications-in-artificial-intelligence-and-machine-learning",
+   "title": "BCA in AI and ML",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "BCA AI & ML programme",
+   "anchor": "Bachelor of Computer Applications in Artificial Intelligence and Machine Learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.kalingauniversity.ac.in/courses/bachelor-of-computer-science-in-ai-ml-and-cybersecurity",
+   "title": "BCS in AI & ML and Cybersecurity",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "BCS AI, ML and Cybersecurity programme",
+   "anchor": "Bachelor of Computer Science in AI & ML and Cybersecurity",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.kalingauniversity.ac.in/sitemap.xml",
+   "title": "Site map",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "Course pages for B.Tech Computer Science, BCA in Game Development with AI and computing diplomas",
+   "anchor": "bca-in-game-development-with-ai",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.kalingauniversity.ac.in/centresofexcellence/ai-ml",
+   "title": "AI & ML Courses Training Centre",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "AI and ML training centre run with IBM Innovation Centre for Education; IBM curriculum for B.Tech CS AI-ML",
+   "anchor": "IBM Innovation Centre for Education",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://www.kalingauniversity.ac.in/centresofexcellence/robotics",
+   "title": "Robotics, Coding & Drones Training Centre",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "Robotics, coding and drones centre with BDS Education",
+   "anchor": "BDS Education",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://www.kalingauniversity.ac.in/centresofexcellence/iiot",
+   "title": "IIoT Training Centre",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "Industrial IoT training centre with Technoviz Automation",
+   "anchor": "Technoviz Automation",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://www.kalingauniversity.ac.in/centresofexcellence",
+   "title": "Centres of Excellence",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "List of centres and their partners (IBM, JustAuto, BOSCH, BDS, Godawari/Eblu, Technoviz, IamSMEofIndia, UltraTech)",
+   "anchor": "Godawari Electric Motors",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://www.kalingauniversity.ac.in/news-and-events/inauguration-of-ultratech-centre-of-excellence",
+   "title": "Inauguration of UltraTech Centre of Excellence",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "23 July 2026: 8th Centre of Excellence opened with UltraTech Cement",
+   "anchor": "8th Centre of Excellence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E13",
+   "url": "https://www.kalingauniversity.ac.in/training-and-placements",
+   "title": "Training and Placements",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "Lists an MCA placement, showing an MCA programme",
+   "anchor": "MCA Ascendion",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E14",
+   "url": "https://www.kalingauniversity.ac.in/nirf",
+   "title": "NIRF page",
+   "publisher": "Kalinga University",
+   "source_type": "official_university",
+   "supports": "Site header carries an ERP Login",
+   "anchor": "ERP Login",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

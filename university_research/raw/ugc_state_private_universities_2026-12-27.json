@@ -1,0 +1,3932 @@
+{
+"_note": "From the public UGC register. Only the fields needed here are kept; contact data was removed.",
+"List": [
+{
+"uni_name": "A.K.S. University ",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.aksuniversity.ac.in/"
+},
+{
+"uni_name": "A.P.G. (Alakh Prakash Goyal) Shimla University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://agu.edu.in"
+},
+{
+"uni_name": "AAFT University of Media and Arts",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://aaft.edu.in/"
+},
+{
+"uni_name": "Abhilashi University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.abhilashiuniversity.ac.in"
+},
+{
+"uni_name": "Abhyuday University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://abhyudayuniversity.com/"
+},
+{
+"uni_name": "Adamas University",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://adamasuniversity.ac.in/"
+},
+{
+"uni_name": "Adani University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.adaniuni.ac.in/"
+},
+{
+"uni_name": "Adesh University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://adeshuniversity.ac.in"
+},
+{
+"uni_name": "Adichunchanagiri University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.acu.edu.in"
+},
+{
+"uni_name": "Aditya University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://adityauniversity.in/"
+},
+{
+"uni_name": "Agrawan Heritage University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.ahu.ac.in/"
+},
+{
+"uni_name": "Ahmedabad University ",
+"state": "Gujarat ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.ahduni.edu.in"
+},
+{
+"uni_name": "AIPH University",
+"state": "Odisha",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://aiph.ac.in/"
+},
+{
+"uni_name": "AISECT University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.aisectuniversityjharkhand.ac.in/"
+},
+{
+"uni_name": "Ajeenkya D.Y. Patil University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://adypu.edu.in/"
+},
+{
+"uni_name": "Akal University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.auts.ac.in"
+},
+{
+"uni_name": "Al-Falah University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://alfalahuniversity.edu.in/"
+},
+{
+"uni_name": "Al-Karim University",
+"state": "Bihar ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.alkarimuniversity.edu.in/"
+},
+{
+"uni_name": "Alard University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://alarduniversity.edu.in/"
+},
+{
+"uni_name": "Alliance University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.alliance.edu.in"
+},
+{
+"uni_name": "Amaltas University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://amaltasuniversity.in/"
+},
+{
+"uni_name": "Amity University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://amity.edu/Bengaluru/"
+},
+{
+"uni_name": "Amity University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.amity.edu/mohali/"
+},
+{
+"uni_name": "AMITY University ",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://amity.edu"
+},
+{
+"uni_name": "AMITY University ",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.amity.edu/gurugram/"
+},
+{
+"uni_name": "Amity University ",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://amity.edu/jaipur"
+},
+{
+"uni_name": "Amity University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.amity.edu"
+},
+{
+"uni_name": "Amity University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.amity.edu/mumbai/"
+},
+{
+"uni_name": "Amity University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://amity.edu/raipur"
+},
+{
+"uni_name": "Amity University",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://amity.edu/kolkata/"
+},
+{
+"uni_name": "Amity University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.amity.edu/ranchi/"
+},
+{
+"uni_name": "Amity University",
+"state": "Bihar ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://amity.edu/bihar/amity-patna.aspx"
+},
+{
+"uni_name": "Amrapali University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://amrapali.ac.in/"
+},
+{
+"uni_name": "Anant National University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.anu.edu.in"
+},
+{
+"uni_name": "Anjaneya University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://anjaneyauniversity.ac.in/"
+},
+{
+"uni_name": "Annamacharya University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://annamacharyauniversity.edu.in/"
+},
+{
+"uni_name": "Anurag University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.anurag.edu.in/"
+},
+{
+"uni_name": "Apeejay Stya University",
+"state": "Haryana ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://university.apeejay.edu"
+},
+{
+"uni_name": "Apex Professional University",
+"state": "Arunachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.apexuniversity.edu.in/"
+},
+{
+"uni_name": "Apex university ",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.apexuniversity.co.in/"
+},
+{
+"uni_name": "Arka Jain University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.arkajainuniversity.ac.in"
+},
+{
+"uni_name": "Arni University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.arni.in"
+},
+{
+"uni_name": "Arunachal University of Studies",
+"state": "Arunachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.arunachaluniversity.ac.in"
+},
+{
+"uni_name": "Arunodaya University",
+"state": "Arunachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.arunodayauniversity.ac.in"
+},
+{
+"uni_name": "Aryavart University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.auindia.ac.in/"
+},
+{
+"uni_name": "ASBM University",
+"state": "Odisha",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.asbm.ac.in/"
+},
+{
+"uni_name": "Ashoka University",
+"state": "Haryana ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "https://https://www.ashoka.edu.in/"
+},
+{
+"uni_name": "Asian International University",
+"state": "Manipur",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://aiu.edu.in/"
+},
+{
+"uni_name": "Assam Don Bosco University",
+"state": "Assam ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.dbuniversity.ac.in"
+},
+{
+"uni_name": "Assam Down Town University",
+"state": "Assam ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "https://adtu.in/"
+},
+{
+"uni_name": "Atal Bihari Vajpayee Skill University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://abvsu.ac.in/"
+},
+{
+"uni_name": "Atharva University, Mumbai",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://atharvauniversity.org/"
+},
+{
+"uni_name": "ATLAS SKILLTECH UNIVERSITY",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.atlasuniversity.edu.in"
+},
+{
+"uni_name": "Atmiya University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://atmiyauni.ac.in/"
+},
+{
+"uni_name": "Atria University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.atriauniversity.edu.in/"
+},
+{
+"uni_name": "Auniati University",
+"state": "Assam ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://auniv.in/"
+},
+{
+"uni_name": "AURO University, Surat ",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://aurouniversity.edu.in"
+},
+{
+"uni_name": "Avantika University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.avantikauniversity.edu.in/"
+},
+{
+"uni_name": "Azim Premji University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://azimpremjiuniversity.edu.in/"
+},
+{
+"uni_name": "Azim Premji University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://azimpremjiuniversity.edu.in/bhopal"
+},
+{
+"uni_name": "Baba Mast Nath University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://bmu.ac.in"
+},
+{
+"uni_name": "Babu Banarasi Das University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://bbdu.ac.in/"
+},
+{
+"uni_name": "Babu Dinesh Singh University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://bdsu.ac.in/"
+},
+{
+"uni_name": "Baddi University of Emerging Sciences & Technology",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://baddiuniv.ac.in"
+},
+{
+"uni_name": "Bahra University ",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.bahrauniversity.edu.in"
+},
+{
+"uni_name": "Bareilly International University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.biu.edu.in"
+},
+{
+"uni_name": "Bennett University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.bennett.edu.in/"
+},
+{
+"uni_name": "Bhabha University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.bhabhauniversity.edu.in/"
+},
+{
+"uni_name": "Bhagwan Mahavir University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.bmusurat.ac.in/"
+},
+{
+"uni_name": "Bhagwant Global University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Bhagwant University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.bhagwantuniversity.com"
+},
+{
+"uni_name": "Bhaikaka University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.bhaikakauniv.edu.in/"
+},
+{
+"uni_name": "Bharatiya Engineering Science and Technology Innovation University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://bestiu.edu.in/"
+},
+{
+"uni_name": "Bharti Vishwavidyalay",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://bhartiuniversity.org"
+},
+{
+"uni_name": "Bhartiya Skill Development University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://ruj-bsdu.in/"
+},
+{
+"uni_name": "Bhupal Nobles University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.bnuniversity.ac.in"
+},
+{
+"uni_name": "Bir Tikendrajit University",
+"state": "Manipur",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.birtikendrajituniversity.ac.in/"
+},
+{
+"uni_name": "Birla Global University",
+"state": "Odisha",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.bgu.ac.in"
+},
+{
+"uni_name": "BML Munjal University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.bmu.edu.in/"
+},
+{
+"uni_name": "BMS University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://bmsuniversity.ac.in/"
+},
+{
+"uni_name": "Bodhisatva University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "Brainware University",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://brainwareuniversity.ac.in/"
+},
+{
+"uni_name": "C. G. C University, Mohali",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.cgcuniversity.in/"
+},
+{
+"uni_name": "C. U. Shah University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.cushahuniversity.ac.in"
+},
+{
+"uni_name": "C. V. Raman Global University",
+"state": "Odisha",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://cgu-odisha.ac.in/"
+},
+{
+"uni_name": "Capital University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Capital University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.capitaluniversitysikkim.com/"
+},
+{
+"uni_name": "Career Point University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.cpuh.in"
+},
+{
+"uni_name": "Career Point University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.cpur.in"
+},
+{
+"uni_name": "Centurion  University  of Technolgy and Management",
+"state": "Odisha",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "https://cutm.ac.in/"
+},
+{
+"uni_name": "Centurion University of Technology and Management",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://cutmap.ac.in/"
+},
+{
+"uni_name": "CEPT University (Formerly Centre for Environmental Planning and Technology University)",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.cept.ac.in"
+},
+{
+"uni_name": "Chanakya University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://chanakyauniversity.edu.in/"
+},
+{
+"uni_name": "Chandigarh University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.culko.in/"
+},
+{
+"uni_name": "Chandigarh University",
+"state": "Punjab ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.cuchd.in"
+},
+{
+"uni_name": "Charotar University of Science & Technology",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.charusat.ac.in"
+},
+{
+"uni_name": "Chhatrapati Shivaji Maharaj University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.csmu.ac.in"
+},
+{
+"uni_name": "Chirayu University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.cmchbhopal.com/"
+},
+{
+"uni_name": "Chitkara  University",
+"state": "Punjab ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.chitkara.edu.in"
+},
+{
+"uni_name": "Chitkara University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.chitkarauniversity.edu.in"
+},
+{
+"uni_name": "CMJ University",
+"state": "Meghalaya ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.cmjumeghalaya.edu.in/"
+},
+{
+"uni_name": "CMR University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.cmr.edu.in"
+},
+{
+"uni_name": "COER University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://coeruniversity.in/"
+},
+{
+"uni_name": "CT University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.ctuniversity.in"
+},
+{
+"uni_name": "D Y Patil International University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://dypiu.ac.in"
+},
+{
+"uni_name": "D. Y. Patil  Agriculture and Technical University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://dyp-atu.edu.in/"
+},
+{
+"uni_name": "D. Y. Patil University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.dypatiluniversitypune.edu.in/"
+},
+{
+"uni_name": "D.A.V University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.davuniversity.org"
+},
+{
+"uni_name": "Darshan University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.darshan.ac.in"
+},
+{
+"uni_name": "Dayananda Sagar University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.dsu.edu.in"
+},
+{
+"uni_name": "DBS Global University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://dgu.ac/"
+},
+{
+"uni_name": "DES Pune University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://despu.edu.in/"
+},
+{
+"uni_name": "Desh Bhagat University",
+"state": "Punjab ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.deshbhagatuniversity.in/"
+},
+{
+"uni_name": "Dev Bhoomi Uttarakhand University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.dbuu.ac.in"
+},
+{
+"uni_name": "Dev Sanskriti Vishwavidyalaya",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.dsvv.ac.in/"
+},
+{
+"uni_name": "Dev Sanskriti Vishwavidyalaya",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.dsvv.ac.in/"
+},
+{
+"uni_name": "Dhanalakshmi Srinivasan University",
+"state": "Tamil Nadu ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.dsuniversity.ac.in/"
+},
+{
+"uni_name": "Dhirubhai Ambani University (Formerly Dhirubhai Ambani Institute of Information and Communication Technology, Gandhinagar)",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.daiict.ac.in/"
+},
+{
+"uni_name": "DIT University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.dituniversity.edu.in"
+},
+{
+"uni_name": "Dnyan Prasad Global University (Formerly Dr. D.Y. Patil Dnyan Prasad)",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://dypdpu.edu.in/"
+},
+{
+"uni_name": "Dr C V Raman University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Dr C. V. Raman University",
+"state": "Bihar ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.cvrubihar.ac.in/"
+},
+{
+"uni_name": "Dr K N Modi University",
+"state": "Rajasthan",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www. dknmu.org"
+},
+{
+"uni_name": "Dr. A.P.J Abdul Kalam University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.aku.ac.in"
+},
+{
+"uni_name": "Dr. C.V. Raman University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.cvru.ac.in/"
+},
+{
+"uni_name": "Dr. K. N. Modi University, Modinagar, Ghaziabad, Uttar Pradesh",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://dknmuncr.com/"
+},
+{
+"uni_name": "Dr. P. A. Inamdar University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://drpaiu.edu.in/"
+},
+{
+"uni_name": "Dr. Preeti Global University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Dr. Subhash University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Dr. Vishwanath Karad MIT World Peace University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mitwpu.edu.in/"
+},
+{
+"uni_name": "DRIEMS University",
+"state": "Odisha",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://driems.ac.in"
+},
+{
+"uni_name": "Drs. Kiran & Pallavi Patel Global University (KPGU)",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://kpgu.ac.in/"
+},
+{
+"uni_name": "Duke International University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "Durga Soren University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.durgasorenuniversity.ac.in/"
+},
+{
+"uni_name": "EdTech Skills University",
+"state": "Assam ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://edtech.edu.in/"
+},
+{
+"uni_name": "Eklavya University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://eklavyauniversity.ac.in/"
+},
+{
+"uni_name": "Era University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.erauniversity.in"
+},
+{
+"uni_name": "Eternal University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.eternaluniversity.edu.i"
+},
+{
+"uni_name": "Ethics University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://ethicsuniversityuk.com/"
+},
+{
+"uni_name": "F.S. University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://fsu.edu.in/"
+},
+{
+"uni_name": "Flame University",
+"state": "Maharashtra ",
+"status": "2(f) & Category-I",
+"uni_type": "Private",
+"url": "https://www.flame.edu.in/"
+},
+{
+"uni_name": "Fusion University, Sikkim",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "Future University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.futureuniversity.in/"
+},
+{
+"uni_name": "G L A University",
+"state": "Uttar Pradesh ",
+"status": "2(f) & 12B Category-II",
+"uni_type": "Private",
+"url": "http://www.gla.ac.in"
+},
+{
+"uni_name": "G. D. Goenka University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.gdgoenkauniversity.com"
+},
+{
+"uni_name": "G. H. Raisoni International Skill Tech University, Pune",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://ghristu.edu.in/"
+},
+{
+"uni_name": "G. M. University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.gmu.ac.in/"
+},
+{
+"uni_name": "G. S. University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://gsuniversity.ac.in/"
+},
+{
+"uni_name": "G.H Raisoni University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.ghru.edu.in"
+},
+{
+"uni_name": "G.H. Raisoni Skill Tech University, Nagpur",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://ghrstu.edu.in/"
+},
+{
+"uni_name": "G.H.Raisoni University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://ghru.edu.in/amravati/"
+},
+{
+"uni_name": "G.L.S. University",
+"state": "Gujarat ",
+"status": "2(f) & Category-II",
+"uni_type": "Private",
+"url": "https://www.glsuniversity.ac.in/"
+},
+{
+"uni_name": "Galgotias University",
+"state": "Uttar Pradesh ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.galgotiasuniversity.edu.in"
+},
+{
+"uni_name": "Gandhi Institute of Engineering and Technology University Odisha, Gunupur (GIET University)",
+"state": "Odisha",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.giet.edu"
+},
+{
+"uni_name": "Gandhinagar University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.gandhinagaruni.ac.in/"
+},
+{
+"uni_name": "Ganpat University ",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.ganpatuniversity.ac.in"
+},
+{
+"uni_name": "Garden City University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.gardencity.university"
+},
+{
+"uni_name": "Geeta University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.geetauniversity.edu.in"
+},
+{
+"uni_name": "Geetanjali University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://geetanjaliuniversity.com"
+},
+{
+"uni_name": "Girijananda Chowdhury University",
+"state": "Assam ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://gcuniversity.ac.in/"
+},
+{
+"uni_name": "GNA University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.gnauniversity.edu.in/"
+},
+{
+"uni_name": "Godavari Global University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://ggu.edu.in/"
+},
+{
+"uni_name": "Gokul Global University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.gokuluniversity.ac.in"
+},
+{
+"uni_name": "Gopal Narayan Singh University",
+"state": "Bihar ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://gnsu.ac.in/"
+},
+{
+"uni_name": "Graphic Era Hill University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.gehu.ac.in"
+},
+{
+"uni_name": "GSFC University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.gsfcuni.edu.in"
+},
+{
+"uni_name": "Gujarat Maritime University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://gmu.edu.in"
+},
+{
+"uni_name": "Guru Kashi University",
+"state": "Punjab ",
+"status": "2(f) & Category-I",
+"uni_type": "Private",
+"url": "https://gurukashiuniversity.in/"
+},
+{
+"uni_name": "Guru Nanak University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://gnuindia.org/"
+},
+{
+"uni_name": "Gurukul Vidyapeeth University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "Gyanmanjari Innovative University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://gmiu.edu.in/gmiu/website/"
+},
+{
+"uni_name": "Gyanodaya University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://gyanodayauniversity.ac.in"
+},
+{
+"uni_name": "Gyanveer University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.gyanveeruniversity.edu.in/"
+},
+{
+"uni_name": "Haridwar University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://huroorkee.ac.in/"
+},
+{
+"uni_name": "Himalayan University",
+"state": "Arunachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.himalayanuniversity.com"
+},
+{
+"uni_name": "Homoeopathy University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.homoeopathyuniversity.org/"
+},
+{
+"uni_name": "HRIT University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.hrit.ac.in/"
+},
+{
+"uni_name": "I.E.C. (India Education Centre) University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iecuniversity.ac.in/"
+},
+{
+"uni_name": "I.E.S. University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iesuniversity.ac.in"
+},
+{
+"uni_name": "ICFAI University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iujaipur.edu.in/"
+},
+{
+"uni_name": "ICFAI University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iuhimachal.edu.in"
+},
+{
+"uni_name": "ICFAI University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iuraipur.edu.in"
+},
+{
+"uni_name": "ICFAI University",
+"state": "Nagaland ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.iunagaland.edu.in"
+},
+{
+"uni_name": "IFTM University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://iftmuniversity.ac.in"
+},
+{
+"uni_name": "IIHMR University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.iihmr.edu.in"
+},
+{
+"uni_name": "IILM University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iilm.edu/"
+},
+{
+"uni_name": "IILM University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://iilm.ac.in"
+},
+{
+"uni_name": "IIMT University",
+"state": "Uttar Pradesh ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://iimtu.com/"
+},
+{
+"uni_name": "IMS Unison University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.iuu.ac"
+},
+{
+"uni_name": "India International University of Legal Education and Research",
+"state": "Goa ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iiuler.com/"
+},
+{
+"uni_name": "Indian Institute of Public Health",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.iiphg.edu.in"
+},
+{
+"uni_name": "Indira Gandhi Technological and Medical Science University",
+"state": "Arunachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.igtamsu.ac.in. "
+},
+{
+"uni_name": "Indira University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://indirauniversity.edu.in/"
+},
+{
+"uni_name": "Indrashil University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://indrashiluniversity.edu.in/"
+},
+{
+"uni_name": "Indus International Uniersity",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.iiuedu.in"
+},
+{
+"uni_name": "Indus University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://indusuni.ac.in"
+},
+{
+"uni_name": "Institute of Advanced Research",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iar.ac.in"
+},
+{
+"uni_name": "Integral University ",
+"state": "Uttar Pradesh ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "www.iul.ac.in"
+},
+{
+"uni_name": "Invertis University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.invertis.org"
+},
+{
+"uni_name": "ISBM University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://isbmuniversity.edu.in/"
+},
+{
+"uni_name": "ITM (SLS) Baroda University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.itmbu.ac.in/"
+},
+{
+"uni_name": "ITM Skills University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.isu.ac.in/"
+},
+{
+"uni_name": "ITM University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.itmuniversity.org"
+},
+{
+"uni_name": "ITM University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.itmuniversity.ac.in"
+},
+{
+"uni_name": "ITM Vocational University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.itm.ac.in/"
+},
+{
+"uni_name": "J. N. C. T professional University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.jnctpu.edu.in/"
+},
+{
+"uni_name": "J.E.C.R.C  University",
+"state": "Rajasthan",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://jecrcuniversity.edu.in"
+},
+{
+"uni_name": "J.G. University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://jguni.in/"
+},
+{
+"uni_name": "J.S. University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.jsu.ac.in"
+},
+{
+"uni_name": "Jagadguru Kripalu University",
+"state": "Odisha",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://jku.edu.in/"
+},
+{
+"uni_name": "Jagan Nath University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.jagannathuniversityncr.ac.in"
+},
+{
+"uni_name": "Jagannath University",
+"state": "Rajasthan",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.jagannathuniversity.org"
+},
+{
+"uni_name": "Jagran Lakecity University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.jlu.edu.in"
+},
+{
+"uni_name": "Jai Minesh Adivasi University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.jmau.ac.in/"
+},
+{
+"uni_name": "Jaipur National University",
+"state": "Rajasthan",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.jnujaipur.ac.in"
+},
+{
+"uni_name": "Jayoti Vidyapeet Women's University",
+"state": "Rajasthan",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.jvwomensuniv.com"
+},
+{
+"uni_name": "Jaypee University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.jaypeeu.ac.in"
+},
+{
+"uni_name": "Jaypee University of Engineering & Technology",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.juet.ac.in"
+},
+{
+"uni_name": "Jaypee University of Information Technology",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.juit.ac.in"
+},
+{
+"uni_name": "Jeppiaar University",
+"state": "Tamil Nadu ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.jeppiaaruniversity.ac.in"
+},
+{
+"uni_name": "Jharkhand Rai University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.jru.edu.in"
+},
+{
+"uni_name": "Jigyasa University ( Formerly name Himgiri Zee University)",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.hzu.edu.in/"
+},
+{
+"uni_name": "JIS University",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.jisuniversity.ac.in/"
+},
+{
+"uni_name": "JK Lakshmipat University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.jklu.edu.in"
+},
+{
+"uni_name": "Jodhpur National University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.jodhpurnationaluniversity.com"
+},
+{
+"uni_name": "Joy University",
+"state": "Tamil Nadu ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://joyuniversity.edu.in/"
+},
+{
+"uni_name": "JSPM University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://jspmuni.ac.in/"
+},
+{
+"uni_name": "JSS Science & Technology University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://jssstuniv.in"
+},
+{
+"uni_name": "JSS University, Noida, Uttar Pradesh",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://jssuninoida.edu.in/"
+},
+{
+"uni_name": "K K University",
+"state": "Bihar ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.kkuniversity.ac.in/"
+},
+{
+"uni_name": "K. D. University, Mathura, Uttar Pradesh",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "K. K. Modi University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://kkmu.edu.in/"
+},
+{
+"uni_name": "K. N. University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://knu.edu.in/"
+},
+{
+"uni_name": "K.M. (Krishna Mohan) University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://kmu.edu.in"
+},
+{
+"uni_name": "K.R. Mangalam University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.krmangalam.edu.in/"
+},
+{
+"uni_name": "Kadi  Sarva Vishwavidyalaya",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://ksvuniversity.org.in"
+},
+{
+"uni_name": "Kalinga University",
+"state": "Chhattisgarh",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "https://www.kalingauniversity.ac.in"
+},
+{
+"uni_name": "Karnavati University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.karnavatiuniversity.com"
+},
+{
+"uni_name": "Kaveri University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://kaveriuniversity.edu.in/"
+},
+{
+"uni_name": "Khaja Bandanawaz University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Khalsa University, Amritsar",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.khalsauniversity.ac.in/"
+},
+{
+"uni_name": "Khongnangthaba University",
+"state": "Manipur",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.khongnangthabauniversity.org/"
+},
+{
+"uni_name": "Kishkinda University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://kishkindauniversity.edu.in/"
+},
+{
+"uni_name": "KLE Technological University",
+"state": "Karnataka ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://kletech.ac.in/"
+},
+{
+"uni_name": "KREA University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://krea.edu.in/"
+},
+{
+"uni_name": "Krishnaguru Adhyatmik Visvavidyalaya",
+"state": "Assam ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://kav.ac.in/"
+},
+{
+"uni_name": "Lakulish Yoga University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://lyu.ac.in/governance/"
+},
+{
+"uni_name": "Lamrin Tech Skills University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.ltsu.ac.in/"
+},
+{
+"uni_name": "LNCT University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://lnctu.ac.in/"
+},
+{
+"uni_name": "LNCT Vidhyapeeth University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.lnctvu.ac.in/"
+},
+{
+"uni_name": "Lok Jagruti Kendra University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.ljku.edu.in/"
+},
+{
+"uni_name": "Lokbharti University for Rural Innovation",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Lords University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.lordsuni.edu.in"
+},
+{
+"uni_name": "Lovely Professional University",
+"state": "Punjab ",
+"status": "2(f) & 12B Category-I",
+"uni_type": "Private",
+"url": "http://www.lpu.in"
+},
+{
+"uni_name": "M. K. University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mkuniversity.edu.in/"
+},
+{
+"uni_name": "M.S. Ramaiah University of Applied Sciences",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.msruas.ac.in"
+},
+{
+"uni_name": "M.V.N. University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://mvn.edu.in"
+},
+{
+"uni_name": "Madhav University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://madhavuniversity.edu.in/"
+},
+{
+"uni_name": "Madhyanchal Professional University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.mpu.ac.in"
+},
+{
+"uni_name": "Maganbhai Adenwala Mahagujarat University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mamuni.edu.in/"
+},
+{
+"uni_name": "Mahakaushal University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mku.ac.in/"
+},
+{
+"uni_name": "Mahapurusha Srimanta Sankaradeva Viswavidyalaya",
+"state": "Assam ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.mssv.ac.in/"
+},
+{
+"uni_name": "Maharaj Vinayak Global University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.mvgu.ac.in"
+},
+{
+"uni_name": "Maharaja Agrasen Himalayan Garhwal University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://hgu.ac.in/"
+},
+{
+"uni_name": "Maharaja Agrasen University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.mau.ac.in"
+},
+{
+"uni_name": "Maharashtra Institute of Technology University of Meghalaya(Formerly University of Technology & Management)",
+"state": "Meghalaya ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mituniversityindia.edu.in/"
+},
+{
+"uni_name": "Maharishi Arvind University, Jaipur",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Maharishi Mahesh Yogi Ramayan University, Ayodhya, Uttar Pradesh",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mmyrv.edu.in/"
+},
+{
+"uni_name": "Maharishi Mahesh Yogi Vedic Vishwavidyalaya",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.mmyvv.com"
+},
+{
+"uni_name": "Maharishi Markandeshwar University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.mmambala.org"
+},
+{
+"uni_name": "Maharishi Markandeshwar University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://mmusolan.org"
+},
+{
+"uni_name": "Maharishi University of Information Technology",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.maharishiuniversity.ac.in/"
+},
+{
+"uni_name": "Maharishi University of Management and Technology",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.mumt.com"
+},
+{
+"uni_name": "Mahatama Gandhi University",
+"state": "Meghalaya ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Mahatma Gandhi University (MGU), Sikkim",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mgusikkim.com/"
+},
+{
+"uni_name": "Mahatma Gandhi University of Medical Sciences & Technology",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Mahatma Jyoti Rao Phoole University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.mjrpuniversity.com"
+},
+{
+"uni_name": "Mahaveer University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mepedu.in/"
+},
+{
+"uni_name": "Mahayogi Gorakhnath University Gorakhpur",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mgug.ac.in"
+},
+{
+"uni_name": "Mahindra University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.mahindrauniversity.edu.in/"
+},
+{
+"uni_name": "Major S. D. Singh University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://msds.ac.in/en"
+},
+{
+"uni_name": "Malla Reddy University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.mallareddyuniversity.ac.in/"
+},
+{
+"uni_name": "Malwanchal University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.malwanchaluniversity.com"
+},
+{
+"uni_name": "Management and Information Technology University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mituniversitysikkim.com/"
+},
+{
+"uni_name": "Manav Bharti University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.manavbhartiuniversity.edu.in"
+},
+{
+"uni_name": "Manav Rachna University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://mru.edu.in/"
+},
+{
+"uni_name": "Mandsaur University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "mandsauruniversity.edu.in"
+},
+{
+"uni_name": "Mangalayatan University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.mangalayatan.in"
+},
+{
+"uni_name": "Mangalayatan University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.mangalayatan.ac.in"
+},
+{
+"uni_name": "Manipal University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.jaipur.manipal.edu"
+},
+{
+"uni_name": "Manipur International University",
+"state": "Manipur",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "Mansarovar Global University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.mguindia.com"
+},
+{
+"uni_name": "Martin Luther Christian University",
+"state": "Meghalaya ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.mlcuniv.in"
+},
+{
+"uni_name": "Marwadi University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.marwadiuniversity.ac.in/"
+},
+{
+"uni_name": "Mata Gujri University",
+"state": "Bihar ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.matagujriuniversity.com/"
+},
+{
+"uni_name": "Mata Tripura Sundari Open University",
+"state": "Tripura ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "Matrix SkillTech University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "MATS University ",
+"state": "Chhattisgarh",
+"status": "2(f) & Category-II",
+"uni_type": "Private",
+"url": "http://www.matsuniversity.ac.in"
+},
+{
+"uni_name": "Maulana Azad University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.mauj.ac.in"
+},
+{
+"uni_name": "Maya Devi University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://maya.edu.in/"
+},
+{
+"uni_name": "Medhavi Skills University, Sikkim",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.msu.edu.in"
+},
+{
+"uni_name": "Medi-Caps University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.medicaps.ac.in/"
+},
+{
+"uni_name": "Mewar University",
+"state": "Rajasthan",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.mewaruniversity.org"
+},
+{
+"uni_name": "MGM University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://mgmu.ac.in/"
+},
+{
+"uni_name": "Mind Power University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.mindpoweruniversity.in/"
+},
+{
+"uni_name": "MIT Art Design and Technology University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.mituniversity.edu.in"
+},
+{
+"uni_name": "MIT Vishwaprayag University, Solapur",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.mitvpu.ac.in/"
+},
+{
+"uni_name": "MNR University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.mnruiversity.edu.in"
+},
+{
+"uni_name": "Mody University of Science & Technology",
+"state": "Rajasthan",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.modyuniversity.ac.in/"
+},
+{
+"uni_name": "Mohammad Ali Jauhar University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.jauharuniversity.edu.in"
+},
+{
+"uni_name": "Mohan Babu University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.mbu.asia/"
+},
+{
+"uni_name": "Monad University ",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.monad.edu.in/"
+},
+{
+"uni_name": "Monark University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://monarkuni.ac.in"
+},
+{
+"uni_name": "Motherhood University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.motherhooduniversity.edu.in"
+},
+{
+"uni_name": "Navrachana University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.nuv.ac.in/"
+},
+{
+"uni_name": "Nayanta University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://nayanta.org/"
+},
+{
+"uni_name": "Netaji Subhas University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://nsuniv.ac.in/"
+},
+{
+"uni_name": "NICMAR University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://nicmar.ac.in/"
+},
+{
+"uni_name": "NICMAR University of Construction Studies",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.nicmar.ac.in/"
+},
+{
+"uni_name": "NIILM University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.niilmuniversity.in"
+},
+{
+"uni_name": "NIIT University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.niituniversity.in"
+},
+{
+"uni_name": "NIMS University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.nimsuniversity.org"
+},
+{
+"uni_name": "Nirma University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.nirmauni.ac.in"
+},
+{
+"uni_name": "Nirwan University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.nirwanuniversity.ac.in/"
+},
+{
+"uni_name": "NIST University",
+"state": "Odisha",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.nist.edu/"
+},
+{
+"uni_name": "NMV University",
+"state": "Tamil Nadu ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://nmvuniversity.edu.in/"
+},
+{
+"uni_name": "Noble University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://nobleuniversity.ac.in/"
+},
+{
+"uni_name": "Noida International University",
+"state": "Uttar Pradesh ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://niu.edu.in/"
+},
+{
+"uni_name": "North East Adventist University",
+"state": "Meghalaya ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "North East Christian University",
+"state": "Nagaland ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "North East Frontier Technical University",
+"state": "Arunachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.neftu.edu.in/"
+},
+{
+"uni_name": "O.P. Jindal University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.opju.ac.in"
+},
+{
+"uni_name": "Om Sterling Global University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.osgu.ac.in/"
+},
+{
+"uni_name": "OPJS University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.opjsuniversity.edu.in/"
+},
+{
+"uni_name": "Orchid University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "Oriental University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.orientaluniversity.in"
+},
+{
+"uni_name": "P. P. Savani University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.ppsu.ac.in"
+},
+{
+"uni_name": "P.K. University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://pkuniversity.edu.in/"
+},
+{
+"uni_name": "Pacific Academy of Higher Education  & Research (PAHER)",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "NULL"
+},
+{
+"uni_name": "Pacific Medical University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Pandit Deendayal Energy University (Formerly Pandit Deendayal Petroleum University)",
+"state": "Gujarat ",
+"status": "2(f) & Category-I",
+"uni_type": "Private",
+"url": "http://www.pdpu.ac.in"
+},
+{
+"uni_name": "Pannadhay University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "NULL"
+},
+{
+"uni_name": "Parul University",
+"state": "Gujarat ",
+"status": "2(f) & Category-I",
+"uni_type": "Private",
+"url": "http://www.paruluniversity.ac.in"
+},
+{
+"uni_name": "PDM University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.pdm.ac.in/"
+},
+{
+"uni_name": "People's University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.peoplesuniversity.edu.in"
+},
+{
+"uni_name": "PES University",
+"state": "Karnataka ",
+"status": "2(f) & Category-II",
+"uni_type": "Private",
+"url": "http://www.pes.edu"
+},
+{
+"uni_name": "Phonics University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://phonicsuniversity.com/"
+},
+{
+"uni_name": "Pimpri Chinchwad University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://pcu.edu.in/"
+},
+{
+"uni_name": "Plaksha University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://plaksha.edu.in/#"
+},
+{
+"uni_name": "Plastindia International University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.plastindia.edu.in"
+},
+{
+"uni_name": "Poornima University",
+"state": "Rajasthan",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "https://www.poornima.edu.in/"
+},
+{
+"uni_name": "Pragjyotishpur University",
+"state": "Assam ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://pju.edu.in/"
+},
+{
+"uni_name": "Pratap University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.pratap.edu.in"
+},
+{
+"uni_name": "Presidency  University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://presidencyuniversity.in"
+},
+{
+"uni_name": "Prestige University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://prestigeuniversity.edu.in/"
+},
+{
+"uni_name": "Quantum University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://quantumuniversity.edu.in/"
+},
+{
+"uni_name": "R.N.B. Global University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.rnbglobal.edu.in"
+},
+{
+"uni_name": "Rabindranath Tagore University (formerly known as AISECT University)",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.rntu.ac.in"
+},
+{
+"uni_name": "Radha Govind University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.radhagovinduniversity.com/"
+},
+{
+"uni_name": "Radha Govind University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://rguniversity.org/"
+},
+{
+"uni_name": "Raffles University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.rafflesuniversity.edu.in/"
+},
+{
+"uni_name": "Rai Technology University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://raitechuniversity.in/"
+},
+{
+"uni_name": "Rai University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.raiuniversity.edu"
+},
+{
+"uni_name": "Rajju Shroff Rofel University (RSRU)",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://rsru.edu.in/"
+},
+{
+"uni_name": "Ram Krishna Dharmarth Foundation (RKDF) University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.rkdfuniversity.org/"
+},
+{
+"uni_name": "Rama University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://ramauniversity.ac.in"
+},
+{
+"uni_name": "Ramchandra Chandravansi University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Ramdeobaba University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.rbunagpur.in/"
+},
+{
+"uni_name": "Ras Bihari Bose Subharti university",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://rbbsu.edu.in/"
+},
+{
+"uni_name": "Rayat Bahra Professional University, Hoshiarpur",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://rayatbahrahsp.com/"
+},
+{
+"uni_name": "Rayat Bahra University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.rayatbahrauniversity.edu.in"
+},
+{
+"uni_name": "Renaissance University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://renaissance.ac.in/"
+},
+{
+"uni_name": "Reva University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.reva.edu.in"
+},
+{
+"uni_name": "RIMT University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.rimt.ac.in/"
+},
+{
+"uni_name": "Rishihood University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.rishihood.edu.in"
+},
+{
+"uni_name": "RK University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.rku.ac.in"
+},
+{
+"uni_name": "RKDF University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.rkdf.ac.in"
+},
+{
+"uni_name": "Rungta International Skills University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://rungta.ac.in/"
+},
+{
+"uni_name": "RV University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://rvu.edu.in/"
+},
+{
+"uni_name": "S. K. S. International University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sksinternationaluniversity.ac.in/"
+},
+{
+"uni_name": "S.R. University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Sabarmati University (formerly Calorx Teachers' University)",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sabarmatiuniversity.edu.in"
+},
+{
+"uni_name": "Sage University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://sageuniversity.in/"
+},
+{
+"uni_name": "Sai Nath University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": " http://www.sainathuniversity.com"
+},
+{
+"uni_name": "Sai Tirupati University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.saitirupatiuniversity.ac.in"
+},
+{
+"uni_name": "Sai University",
+"state": "Tamil Nadu ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://saiuniversity.edu.in/"
+},
+{
+"uni_name": "SAM Global University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.samglobaluniversity.ac.in/"
+},
+{
+"uni_name": "Sam Higginbottom University of Agriculture Technology and Sciences",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://shuats.edu.in/"
+},
+{
+"uni_name": "Sandip University",
+"state": "Maharashtra ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "www.sandipuniversity.edu.in"
+},
+{
+"uni_name": "Sandip University",
+"state": "Bihar ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sandipuniversity.edu.in/sijoul/index.php"
+},
+{
+"uni_name": "Sangam University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://sangamuniversity.ac.in"
+},
+{
+"uni_name": "Sanjay Ghodawat University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.sanjayghodawatuniversity.ac.in/"
+},
+{
+"uni_name": "Sanjeev Agrawal Global Educational University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Sanjivani University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sanjivani.edu.in/"
+},
+{
+"uni_name": "Sankalchand Patel University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.spu.ac.in"
+},
+{
+"uni_name": "Sanskaram University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sanskaramuniversity.in/"
+},
+{
+"uni_name": "Sanskriti University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.sanskriti.edu.in/"
+},
+{
+"uni_name": "Sant Baba Bhag Singh University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.sbbsuniversity.ac.in"
+},
+{
+"uni_name": "Sapthagiri NPS University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://snpsu.edu.in/"
+},
+{
+"uni_name": "Sardar Bhagwan Singh University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sbsuniversity.edu.in"
+},
+{
+"uni_name": "Sardar Patel University",
+"state": "Madhya Pradesh ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://spubgt.ac.in/"
+},
+{
+"uni_name": "Sardar Vallabhbhai Global University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://svgu.ac.in/"
+},
+{
+"uni_name": "Sarla Birla University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sbu.ac.in/"
+},
+{
+"uni_name": "Saroj International University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sarojuniversity.edu.in/"
+},
+{
+"uni_name": "Sarvajanik University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sarvajanikuniversity.ac.in/"
+},
+{
+"uni_name": "Sarvepalli Radhakrishnan University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.srku.edu.in/"
+},
+{
+"uni_name": "Saveetha Amaravati University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://sauniv.in/,  http://www.saveethaamaravati.university/"
+},
+{
+"uni_name": "Scope Global Skills University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sgsuniversity.ac.in/"
+},
+{
+"uni_name": "SDGI Global University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sgu.edu.in/"
+},
+{
+"uni_name": "Seacom Skills University",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.seacomskillsuniversity.org/seacomweb/index.php"
+},
+{
+"uni_name": "Sengol International University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sengolinternationaluniversity.edu.in/"
+},
+{
+"uni_name": "Sharda University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.sharda.ac.in"
+},
+{
+"uni_name": "Sharda University Agra",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.agra.sharda.ac.in/"
+},
+{
+"uni_name": "Sharnbasva University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sharnbasvauniversity.edu.in/"
+},
+{
+"uni_name": "Shiv Nadar University",
+"state": "Tamil Nadu ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.snuchennai.edu.in"
+},
+{
+"uni_name": "Shivalik University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sudoon.ac.in/"
+},
+{
+"uni_name": "Shobhit University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.sug.ac.in"
+},
+{
+"uni_name": "Shoolini University of Biotechnology and Management Sciences",
+"state": "Himachal Pradesh ",
+"status": "2(f) & Category-I",
+"uni_type": "Private",
+"url": "http://www.shooliniuniversity.com"
+},
+{
+"uni_name": "Shree Guru Gobind Singh Tricentenary University ",
+"state": "Haryana ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "https://sgtuniversity.ac.in/"
+},
+{
+"uni_name": "Shree Om University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://shreeomuniversity.org/"
+},
+{
+"uni_name": "Shreyarth University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://shreyarthuni.ac.in/"
+},
+{
+"uni_name": "Shri Davara University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://shridavarauniversity.com/"
+},
+{
+"uni_name": "Shri Dharmasthala Manjunatheshwara University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sdmuniversity.edu.in/"
+},
+{
+"uni_name": "Shri Guru Ram Rai University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sgrru.ac.in/"
+},
+{
+"uni_name": "Shri Jagdish Prasad Jhabarmal Tibrewala University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://jjtu.ac.in"
+},
+{
+"uni_name": "Shri Kallaji Vedic Vishvavidyalaya",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Shri Khushal Das University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.skduniversity.com/"
+},
+{
+"uni_name": "Shri Krishna University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.skuindia.com"
+},
+{
+"uni_name": "Shri Ramasamy Memorial University, Sikkim",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.srmus.ac.in"
+},
+{
+"uni_name": "Shri Ramswaroop Memorial University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.srmu.ac.in"
+},
+{
+"uni_name": "Shri Rawatpura Sarkar University",
+"state": "Chhattisgarh",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.sruraipur.ac.in/"
+},
+{
+"uni_name": "Shri Rukmani Dwarkadhish University of Science and Technology",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://srdu.edu.in/"
+},
+{
+"uni_name": "Shri Shankaracharya Professional University",
+"state": "Chhattisgarh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.shrishankaracharyauniversity.com/"
+},
+{
+"uni_name": "Shri Vaishnav Vidyapeeth Vishwavidyalaya",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.svvv.edu.in"
+},
+{
+"uni_name": "Shri Venkateshwara University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.svu.edu.in"
+},
+{
+"uni_name": "Shridhar University ",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.shridharuniversity.ac.in"
+},
+{
+"uni_name": "Shubham University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Shyam University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://shyamuniversity.in/"
+},
+{
+"uni_name": "Sigma University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sigmauniversity.ac.in/"
+},
+{
+"uni_name": "Sikkim Alpine University (Formerly EIILM University) ",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sikkimalpineuniversity.edu.in/"
+},
+{
+"uni_name": "Sikkim Global Technical University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sikkimglobaltechnicaluniversity.co.in/"
+},
+{
+"uni_name": "Sikkim International University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sikkiminternationaluniversity.com/"
+},
+{
+"uni_name": "Sikkim Manipal University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.smu.edu.in"
+},
+{
+"uni_name": "Sikkim Medical Science University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://smsu.edu.in/"
+},
+{
+"uni_name": "Sikkim Organic Agriculture University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://soauniversity.in/"
+},
+{
+"uni_name": "Sikkim Professional University (Formerly Vinayaka Missions Sikkim University)",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.spu.ac"
+},
+{
+"uni_name": "Sikkim Sardar Patel University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.spusikkim.edu.in/"
+},
+{
+"uni_name": "Sikkim Skill University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sikkimskilluniversity.ac.in/"
+},
+{
+"uni_name": "Silicon University",
+"state": "Odisha",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://silicon.ac.in/"
+},
+{
+"uni_name": "Silver Oak University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.silveroakuni.ac.in"
+},
+{
+"uni_name": "Singhania University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.singhaniauniversity.co.in"
+},
+{
+"uni_name": "Sir Padmapat Singhania University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.spsu.ac.in"
+},
+{
+"uni_name": "Sister Nivedita University",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://snuniv.ac.in/"
+},
+{
+"uni_name": "SKIPS University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Smt. Manjira Devi University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.smdu.edu.in/"
+},
+{
+"uni_name": "Somaiya Vidyavihar University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.somaiya.edu/en"
+},
+{
+"uni_name": "Sona Devi University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sonadeviuniversity.com/"
+},
+{
+"uni_name": "Sparsh Himalaya University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://himalayiyauniversity.in/"
+},
+{
+"uni_name": "Spicer Adventist University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.sau.edu.in"
+},
+{
+"uni_name": "Sreenidhi University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://suh.edu.in/"
+},
+{
+"uni_name": "Sri Aurobindo University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sriaurobindouniversity.edu.in/"
+},
+{
+"uni_name": "Sri Balaji University, Pune",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sbup.edu.in/"
+},
+{
+"uni_name": "Sri Guru Granth Sahib World University",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.sggswu.edu.in"
+},
+{
+"uni_name": "Sri Guru Ram Das University of Health Sciences",
+"state": "Punjab ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sgrduhs.in"
+},
+{
+"uni_name": "Sri Jagadhguru Murugarajendra University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Sri Sai University",
+"state": "Himachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.srisaiuniversity.org"
+},
+{
+"uni_name": "Sri Sathya Sai University for Human Excellence",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Sri Satya Sai University of Technology & Medical Sciences",
+"state": "Madhya Pradesh ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://sssutms.co.in"
+},
+{
+"uni_name": "Sri Sri University",
+"state": "Odisha",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://srisriuniversity.edu.in"
+},
+{
+"uni_name": "Sri Venkateshwara University",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://svus.edu.in/"
+},
+{
+"uni_name": "Sri Venkateswaraa University",
+"state": "Tamil Nadu ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://svuniversity.ac.in/"
+},
+{
+"uni_name": "Srinath University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Srinivas University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": " www.srinivasuniversity.edu.in"
+},
+{
+"uni_name": "SRM University",
+"state": "Haryana ",
+"status": "2(f) & 12B Category-II",
+"uni_type": "Private",
+"url": "http://www.srmuniversity.ac.in"
+},
+{
+"uni_name": "SRM University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://srmap.edu.in/"
+},
+{
+"uni_name": "St. Joseph University",
+"state": "Nagaland ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.stjosephuniv.edu.in "
+},
+{
+"uni_name": "St. Joseph University",
+"state": "Tamil Nadu ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sju.ac.in/"
+},
+{
+"uni_name": "St. Joseph's University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "sju.edu.in"
+},
+{
+"uni_name": "St. Mary's Rehabilitation University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://smru.edu.in/"
+},
+{
+"uni_name": "St. Xavier's University, Kolkata",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sxuk.edu.in/default.htm"
+},
+{
+"uni_name": "Starex University",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.starexuniversity.com/"
+},
+{
+"uni_name": "Sunrise University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Surajmal University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Surendranagar University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://suni.ac.in/"
+},
+{
+"uni_name": "Suresh Gyan Vihar University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.gyanvihar.org"
+},
+{
+"uni_name": "Sushant University (Formerly Ansal University)",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://sushantuniversity.edu.in/"
+},
+{
+"uni_name": "Swami Rama Himalayan University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.srhu.edu.in/"
+},
+{
+"uni_name": "Swami Vivekanand University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.svnuniversity.co.in"
+},
+{
+"uni_name": "Swami Vivekanand University",
+"state": "Assam ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://svu.org.in/"
+},
+{
+"uni_name": "Swami Vivekananda Subharti University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://subharti.org/"
+},
+{
+"uni_name": "Swami Vivekananda University",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.swamivivekanandauniversity.ac.in/"
+},
+{
+"uni_name": "Swaminarayan University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Swarnim Startup & Innovation University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.swarrnim.edu.in/"
+},
+{
+"uni_name": "Symbiosis Skills and Professional University (Formerly Symbiosis Skill and Open University)",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.sspu.ac.in"
+},
+{
+"uni_name": "Symbiosis University of Applied Sciences (SUAS)",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.suas.ac.in/"
+},
+{
+"uni_name": "T. S. Mishra University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://tsm.edu.in/"
+},
+{
+"uni_name": "Takshashila University",
+"state": "Tamil Nadu ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://takshashilauniv.ac.in/"
+},
+{
+"uni_name": "Tantia University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://tantiauniversity.com"
+},
+{
+"uni_name": "Team Lease Skills University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Techno Global University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Techno India University",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://technoindiauniversity.ac.in/"
+},
+{
+"uni_name": "Techno India University",
+"state": "Tripura ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.tiut.ac.in/"
+},
+{
+"uni_name": "Teerthanker Mahaveer University",
+"state": "Uttar Pradesh ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://www.tmu.ac.in"
+},
+{
+"uni_name": "The Apollo University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://apollouniversity.edu.in/"
+},
+{
+"uni_name": "The Aryavart International University",
+"state": "Tripura ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://aiuniversity.edu.in/"
+},
+{
+"uni_name": "The Assam Kaziranga University",
+"state": "Assam ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://kazirangauniversity.in/"
+},
+{
+"uni_name": "The Assam Royal Global University",
+"state": "Assam ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.rgu.ac/"
+},
+{
+"uni_name": "The Charutar Vidya Mandal(CVM) University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.cvmu.edu.in"
+},
+{
+"uni_name": "The Dhamma Dipa International Buddhist University",
+"state": "Tripura ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.ddibu.in/"
+},
+{
+"uni_name": "The Global Open University",
+"state": "Nagaland ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://nagaland.net.in"
+},
+{
+"uni_name": "The Global University",
+"state": "Arunachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.theglobaluniversity.edu.in/"
+},
+{
+"uni_name": "The Glocal University",
+"state": "Uttar Pradesh ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "The ICFAI University",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.iudehradun.edu.in/"
+},
+{
+"uni_name": "The ICFAI University",
+"state": "Tripura ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iutripura.edu.in/"
+},
+{
+"uni_name": "The ICFAI University Sikkim",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.iusikkim.edu.in/"
+},
+{
+"uni_name": "The Institute of Chartered Financial Analysts of India University",
+"state": "Meghalaya ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.iumeghalaya.edu.in"
+},
+{
+"uni_name": "The Institute of Chartered Financial Analysts of India University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.iujharkhand.edu.in"
+},
+{
+"uni_name": "The Institute of Chartered Financial Analysts of India University",
+"state": "Mizoram ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.iumizoram.edu.in "
+},
+{
+"uni_name": "The Neotia University",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "www.tnu.in"
+},
+{
+"uni_name": "The Northcap University ( Formerly ITM University)",
+"state": "Haryana ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "http://ncuindia.edu"
+},
+{
+"uni_name": "The Pillai University, Navi Mumbai",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://pillai.edu.in/"
+},
+{
+"uni_name": "The SVKM NMIMS Global University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.svkmnmimsgu.ac.in/"
+},
+{
+"uni_name": "The University of North West Himalayas",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://unwh.edu.in/"
+},
+{
+"uni_name": "The University of Trans-Disciplinary Health Sciences and Technology",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.tdu.edu.in/"
+},
+{
+"uni_name": "Transstadia University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Trident University of Applied Sciences, Sikkim",
+"state": "Sikkim ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "Null"
+},
+{
+"uni_name": "UKA Tarsadia University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://utu.ac.in"
+},
+{
+"uni_name": "United University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://uniteduniversity.edu.in/"
+},
+{
+"uni_name": "Universal Ai University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.universalai.in/"
+},
+{
+"uni_name": "Universal SkillTech University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://universalskilltechuniversity.edu.in/"
+},
+{
+"uni_name": "University of Design, Innovation and Technology",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.udit.edu.in/"
+},
+{
+"uni_name": "University of Engineering & Management",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.jaipur.uem.edu.in"
+},
+{
+"uni_name": "University of Engineering and Management",
+"state": "West Bengal ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://uem.edu.in/uem-kolkata/"
+},
+{
+"uni_name": "University of Patanjali ",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://patanjaliuniversity.com"
+},
+{
+"uni_name": "University of Petroleum and Energy Studies",
+"state": "Uttarakhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.upes.ac.in"
+},
+{
+"uni_name": "University of Science & Technology, Meghalaya",
+"state": "Meghalaya ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "https://ustm.ac.in/"
+},
+{
+"uni_name": "University of Technology",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.uot.edu.in"
+},
+{
+"uni_name": "UPL University of Sustainable Technology",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.upluniversity.ac.in/"
+},
+{
+"uni_name": "Usha Martin University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.umu.ac.in"
+},
+{
+"uni_name": "Uttaranchal University",
+"state": "Uttarakhand ",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "https://www.uudoon.in/"
+},
+{
+"uni_name": "Vanita Vishram Women's University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://vvwusurat.ac.in/"
+},
+{
+"uni_name": "Varun Arjun University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.vau.edu.in/"
+},
+{
+"uni_name": "Vasireddy Venkatadri International Technological University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://vvitu.ac.in/"
+},
+{
+"uni_name": "Veltech University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://veltechrsap.edu.in/"
+},
+{
+"uni_name": "Venkateshwara Open University",
+"state": "Arunachal Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.vou.ac.in"
+},
+{
+"uni_name": "Vidhyadeep University",
+"state": "Gujarat ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.vidhyadeepuni.ac.in/"
+},
+{
+"uni_name": "Vidya University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://vidya.edu.in/"
+},
+{
+"uni_name": "Vidyashilp University",
+"state": "Karnataka ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://vidyashilp.edu.in/"
+},
+{
+"uni_name": "Vijaybhoomi University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://vijaybhoomi.edu.in/"
+},
+{
+"uni_name": "Vikrant University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": ""
+},
+{
+"uni_name": "Vishwakarma University",
+"state": "Maharashtra ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.vupune.ac.in/"
+},
+{
+"uni_name": "VIT Bhopal University",
+"state": "Madhya Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://vitbhopal.ac.in/"
+},
+{
+"uni_name": "VIT-AP University",
+"state": "Andhra Pradesh",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://vitap.ac.in/"
+},
+{
+"uni_name": "Vivek University",
+"state": "Uttar Pradesh ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://www.vivekuniversity.ac.in/"
+},
+{
+"uni_name": "Vivekananda Global University",
+"state": "Rajasthan",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.vgu.ac.in"
+},
+{
+"uni_name": "William Carey University",
+"state": "Meghalaya ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "http://www.williamcareyuniversity.ac.in"
+},
+{
+"uni_name": "World University Of Design",
+"state": "Haryana ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://worlduniversityofdesign.ac.in/"
+},
+{
+"uni_name": "Woxsen University",
+"state": "Telangana",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://woxsen.edu.in"
+},
+{
+"uni_name": "Xavier University, Digha Ghat",
+"state": "Bihar ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://xup.ac.in/"
+},
+{
+"uni_name": "XIM university",
+"state": "Odisha",
+"status": "2(f) & 12B",
+"uni_type": "Private",
+"url": "https://xub.edu.in/"
+},
+{
+"uni_name": "YBN University",
+"state": "Jharkhand ",
+"status": "2(f)",
+"uni_type": "Private",
+"url": "https://ybnu.ac.in/"
+}
+]
+}

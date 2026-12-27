@@ -1,0 +1,286 @@
+{
+ "slug": "pes",
+ "name": "PES University",
+ "city": "Bengaluru",
+ "state": "Karnataka",
+ "website": "https://www.pes.edu",
+ "naac": {
+  "grade": "A+",
+  "year": 2024,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech Computer Science and Engineering – Artificial Intelligence & Machine Learning (CSE-AIML)"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science & Engineering",
+   "Bachelor of Computer Application (BCA)",
+   "Master of Computer Application (MCA)",
+   "M.Tech in Computer Science Engineering (CSE)"
+  ],
+  "ev": [
+   "E2",
+   "E3",
+   "E16"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Centre for Data Science and Applied Machine Learning (CDSAML)",
+   "partner": null,
+   "detail": "Listed among the university's research centres.",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "name": "Centre of Cognitive Computing and Computational Intelligence (C3I)",
+   "partner": null,
+   "detail": "Listed research centre; organised an AI for Manufacturing symposium in February 2026.",
+   "ev": [
+    "E4",
+    "E5"
+   ]
+  },
+  {
+   "name": "Centre for Artificial Intelligence and Machine Learning Applications in Electrical and Electronics Engineering (CAIMLAEEE)",
+   "partner": null,
+   "detail": "Listed research centre.",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "name": "Centre of Excellence in Robotics and Automation",
+   "partner": "KUKA India",
+   "detail": "MoU signed 11 September 2024 to set it up at the Electronic City campus.",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 12147,
+  "basis": "NIRF 2026 Overall submission, sum of 'Total Students' over UG 3/4/5-year and PG 2-year programmes (945+8598+719+1885)",
+  "engineering_ug4_students": 8100,
+  "ev": [
+   "E7",
+   "E8"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2024-25",
+  "graduated_in_time": 1526,
+  "placed": 1068,
+  "higher_studies": 258,
+  "median_salary_inr": 1305000,
+  "basis": "NIRF 2026 Engineering submission",
+  "ev": [
+   "E9"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "KUKA India",
+   "nature": "MoU for Robotics and Automation Centre of Excellence (2024)",
+   "ev": [
+    "E6"
+   ]
+  },
+  {
+   "partner": "HCLTech",
+   "nature": "MoU May 2025 (research, skills); Engineering Design Studio and second MoU September 2025",
+   "ev": [
+    "E10",
+    "E11"
+   ]
+  },
+  {
+   "partner": "Five Threads Foundation (eGov Global)",
+   "nature": "June 2026 MoU on Digital Public Infrastructure student projects and research",
+   "ev": [
+    "E12"
+   ]
+  },
+  {
+   "partner": "Bajaj Auto",
+   "nature": "Bajaj Engineering Skills Training (BEST) partnership",
+   "ev": [
+    "E2"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "LMS",
+   "detail": "PESU Academy digital learning platform",
+   "ev": [
+    "E13"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "curriculum_reform",
+   "detail": "Major-Minor framework lets engineering students add computing/AI minors (B.Tech page, 2026)",
+   "ev": [
+    "E2"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "AI exam, AI interview or AI proctoring tool on campus",
+  "Named ERP or online examination system",
+  "UGC-DEB online degrees",
+  "Incumbent AI ed-tech delivery partner",
+  "GPU/HPC facility with a name",
+  "Separate B.Tech in Data Science"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://pes.edu/naac-overview/",
+   "title": "NAAC | PES University",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "NAAC A+. The linked scanned certificate (pes.edu/naac/upload/AccreditationOutcomes/CertificateOfAccreditation/NAAC_ACCREDITATION.pdf, read visually) shows CGPA 3.34, dated 7 June 2024, valid to 6 June 2029.",
+   "anchor": "A+",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://pes.edu/btech/",
+   "title": "Bachelor of Technology (B.Tech)",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "B.Tech specialisations including CSE-AIML; Bajaj training partnership; Major-Minor framework.",
+   "anchor": "CSE-AIML",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://pes.edu/programs/",
+   "title": "All Programs",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "Programme list with BCA and MCA.",
+   "anchor": "Master of Computer Application (MCA)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://research.pes.edu/centres/",
+   "title": "Research Centres",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "Names of research centres.",
+   "anchor": "Centre of Cognitive Computing and Computational Intelligence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://news.pes.edu/12004/",
+   "title": "Symposium 2.0 on AI in the Manufacturing Industry",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "C3I organised the February 2026 AI symposium.",
+   "anchor": "AI for Manufacturing Industry",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://news.pes.edu/11573/",
+   "title": "MoU with KUKA in Robotics",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "KUKA MoU for a centre of excellence.",
+   "anchor": "KUKA India Limited",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://pes.edu/naac/upload/nirf/NIRF%202026%20PES%20University%20Overall.pdf",
+   "title": "NIRF 2026 Overall submission",
+   "publisher": "PES University",
+   "source_type": "nirf_submission",
+   "supports": "Total students by programme level.",
+   "anchor": "8598",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://pes.edu/naac/upload/nirf/NIRF%202026%20PES%20University%20Engineering.pdf",
+   "title": "NIRF 2026 Engineering submission",
+   "publisher": "PES University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year engineering total students.",
+   "anchor": "8100",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://pes.edu/naac/upload/nirf/NIRF%202026%20PES%20University%20Engineering.pdf",
+   "title": "NIRF 2026 Engineering submission",
+   "publisher": "PES University",
+   "source_type": "nirf_submission",
+   "supports": "2024-25 UG placement, higher studies and median salary.",
+   "anchor": "1305000",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://news.pes.edu/11805/",
+   "title": "PES University and HCL Tech sign MoU",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "HCL Tech MoU May 2025.",
+   "anchor": "MoU with HCL Tech",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://news.pes.edu/11907/",
+   "title": "Engineering Design Studio launch with HCLTech",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "Studio and MoU September 2025.",
+   "anchor": "Engineering Design Studio",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://news.pes.edu/12095/",
+   "title": "PES University partners with eGov Global",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "eGov Global MoU June 2026.",
+   "anchor": "Five Threads Foundation",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E13",
+   "url": "https://pes.edu/",
+   "title": "PES University home page",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "PESU Academy platform named.",
+   "anchor": "PESU Academy",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E16",
+   "url": "https://pes.edu/mtech/",
+   "title": "Master of Technology (M.Tech)",
+   "publisher": "PES University",
+   "source_type": "official_university",
+   "supports": "M.Tech CSE with machine intelligence and cybersecurity areas.",
+   "anchor": "M.Tech in Computer Science Engineering",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

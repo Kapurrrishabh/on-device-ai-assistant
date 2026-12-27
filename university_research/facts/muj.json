@@ -1,0 +1,232 @@
+{
+ "slug": "muj",
+ "name": "Manipal University Jaipur",
+ "city": "Jaipur",
+ "state": "Rajasthan",
+ "website": "https://jaipur.manipal.edu",
+ "naac": {
+  "grade": "A+",
+  "year": 2020,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech in Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+   "B.Tech in Computer Science and Engineering (Data Science)",
+   "B.Tech (Robotics and Artificial Intelligence)",
+   "M.Tech in Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+   "M.Tech (Data Science)"
+  ],
+  "other_computing": [
+   "B.Tech (Computer Science & Engineering)",
+   "B.Tech (Computer and Communication Engineering)",
+   "B.Tech in Computer Science and Engineering (IoT and Intelligent Systems)",
+   "B.Tech Computer Science and Engineering (Cyber Security)",
+   "B.Tech (Information Technology)",
+   "M.Tech (Computer Science and Engineering)",
+   "Bachelor of Computer Applications (BCA)",
+   "BCA (Hons) (Software Product Engineering)",
+   "Master of Computer Applications (MCA)"
+  ],
+  "ev": [
+   "E2",
+   "E3"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "AI & Computing Innovation Lab",
+   "partner": null,
+   "detail": "Postgraduate lab with 15 RTX 3060 workstations, listed by the AI & ML department.",
+   "ev": [
+    "E6"
+   ]
+  },
+  {
+   "name": "High Performance Computing Lab",
+   "partner": null,
+   "detail": "CSE department HPC lab using VMware cloud servers.",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "name": "Centre of Excellence (Department of IT)",
+   "partner": "Celebal Technologies",
+   "detail": "Training centre on latest technologies; the page does not say it is AI-specific.",
+   "ev": [
+    "E8"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 11865,
+  "basis": "NIRF 2024 Overall submission, sum of 'Total Students' over UG and PG programmes (excludes Ph.D); no 2025 submission found on the university site",
+  "engineering_ug4_students": 7073,
+  "ev": [
+   "E4",
+   "E5"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2022-23",
+  "graduated_in_time": 1256,
+  "placed": 1099,
+  "higher_studies": 157,
+  "median_salary_inr": 795000,
+  "basis": "NIRF 2024 Engineering submission",
+  "ev": [
+   "E5"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "Celebal Technologies",
+   "nature": "Centre of Excellence in the IT department for student training",
+   "ev": [
+    "E8"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "Online degrees delivered with Online Manipal, including BCA and MCA",
+   "ev": [
+    "E3",
+    "E10"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "July 2026: MoU with Rajasthan Agriculture Department on AI-enabled smart farming, including a planned Centre of Excellence.",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "type": "curriculum_reform",
+   "detail": "November 2026: AI and Generative AI electives announced for five online degree programmes.",
+   "ev": [
+    "E10"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "NIRF 2025 submission on jaipur.manipal.edu (latest posted is 2024; nirfindia.org refused automated access)",
+  "Current NAAC validity or re-accreditation after the 2020 grade",
+  "Named LMS, ERP or online exam system",
+  "AI tool deployed campus-wide",
+  "Incumbent AI edtech delivery partner",
+  "Documented regulatory or legal risk (one search)",
+  "PG program list beyond those named"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.devdiscourse.com/article/education/899493-manipal-university-jaipur-becomes-dirst-university-in-rajasthan-to-receive-naac-a-accreditation",
+   "title": "MUJ becomes first University in Rajasthan to receive NAAC A+ accreditation",
+   "publisher": "Devdiscourse",
+   "source_type": "news",
+   "supports": "A news item dated 3 March 2020 reports NAAC A+ with 3.28 out of 4.",
+   "anchor": "3.28 out of 4",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://jaipur.manipal.edu/programs.php",
+   "title": "Programs offered",
+   "publisher": "Manipal University Jaipur",
+   "source_type": "official_university",
+   "supports": "Lists B.Tech CSE (AI & ML), B.Tech CSE (Data Science), M.Tech CSE (AI & ML), M.Tech (Data Science) and other programmes.",
+   "anchor": "M.Tech (Data Science)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://jaipur.manipal.edu/",
+   "title": "MUJ home page menu",
+   "publisher": "Manipal University Jaipur",
+   "source_type": "official_university",
+   "supports": "Menu lists B.Tech (Robotics and AI), CSE, CCE, Cyber Security, IoT, BCA, MCA, and online BCA/MCA with Online Manipal.",
+   "anchor": "Online Courses",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://jaipur.manipal.edu/img/pdf/nirf-home/MUJ%20Overall.pdf",
+   "title": "Submitted Institute Data for NIRF 2024: Overall",
+   "publisher": "Manipal University Jaipur",
+   "source_type": "nirf_submission",
+   "supports": "Total students by level: 2893, 7461, 871, 45, 595. PDF pages are images, so the anchor was read by eye and is not text-searchable.",
+   "anchor": "7461",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://jaipur.manipal.edu/img/pdf/nirf-home/MUJ%20Eng.pdf",
+   "title": "Submitted Institute Data for NIRF 2024: Engineering",
+   "publisher": "Manipal University Jaipur",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year: 7073 students; 2022-23 graduates 1256, placed 1099, higher studies 157, median 795000. Image-only PDF, anchor read by eye.",
+   "anchor": "795000",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://jaipur.manipal.edu/fosta/department-of-artifitial-intelligence-machine-learning.php",
+   "title": "Department of Artificial Intelligence & Machine Learning",
+   "publisher": "Manipal University Jaipur",
+   "source_type": "official_university",
+   "supports": "Describes an AI & Computing Innovation Lab for postgraduates with 15 workstations (i7 12th Gen, 32GB, RTX 3060).",
+   "anchor": "AI & Computing Innovation Lab",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://jaipur.manipal.edu/fosta/department-of-Computer-Science-Engineering.php",
+   "title": "Department of Computer Science and Engineering",
+   "publisher": "Manipal University Jaipur",
+   "source_type": "official_university",
+   "supports": "Describes a High Performance Computing Lab using VMware cloud servers.",
+   "anchor": "High Performance Computing Lab",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://jaipur.manipal.edu/fosta/department-of-information-technology.php",
+   "title": "Department of Information Technology",
+   "publisher": "Manipal University Jaipur",
+   "source_type": "official_university",
+   "supports": "States Celebal Technologies has established a Centre of Excellence to train students.",
+   "anchor": "Celebal Technologies has established Centre of Excellence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://www.tribuneindia.com/news/business/manipal-university-jaipur-and-rajasthan-agriculture-department-sign-mou-to-promote-ai-driven-agricultural-innovation",
+   "title": "MUJ and Rajasthan Agriculture Department sign MoU",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "11 July 2026: MoU for AI-enabled smart farming research and to establish an agriculture Centre of Excellence (planned).",
+   "anchor": "July 11:",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://www.tripurastarnews.com/manipal-university-jaipur-enhances-online-degree-programmes-with-ai-and-emerging-technology-electives-to-meet-evolving-industry-needs/",
+   "title": "MUJ enhances online degree programmes with AI electives",
+   "publisher": "Tripura Star News (press release)",
+   "source_type": "news",
+   "supports": "20 November 2026: AI and Generative AI electives added to online MBA, MCA, BCA, MCom and MA Economics.",
+   "anchor": "five of its online degree programmes",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

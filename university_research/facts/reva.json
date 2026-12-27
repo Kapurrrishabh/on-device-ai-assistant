@@ -1,0 +1,329 @@
+{
+ "slug": "reva",
+ "name": "REVA University",
+ "city": "Bengaluru",
+ "state": "Karnataka",
+ "website": "https://www.reva.edu.in",
+ "naac": {
+  "grade": "A+",
+  "year": 2024,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech. in Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+   "B.Tech. in Computer Science and Engineering (Artificial Intelligence and Data Science)",
+   "B. Tech in Robotics and Artificial Intelligence",
+   "BCA - Artificial Intelligence & Machine Learning",
+   "Bachelor in Science (Data Science)",
+   "Master of Science in Data Science"
+  ],
+  "other_computing": [
+   "B.Tech. in Computer Science and Engineering",
+   "B.Tech CSE (Internet of Things and Cyber Security including Block Chain Technology)",
+   "B.Tech. CSE (Quantum Computing)",
+   "B.Tech. in Information Science and Engineering",
+   "B.Tech. in Computer Science and Information Technology",
+   "Bachelor of Computer Applications (BCA)",
+   "BCA - Cyber Security and Ethical Hacking",
+   "B.Sc. Computer Science (Cyber Security)",
+   "B.Sc. Computer Science (Cloud computing and Big Data)",
+   "M.Tech in Computer Science and Engineering",
+   "Master of Computer Applications (MCA)"
+  ],
+  "ev": [
+   "E2"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Centre of Excellence in Computational Intelligence",
+   "partner": null,
+   "detail": "AI, NLP, fuzzy systems, self-driving research lab with 22 desktops.",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "name": "Centre of Excellence in IoT and Robotic Process Automation",
+   "partner": null,
+   "detail": "Robotics, IoT and RPA research lab.",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "name": "Robotics and Automation Lab",
+   "partner": "IIT Bombay e-Yantra",
+   "detail": "Set up 2016 in the School of ECE; AI and swarm robotics thrust areas.",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "name": "Salesforce Academia Centre of Excellence",
+   "partner": "Salesforce",
+   "detail": "Powered by Agentforce for Education (July 2026).",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "name": "Center of Excellence in AI and Deep Technologies",
+   "partner": "CloudxLab",
+   "detail": "Set up under a 2020 MoU; current status not confirmed.",
+   "ev": [
+    "E5"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 15127,
+  "basis": "NIRF 2026 Overall submission, sum of 'Total Students' over UG 3/4/5-year and PG 1/2/3-year programmes (4327+7738+739+25+2267+31)",
+  "engineering_ug4_students": 7638,
+  "ev": [
+   "E6",
+   "E7"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2024-25",
+  "graduated_in_time": 1794,
+  "placed": 1456,
+  "higher_studies": 280,
+  "median_salary_inr": 718000,
+  "basis": "NIRF 2026 Engineering submission",
+  "ev": [
+   "E8"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "Salesforce",
+   "nature": "REVAion platform, Academia CoE, Salesforce in B.Tech curriculum, student lifecycle system",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "partner": "NXP Semiconductors",
+   "nature": "Centre of Excellence in Microelectronics and IoT Systems (2019)",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "partner": "Toyota Kirloskar Motor",
+   "nature": "REVA-Toyota Centre of Excellence (automobile engines)",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "partner": "CloudxLab",
+   "nature": "2020 MoU: AI and deep technologies CoE and courses",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "DivyaSree",
+   "nature": "Supports Centres of Excellence in infrastructure, smart technologies, manufacturing (2026)",
+   "ev": [
+    "E9"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "ERP",
+   "detail": "Salesforce-based Student Lifecycle Management (SLCM): admissions, academics, examinations, placements",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "category": "LMS",
+   "detail": "LMS and Logisys (Exam) portals linked on the site",
+   "ev": [
+    "E10"
+   ]
+  },
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "REVA University Online: UGC-entitled online degrees including MCA and MBA",
+   "ev": [
+    "E11"
+   ]
+  },
+  {
+   "category": "AI_tool_on_campus",
+   "detail": "REVAion AI-powered engagement platform (launched July 2026)",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "category": "AI_tool_on_campus",
+   "detail": "RIA, an AI-powered humanoid assistant developed at RACE (January 2026)",
+   "ev": [
+    "E12"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "July 2026: launched REVAion with Salesforce",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "type": "curriculum_reform",
+   "detail": "May 2026 release: AI integrated across disciplines ('Core with AI')",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "CloudxLab (2020) co-delivers AI/deep technology courses",
+   "ev": [
+    "E5"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "AI exam, AI interview or AI proctoring tool",
+  "Regulatory, legal or reputational issue (one search, none found)",
+  "Named GPU/HPC facility",
+  "Current status of the CloudxLab CoE"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://race.reva.edu.in/race-lab/a-naac-ranking-for-reva-university",
+   "title": "A+ NAAC Ranking for REVA University",
+   "publisher": "REVA University",
+   "source_type": "official_university",
+   "supports": "A+ in first NAAC cycle, post dated 16 April 2024.",
+   "anchor": "A+ Grade in the first cycle",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.reva.edu.in/course-list/undergraduate-programmes",
+   "title": "Course list",
+   "publisher": "REVA University",
+   "source_type": "official_university",
+   "supports": "Programme names across UG, PG and PhD.",
+   "anchor": "Robotics and Artificial Intelligence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.reva.edu.in/centres-of-excellence",
+   "title": "Centres Of Excellence",
+   "publisher": "REVA University",
+   "source_type": "official_university",
+   "supports": "Computational Intelligence, IoT/RPA, NXP, Toyota, Robotics lab.",
+   "anchor": "Centre of Excellence in Computational Intelligence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://smestreet.in/technology/reva-university-and-salesforce-unveil-revaion-to-deliver-ai-powered-student-experiences-across-the-campus-lifecycle-12181707",
+   "title": "REVA University and Salesforce unveil REVAion",
+   "publisher": "SMEStreet",
+   "source_type": "news",
+   "supports": "REVAion launch, SLCM, Salesforce Academia CoE.",
+   "anchor": "REVAion",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://cloudxlab.com/blog/reva-university-partners-with-cloudxlab-for-setting-up-center-of-excellence-in-ai-and-deep-technologies/",
+   "title": "REVA University partners with CloudxLab",
+   "publisher": "CloudxLab (partner)",
+   "source_type": "news",
+   "supports": "2020 MoU for AI CoE and courses.",
+   "anchor": "Center of Excellence in AI and Deep Technologies",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://files.reva.ac.in/uploads/images/69d3603ede0ec1775460414.pdf",
+   "title": "NIRF 2026 Overall submission",
+   "publisher": "REVA University",
+   "source_type": "nirf_submission",
+   "supports": "Total students by programme level.",
+   "anchor": "7738",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://files.reva.ac.in/uploads/images/69d35fd59707d1775460309.pdf",
+   "title": "NIRF 2026 Engineering submission",
+   "publisher": "REVA University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year engineering total students.",
+   "anchor": "7638",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://files.reva.ac.in/uploads/images/69d35fd59707d1775460309.pdf",
+   "title": "NIRF 2026 Engineering submission",
+   "publisher": "REVA University",
+   "source_type": "nirf_submission",
+   "supports": "2024-25 placement, higher studies, median salary.",
+   "anchor": "718000",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://www.tribuneindia.com/news/business/reva-university-strengthens-future-ready-education-through-ai-integrated-learning-interdisciplinary-programmes-and-innovation-driven-academic-ecosystems/",
+   "title": "REVA University Strengthens Future-ready Education",
+   "publisher": "The Tribune (advertorial press release)",
+   "source_type": "news",
+   "supports": "DivyaSree centres and AI-integrated curriculum.",
+   "anchor": "DivyaSree-supported Centres of Excellence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://www.reva.edu.in/centres-of-excellence",
+   "title": "REVA site portal menu",
+   "publisher": "REVA University",
+   "source_type": "official_university",
+   "supports": "Portal links: SLCM, Logisys (Exam), LMS.",
+   "anchor": "Logisys (Exam)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://online.reva.edu.in/",
+   "title": "REVA University Online | UGC-Entitled Online Degrees",
+   "publisher": "REVA University",
+   "source_type": "official_university",
+   "supports": "UGC-entitled online degrees.",
+   "anchor": "UGC Entitled",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://race.reva.edu.in/race-lab/ria%E2%80%93reva-intelligent-assistant/",
+   "title": "RIA – REVA Intelligent Assistant",
+   "publisher": "REVA University",
+   "source_type": "official_university",
+   "supports": "AI humanoid developed at RACE, 9 January 2026.",
+   "anchor": "AI-powered humanoid",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

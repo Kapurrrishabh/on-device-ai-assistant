@@ -1,0 +1,190 @@
+{
+ "slug": "arkajain",
+ "name": "ARKA JAIN University",
+ "city": "Jamshedpur",
+ "state": "Jharkhand",
+ "website": "https://www.arkajainuniversity.ac.in",
+ "naac": {
+  "grade": "A",
+  "year": null,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B. Tech in Artificial Intelligence and Machine Learning",
+   "B. Tech in Artificial Intelligence and Data Science in association with IBM",
+   "BCA – Artificial Intelligence and Deep Learning (Honours with Research) in association with IBM",
+   "MCA in Artificial Intelligence and Deep Learning in association with IBM"
+  ],
+  "other_computing": [
+   "B. Tech in Computer Science and Engineering",
+   "BCA (Honours with Research)",
+   "BCA – Cyber Security (Honours with Research) in association with Cyber Dojo",
+   "M. Tech in Computer Science and Engineering",
+   "Diploma in Computer Science and Engineering"
+  ],
+  "ev": [
+   "E3"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "IBM Software Lab on Emerging Technology",
+   "partner": "IBM",
+   "detail": "On-campus lab for cloud computing, data science, cyber security, AI and analytics.",
+   "ev": [
+    "E2"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": null,
+  "basis": null,
+  "engineering_ug4_students": null,
+  "ev": []
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": null,
+  "graduated_in_time": null,
+  "placed": null,
+  "higher_studies": null,
+  "median_salary_inr": null,
+  "basis": null,
+  "ev": []
+ },
+ "industry_partners": [
+  {
+   "partner": "IBM",
+   "nature": "Joint B.Tech AI&DS, BCA and MCA AI&DL programmes, curriculum, delivery by IBM experts, certifications, software lab; IBM CIO also listed as a recruiter",
+   "ev": [
+    "E2",
+    "E4",
+    "E7"
+   ]
+  },
+  {
+   "partner": "Cyber Dojo",
+   "nature": "BCA Cyber Security programme",
+   "ev": [
+    "E3"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "ARKA JAIN Online: UGC-DEB approved online degrees (MBA, BBA, BCA, MCA and others)",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "category": "LMS",
+   "detail": "LMS-based learning portal for online programmes (site refers to SWAYAM LMS)",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "category": "ERP",
+   "detail": "UMS hosted on MasterSoft ERP (aju.mastersofterp.in)",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "IBM has been the joint delivery partner for AI programmes since academic year 2023-24.",
+   "ev": [
+    "E2",
+    "E4"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "NAAC accreditation year and CGPA on an official page",
+  "NIRF data submission (the PDF links on arkajainuniversity.ac.in returned 403)",
+  "Total student strength",
+  "Engineering placement, higher studies and median salary in NIRF format",
+  "Online or AI-proctored examination system",
+  "Regulatory or legal issues (one search, none found)"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.arkajainuniversity.ac.in/about/naac",
+   "title": "NAAC",
+   "publisher": "ARKA JAIN University",
+   "source_type": "official_university",
+   "supports": "NAAC A grade, first cycle (no year or CGPA on the page)",
+   "anchor": "accredited with A Grade by NAAC in the first cycle",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.arkajainuniversity.ac.in/schools-departments/school-of-Engineering-and-Technology/btech-ai-ds-ibm",
+   "title": "B.Tech AI and Data Science in association with IBM",
+   "publisher": "ARKA JAIN University",
+   "source_type": "official_university",
+   "supports": "Joint engineering programme with IBM from 2023-24; IBM Software Lab on Emerging Technology on campus; IBM delivers the curriculum",
+   "anchor": "IBM Software Lab on Emerging Technology",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.arkajainuniversity.ac.in/",
+   "title": "Home page programme menu",
+   "publisher": "ARKA JAIN University",
+   "source_type": "official_university",
+   "supports": "Programme list including B.Tech AI & ML, CSE, AI & DS (IBM), BCA, BCA Cyber Security (Cyber Dojo), BCA AI & DL (IBM), MCA AI & DL (IBM)",
+   "anchor": "B. Tech in Artificial Intelligence and Machine Learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.arkajainuniversity.ac.in/schools-departments/school-of-IT/bca-ai-dl-ibm",
+   "title": "BCA AI & Deep Learning with IBM",
+   "publisher": "ARKA JAIN University",
+   "source_type": "official_university",
+   "supports": "BCA curriculum co-developed with IBM, with IBM certifications",
+   "anchor": "co-developed with the tech-giant IBM",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://onlineaju.ac.in/",
+   "title": "ARKA JAIN Online",
+   "publisher": "ARKA JAIN University",
+   "source_type": "official_university",
+   "supports": "UGC-DEB approved online degrees with an LMS",
+   "anchor": "Distance Education Bureau (DEB)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.arkajainuniversity.ac.in/",
+   "title": "Home page UMS link",
+   "publisher": "ARKA JAIN University",
+   "source_type": "official_university",
+   "supports": "University management system link pointing to aju.mastersofterp.in",
+   "anchor": "UMS",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.arkajainuniversity.ac.in/placement/placement-status",
+   "title": "Placement Status",
+   "publisher": "ARKA JAIN University",
+   "source_type": "official_university",
+   "supports": "Company-wise placement list up to 2026 with streams and CTC, including IBM CIO recruiting B.Tech CSE",
+   "anchor": "IBM CIO",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

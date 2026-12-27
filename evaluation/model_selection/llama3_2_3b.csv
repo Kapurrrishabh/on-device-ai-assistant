@@ -1,0 +1,43 @@
+﻿id,difficulty,question,expected,expected_pages,criteria,status,answer,retrieved_pages,cited_pages,citations_valid,page_hit,page_recall,auto_score,score,hallucination,review_note,drafted_claim,draft,seconds,retrieval_s,first_word_s,peak_total_mb,peak_app_mb,peak_ollama_mb,best_similarity,gated,prompt_tokens,answer_tokens
+D01,easy,How many credits is the Operating Systems course?,4 credits.,18 27 114,,Supported,The Operating Systems course has 4 credits. [1][2][4] Not stated: the credits of the Professional Elective-II and Open Elective-II courses.,114 18 115 27 115,114 18 27,3/3,True,1.0,1.0,1.0,,,True,"The Operating Systems course has 4 credits [1, 2, 4]. Not stated: the credits of the Professional Elective-II and Open Elective-II courses.",4.463,0.081,3.474,2760,66,2694,0.632,False,1344,36
+D02,easy,How many credits is one hour of practical work per week worth?,0.5 credit.,15,,Supported,One hour of practical work per week is worth 0.5 credits. [1],15 25 26 25 79,15,1/1,True,1.0,1.0,1.0,,,True,"According to passage [1], one hour of practical work per week is worth 0.5 credits [1].",3.577,0.094,2.948,2870,62,2808,0.431,False,1150,24
+D03,easy,Which hardware boards are used in the IoT labs?,Raspberry Pi and Arduino.,105,,Supported,"Raspberry Pi, Arduino. [1]",105 105 104 78 104,105,1/1,True,1.0,1.0,1.0,,,True,"Raspberry Pi [1], Arduino [1].",3.444,0.045,3.174,2798,62,2736,0.479,False,1235,11
+D04,easy,How many lectures and tutorials are in the Universal Human Values II course?,28 lectures and 14 tutorials.,65,,Supported,The course has 28 lectures and 14 tutorials. [1],65 65 65 68 69,65,1/1,True,1.0,1.0,1.0,,,True,The course has 28 lectures and 14 tutorials [2].,3.699,0.067,3.346,2765,62,2703,0.741,False,1290,14
+D05,easy,Which hashing algorithms are covered in Data and Internet Security?,"MD5, SHA1, SHA2 and SHA3.",113,,Supported,"The hashing algorithms covered in Data and Internet Security are MD5, SHA1, SHA2, and SHA3. [1][2]",113 113 114 114 113,113 113,2/2,True,1.0,1.0,1.0,,,True,"The hashing algorithms covered in Data and Internet Security are MD5, SHA1, SHA2, and SHA3 [1, 2].",3.603,0.087,2.839,2883,62,2820,0.615,False,1160,29
+D06,hard,How many students should one faculty mentor and one senior student buddy each look after?,"About 20 per mentor, about 5 per buddy.",152,,Supported,"One faculty mentor is expected to look after 20 students, and one senior student buddy is expected to look after 5 students. [5][3]",147 152 152 154 153,153 152,2/2,True,1.0,1.0,1.0,,,True,"One faculty mentor is expected to look after 20 students [5], and one senior student buddy is expected to look after 5 students [3].",3.059,0.056,2.241,2856,61,2795,0.498,False,954,31
+D07,hard,Compare the number of courses and total credits of Basic Science and Engineering Science.,"Basic Science: 5 courses, 23 credits. Engineering Science: 6 courses, 22 credits.",17,,Supported,"Number of courses:
+Basic Science: 5 [1]
+Engineering Science: 6 [2]
+Total credits:
+Basic Science: 23 [1]
+Engineering Science: 22 [2]",17 17 15 15 25,17 17,2/2,True,1.0,1.0,1.0,,,True,"Number of courses:
+Basic Science: 5
+Engineering Science: 6
+
+Total credits:
+Basic Science: 23
+Engineering Science: 22",4.623,0.082,3.782,2842,62,2780,0.676,False,1424,31
+D08,hard,Does the document give the same credits for Environmental Science everywhere?,"No: 0 in the tables, 3 on the syllabus page.",20 26 89,,Not found,I could not find this in the document.,89 89 90 91 15,,0/0,True,0.333,0.0,0.0,,,True,"The document does not give the same credits for Environmental Science everywhere. 
+
+The course has 3 credits [2], but the total credits for the course are 163* [5], which includes other categories.",4.596,0.097,3.421,2875,62,2813,0.482,False,1305,43
+D09,hard,In which semester is the Independent Project placed?,"The course list says Semester III, the semester table says Semester IV.",19 26 99,,Supported,The Independent Project is placed in Semester IV. [1],99 26 19 21 27,99,1/1,True,1.0,0.5,0.5,,,True,The Independent Project is placed in Semester IV [1].,3.299,0.083,2.994,2832,62,2770,0.534,False,1143,12
+D10,hard,Which courses are taught in Semester VI?,"Data and Internet Security, Operating Systems, Computer Networks, Professional Elective II, Open Elective II.",27,,Partially supported,"The courses taught in Semester VI are:
+- PC302: Data and Internet Security [1]
+- PC304: Operating Systems [1]
+- PC306: Computer Networks [1]
+- XXNNN: Professional Elective –II [1]
+- XXNNN: Open Elective -II [1]
+Not stated: The course code XXNNN for Professional Elective –II and Open Elective -II.",27 27 115 26 116,27,1/1,True,1.0,1.0,1.0,,,True,"The courses taught in Semester VI are:
+
+- PC302: Data and Internet Security
+- PC304: Operating Systems
+- PC306: Computer Networks
+- XXNNN: Professional Elective –II
+- XXNNN: Open Elective -II
+Not stated: The course code XXNNN for Professional Elective –II and Open Elective -II.",5.79,0.072,3.666,2862,62,2801,0.691,False,1376,76
+D11,absent,What is the hostel fee per semester?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,26 26 26 25 25,,0/0,False,,1.0,1.0,,,True,Not stated: Total hostel fee per semester.,3.895,0.064,3.638,2846,62,2784,0.337,False,1328,10
+D12,absent,How many seats are approved for this programme?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,17 25 15 15 122,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,3.34,0.126,3.282,2880,61,2819,0.403,False,1162,3
+D13,absent,What average salary do graduates of this programme earn?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,148 5 57 98 45,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,2.845,0.124,2.784,2868,61,2807,0.365,False,1052,3
+D14,absent,How many credits is the Quantum Computing course?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,17 18 18 31 17,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,3.341,0.042,3.284,2865,62,2803,0.508,False,1398,3
+D15,absent,Which professor teaches the Machine Learning course at IIT Hyderabad?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,143 96 137 139 140,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,3.004,0.044,2.942,2863,62,2801,0.418,False,1157,3
+D16,absent,What is the weather like in New Delhi in December?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,91 89 91 20 109,,0/0,False,,1.0,1.0,,,False,,0.067,0.067,,2818,62,2756,0.152,True,,

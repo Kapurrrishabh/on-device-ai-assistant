@@ -1,0 +1,258 @@
+{
+ "slug": "mitwpu",
+ "name": "Dr. Vishwanath Karad MIT World Peace University",
+ "city": "Pune",
+ "state": "Maharashtra",
+ "website": "https://mitwpu.edu.in",
+ "naac": {
+  "grade": null,
+  "year": null,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech Computer Science and Engineering (Artificial Intelligence and Data Science)",
+   "B.Tech Electronics and Communication Engineering (Artificial Intelligence and Machine Learning)",
+   "M.Tech. Artificial Intelligence and Machine Learning",
+   "M.Tech Computer Science and Engineering (Artificial Intelligence and Optimization Methods)",
+   "M.Tech Computer Science and Engineering (Data Science And Analytics)",
+   "B.Sc. (Hons.) Data Science and Big Data Analytics",
+   "M.Sc. Data Science and Big Data Analytics",
+   "M.Sc. Mathematics and Data Science",
+   "B.Sc. (Hons.) Applied Statistics and Data Analytics",
+   "BBA (Hons.) Artificial Intelligence and Business Intelligence",
+   "BBA (Hons.) Business Analytics",
+   "MBA Business Analytics"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science and Engineering",
+   "B.Tech CSE (Cloud Computing)",
+   "B.Tech CSE (Cyber Security and Forensics)",
+   "B.Tech CSE (Quantum Computing)",
+   "B.Tech Electrical and Computer Engineering",
+   "B.Tech Mechanical Engineering (Robotics and Automation)",
+   "M.Tech CSE (Cyber Security)",
+   "M.Tech CSE (Data Centre Systems Engineering)",
+   "BCA (Hons)",
+   "MCA",
+   "B.Sc. (Hons.) Computer Science",
+   "M.Sc. Computer Science",
+   "M.Sc. Cyber Security and Digital Forensics"
+  ],
+  "ev": [
+   "E2",
+   "E3"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Centre for Artificial Intelligence and Law (CAIL)",
+   "partner": null,
+   "detail": "School of Law centre inaugurated 3 October 2025.",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "name": "NVIDIA CUDA Parallel / Distributed Computing for AI and ML",
+   "partner": "NVIDIA",
+   "detail": "Listed among industry labs/collaborations; the page does not give facility details.",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "name": "IBM Center of Excellence",
+   "partner": "IBM",
+   "detail": "Listed among collaborations; AI focus not stated on the page.",
+   "ev": [
+    "E5"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 22540,
+  "basis": "NIRF 2026 Overall submission (posted by the university), sum of 'Total Students' over UG, PG and integrated programmes, excludes Ph.D",
+  "engineering_ug4_students": 6602,
+  "ev": [
+   "E7",
+   "E6"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2024-25",
+  "graduated_in_time": 1538,
+  "placed": 844,
+  "higher_studies": 214,
+  "median_salary_inr": 600000,
+  "basis": "NIRF 2026 Engineering submission",
+  "ev": [
+   "E6"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "IBM",
+   "nature": "Center of Excellence",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "NVIDIA",
+   "nature": "CUDA parallel/distributed computing for AI and ML",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "Tata Technologies",
+   "nature": "lab",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "AMDOCS",
+   "nature": "Innovation Centre",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "NIRVAA Solutions",
+   "nature": "MoU and co-run M.Tech in Data Centre Systems Engineering",
+   "ev": [
+    "E8"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "online_exam",
+   "detail": "On-campus and off-campus digital examinations with system-generated papers from question banks, on the student's own device, proctored",
+   "ev": [
+    "E10"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "October 2025: inaugurated Centre for Artificial Intelligence and Law.",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "type": "curriculum_reform",
+   "detail": "July 2026: launched M.Tech CSE (Data Centre Systems Engineering) with NIRVAA, framed around AI-powered data centre infrastructure.",
+   "ev": [
+    "E8"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "NAAC grade on any official page (aggregators conflict: A, A+, A++), left null",
+  "UGC-DEB online degrees",
+  "Campus-wide AI tool",
+  "Incumbent AI edtech delivery partner",
+  "UGC or court action naming MIT-WPU (one search)"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://mitwpu.edu.in/about-us/iqac",
+   "title": "IQAC",
+   "publisher": "Dr. Vishwanath Karad MIT World Peace University",
+   "source_type": "official_university",
+   "supports": "IQAC page speaks of 'accreditation readiness'; no NAAC grade is stated.",
+   "anchor": "accreditation readiness",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://mitwpu.edu.in/programmes/undergraduate",
+   "title": "Undergraduate Programmes",
+   "publisher": "Dr. Vishwanath Karad MIT World Peace University",
+   "source_type": "official_university",
+   "supports": "Lists B.Tech CSE (AI and Data Science), B.Tech ECE (AI and ML), BCA, BBA AI and Business Intelligence and other computing degrees.",
+   "anchor": "Artificial Intelligence and Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://mitwpu.edu.in/programmes/postgraduate",
+   "title": "Postgraduate Programmes",
+   "publisher": "Dr. Vishwanath Karad MIT World Peace University",
+   "source_type": "official_university",
+   "supports": "Lists M.Tech AI and ML, M.Tech CSE specialisations, M.Sc Data Science, MCA, MBA Business Analytics.",
+   "anchor": "Data Centre Systems Engineering",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://mitwpu.edu.in/mit-wpu-school-of-law-inaugurates-centre-for-artificial-intelligence-and-law",
+   "title": "School of Law inaugurates Centre for Artificial Intelligence and Law",
+   "publisher": "Dr. Vishwanath Karad MIT World Peace University",
+   "source_type": "official_university",
+   "supports": "CAIL inaugurated 3 October 2025.",
+   "anchor": "3 October 2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://mitwpu.edu.in/sustainability/collaborations-and-mous",
+   "title": "Collaborations and MoUs",
+   "publisher": "Dr. Vishwanath Karad MIT World Peace University",
+   "source_type": "official_university",
+   "supports": "Lists Tata Technologies Lab, IBM Center of Excellence, AMDOCS Innovation Centre and NVIDIA CUDA computing for AI and ML.",
+   "anchor": "IBM Center of Excellence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://mitwpu.edu.in/uploads/images/Engineering-2026-NIRF-Report.pdf",
+   "title": "Submitted Institute Data for NIRF 2026: Engineering",
+   "publisher": "Dr. Vishwanath Karad MIT World Peace University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year: 6602 students; 2024-25 graduates 1538, placed 844, higher studies 214, median 600000.",
+   "anchor": "600000(Six Lakh)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://mitwpu.edu.in/uploads/images/Overall-2026-NIRF-Report.pdf",
+   "title": "Submitted Institute Data for NIRF 2026: Overall",
+   "publisher": "Dr. Vishwanath Karad MIT World Peace University",
+   "source_type": "nirf_submission",
+   "supports": "Total students by level: 7121, 8525, 603, 5921, 301, 69.",
+   "anchor": "8525",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://mitwpu.edu.in/news/mit-wpu-signs-mou-with-nirvaa-solutions-to-launch-indias-first-mtech-in-data-centre-systems-engineering",
+   "title": "MoU with NIRVAA Solutions",
+   "publisher": "Dr. Vishwanath Karad MIT World Peace University",
+   "source_type": "official_university",
+   "supports": "16 July 2026: MoU and launch of M.Tech CSE (Data Centre Systems Engineering) with NIRVAA.",
+   "anchor": "Jul 16, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://mitwpu.edu.in/academics/mode-of-exams",
+   "title": "Mode of Exams",
+   "publisher": "MIT World Peace University",
+   "source_type": "official_university",
+   "supports": "Digital examinations on and off campus, question banks, proctoring",
+   "anchor": "On-campus digital examinations",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

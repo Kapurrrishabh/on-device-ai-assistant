@@ -1,0 +1,607 @@
+{
+ "name": "hard_hybrid",
+ "set": "dev_hard",
+ "ran_at": "2026-12-27T11:59:05+00:00",
+ "settings": {
+  "llm_model": "qwen3.5:2b-q4_K_M",
+  "embed_model": "embeddinggemma:300m-qat-q8_0",
+  "chunk_size": 900,
+  "chunk_overlap": 150,
+  "retrieval": "hybrid",
+  "prompt": "v1",
+  "think": "off",
+  "top_k": 5,
+  "min_similarity": 0.3,
+  "num_ctx": 4096,
+  "max_answer_tokens": 2400,
+  "temperature": 0.0,
+  "seed": 7
+ },
+ "fingerprint": {
+  "app_code": "97ca3b5215d271c1",
+  "questions": "a6d731b0ce39f857"
+ },
+ "model": {
+  "model": "qwen3.5:2b-q4_K_M",
+  "parameters": 1881825088,
+  "quantization": "Q4_K_M",
+  "family": "qwen35",
+  "context_length": 262144,
+  "licence": "Apache License",
+  "remote": false,
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ]
+ },
+ "ollama": "0.40.26",
+ "index": {
+  "document": "AICTE_BTech_CSE_AI_DS_Model_Curriculum_2021.pdf",
+  "sha256": "2b60b80659a47056f5465ae55fa525b6d7447fbcd3981f4d28a72b6675d83dcc",
+  "pages": 157,
+  "pages_with_passages": 118,
+  "chunks": 376,
+  "chunk_size": 900,
+  "chunk_overlap": 150,
+  "embed_model": "embeddinggemma:300m-qat-q8_0",
+  "vector_size": 768,
+  "built_at": "2026-12-27T11:19:08+00:00",
+  "build_seconds": 14.1
+ },
+ "machine": {
+  "system": "macOS-26.7.3-arm64-arm-64bit",
+  "chip": "arm64",
+  "on_battery": true,
+  "before": {
+   "ram_total_mb": 8192,
+   "ram_available_mb": 681,
+   "swap_used_mb": 3522,
+   "load_1min": 2.64
+  },
+  "after": {
+   "ram_total_mb": 8192,
+   "ram_available_mb": 728,
+   "swap_used_mb": 4016,
+   "load_1min": 3.1
+  }
+ },
+ "loaded_models": [
+  {
+   "name": "qwen3.5:2b-q4_K_M",
+   "size_mb": 1640
+  },
+  {
+   "name": "embeddinggemma:300m-qat-q8_0",
+   "size_mb": 396
+  }
+ ],
+ "summary": {
+  "questions": 9,
+  "accuracy": {
+   "value": 0.5556,
+   "hits": 5,
+   "of": 9
+  },
+  "accuracy_easy": {
+   "value": null,
+   "hits": 0,
+   "of": 0
+  },
+  "accuracy_hard": {
+   "value": 0.5556,
+   "hits": 5,
+   "of": 9
+  },
+  "mean_score": 0.5556,
+  "retrieval_hit": {
+   "value": 0.7778,
+   "hits": 7,
+   "of": 9
+  },
+  "page_recall": 0.6574,
+  "citation_validity": {
+   "value": 1.0,
+   "hits": 8,
+   "of": 8
+  },
+  "citation_accuracy": {
+   "value": 0.875,
+   "hits": 7,
+   "of": 8
+  },
+  "citation_coverage": {
+   "value": 0.8333,
+   "hits": 5,
+   "of": 6
+  },
+  "abstention": {
+   "value": null,
+   "hits": 0,
+   "of": 0
+  },
+  "hallucination": {
+   "value": null,
+   "hits": 0,
+   "of": 0
+  },
+  "hallucination_before_checks": {
+   "value": null,
+   "hits": 0,
+   "of": 0
+  },
+  "wrong_refusals": {
+   "value": 0.3333,
+   "hits": 3,
+   "of": 9
+  },
+  "unsupported_claims": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 6
+  },
+  "unflagged_claims": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 6
+  },
+  "seconds_mean": 5.62,
+  "seconds_median": 5.93,
+  "seconds_max": 7.12,
+  "peak_memory_mb": 2825,
+  "peak_app_mb": 61,
+  "peak_ollama_mb": 2764
+ },
+ "rows": [
+  {
+   "id": "D17",
+   "difficulty": "hard",
+   "question": "Which semester has the lowest total number of credits, and what is that total?",
+   "expected": "Semester VIII with 16 credits.",
+   "expected_pages": [
+    27
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "The lowest total number of credits is 4, which occurs in Semester I for the course \"Mathematics-I\". [3]",
+   "draft": "The lowest total number of credits is 4, which occurs in Semester I for the course \"Mathematics-I\" [3].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    15,
+    15,
+    17,
+    19,
+    17
+   ],
+   "page_hit": false,
+   "page_recall": 0.0,
+   "citations": [
+    {
+     "page": 17,
+     "chunk": "p017-01",
+     "valid": true,
+     "expected_page": false,
+     "quote": "Course Code: BS103 | Course Title: Mathematics-I | L: 3 | T: 1 | P: 0 | Semester: I | Credits: 4 … Course Code: BS104 | Course Title: Mathematics-II | L: 3 | T: 1 | P: 0 | Semester: II | Credits: 4 … Course Code: BS201 | Course Title: Mathematics-III | L: 3 | T: 1 | P: 0 | Semester: III | Credits: 4 … Total Credits | Credits: 23"
+    }
+   ],
+   "auto_score": 0.0,
+   "score": 0.0,
+   "missing_facts": [
+    1,
+    2
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.437,
+   "seconds": 7.122,
+   "retrieval_s": 0.138,
+   "first_word_s": 6.018,
+   "prompt_tokens": 1487,
+   "answer_tokens": 27,
+   "peak_total_mb": 2461,
+   "peak_app_mb": 60,
+   "peak_ollama_mb": 2401
+  },
+  {
+   "id": "D18",
+   "difficulty": "hard",
+   "question": "How do the total credits of Semester IV and Semester V compare?",
+   "expected": "Semester IV 20.5, Semester V 22.",
+   "expected_pages": [
+    26
+   ],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "The total credits for Semester IV are 20.5 [4], while the total credits for Semester V are 31 [2]. Interpretation: The total credits in Semester V (31) are greater than those in Semester IV (20.5).",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    19,
+    26,
+    19,
+    26,
+    18
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [],
+   "auto_score": 0.0,
+   "score": 0.0,
+   "missing_facts": [
+    1,
+    2
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "The model drafted an answer, but it could not be matched to the document, so it is not shown."
+   ],
+   "gated": false,
+   "best_similarity": 0.541,
+   "seconds": 6.627,
+   "retrieval_s": 0.092,
+   "first_word_s": 4.817,
+   "prompt_tokens": 1345,
+   "answer_tokens": 56,
+   "peak_total_mb": 2468,
+   "peak_app_mb": 60,
+   "peak_ollama_mb": 2408
+  },
+  {
+   "id": "D19",
+   "difficulty": "hard",
+   "question": "Do students earn more credits from professional electives or from open electives, and how many from each?",
+   "expected": "Professional 18, open 15.",
+   "expected_pages": [
+    15,
+    18,
+    19
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "Students earn 15 credits from Open Electives and 18 credits from Professional Electives. [2][4]",
+   "draft": "Students earn 15 credits from Open Electives [2] and 18 credits from Professional Electives [4].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    19,
+    19,
+    117,
+    18,
+    18
+   ],
+   "page_hit": true,
+   "page_recall": 0.667,
+   "citations": [
+    {
+     "page": 19,
+     "chunk": "p019-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "OPEN ELECTIVE COURSES [OE] … The open elective courses in the curriculum are designed for a student to widen his … (ii) Credits: 15 … Course Code$: XXNNN | Course Title: Open Elective - I | L: 3 | T: 0 | P: 0 | Semester: V | Year: 3rd | Credits: 3"
+    },
+    {
+     "page": 18,
+     "chunk": "p018-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "PROFESSIONAL ELECTIVE COURSES [PE] … (ii) Credits: 18 … Course Code*: XXNNN | Course Title: Professional Elective - VI | L: 3 | T: 0 | P: 0 | Semester: VIII | Credits: 3 … Total Credits | Credits: 18"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.57,
+   "seconds": 4.773,
+   "retrieval_s": 0.108,
+   "first_word_s": 3.981,
+   "prompt_tokens": 1214,
+   "answer_tokens": 26,
+   "peak_total_mb": 2497,
+   "peak_app_mb": 60,
+   "peak_ollama_mb": 2436
+  },
+  {
+   "id": "D20",
+   "difficulty": "hard",
+   "question": "Which basic science courses carry 5.5 credits, and in which semesters are they taught?",
+   "expected": "Physics-I in Semester I and Chemistry-I in Semester II.",
+   "expected_pages": [
+    17,
+    25
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "The Basic Science courses carrying 5.5 credits are Physics-I (BS101) and Chemistry-I (BS102). [1] They are taught in Semester I for Physics-I and Semester II for Chemistry-I. [1][2]",
+   "draft": "Based on the provided passages, the Basic Science courses carrying 5.5 credits are Physics-I (BS101) and Chemistry-I (BS102). They are taught in Semester I for Physics-I and Semester II for Chemistry-I [1][2].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    17,
+    25,
+    25,
+    15,
+    17
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 17,
+     "chunk": "p017-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: BS101 | Course Title: Physics-I | L: 3 | T: 1 | P: 3 | Semester: I | Credits: 5.5 … Course Code: BS102 | Course Title: Chemistry-I | L: 3 | T: 1 | P: 3 | Semester: II | Credits: 5.5"
+    },
+    {
+     "page": 25,
+     "chunk": "p025-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "SEMESTER II"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.633,
+   "seconds": 5.958,
+   "retrieval_s": 0.059,
+   "first_word_s": 4.283,
+   "prompt_tokens": 1548,
+   "answer_tokens": 55,
+   "peak_total_mb": 2569,
+   "peak_app_mb": 60,
+   "peak_ollama_mb": 2508
+  },
+  {
+   "id": "D21",
+   "difficulty": "hard",
+   "question": "Compare Operating Systems and Computer Networks by credits and by weekly practical hours.",
+   "expected": "Both 4 credits and 2 practical hours.",
+   "expected_pages": [
+    18,
+    27,
+    114,
+    116
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "Operating Systems has 4 credits while Computer Networks has 4 credits. [1] Operating Systems has 2 weekly practical hours while Computer Networks has 2 weekly practical hours. [1]",
+   "draft": "Operating Systems has 4 credits [1] while Computer Networks has 4 credits [1]. Operating Systems has 2 weekly practical hours [1] while Computer Networks has 2 weekly practical hours [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    27,
+    25,
+    116,
+    26,
+    18
+   ],
+   "page_hit": true,
+   "page_recall": 0.75,
+   "citations": [
+    {
+     "page": 27,
+     "chunk": "p027-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: PC304 | Course Title: Operating Systems | Weekly Hours: 5 | L: 3 | T: 0 | P: 2 | C: 4 … Course Code: PC306 | Course Title: Computer Networks | Weekly Hours: 5 | L: 3 | T: 0 | P: 2 | C: 4 … TOTAL | Weekly Hours: 21 | L: 15 | T: 0 | P: 4 | C: 17"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.526,
+   "seconds": 5.932,
+   "retrieval_s": 0.085,
+   "first_word_s": 4.688,
+   "prompt_tokens": 1543,
+   "answer_tokens": 43,
+   "peak_total_mb": 2646,
+   "peak_app_mb": 60,
+   "peak_ollama_mb": 2585
+  },
+  {
+   "id": "D22",
+   "difficulty": "hard",
+   "question": "How many hours do the Literature module and the Creative Practices module of the induction program get?",
+   "expected": "30 and 49 hours.",
+   "expected_pages": [
+    151
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "The Literature module has 30 hours, and the Creative Practices module has 49 hours. [1]",
+   "draft": "The Literature module [1] has 30 hours, and the Creative Practices module [1] has 49 hours.",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    151,
+    151,
+    151,
+    20,
+    149
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 151,
+     "chunk": "p151-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "SIP Module 7: Literature / Literary Activities 30 hours … SIP Module 8: Creative Practices 49 hours"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.649,
+   "seconds": 4.353,
+   "retrieval_s": 0.099,
+   "first_word_s": 3.55,
+   "prompt_tokens": 1218,
+   "answer_tokens": 27,
+   "peak_total_mb": 2633,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2572
+  },
+  {
+   "id": "D23",
+   "difficulty": "hard",
+   "question": "Which audit courses are there, and in which semester is each one taught?",
+   "expected": "Sports and Yoga (I), Environmental Science (IV), Indian Constitution (V).",
+   "expected_pages": [
+    20
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "The audit courses listed are Sports and Yoga (AU101) and Environmental Science (AU202), with Indian Constitution (AU301). [1] These courses are taught in Semester I, IV, and V respectively. [1]",
+   "draft": "The audit courses listed are Sports and Yoga (AU101) and Environmental Science (AU202), with Indian Constitution (AU301). These courses are taught in Semester I, IV, and V respectively [1].",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    20,
+    26,
+    26,
+    16,
+    15
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 20,
+     "chunk": "p020-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: AU101 | Course Title: Sports and Yoga | L: 3 | T: 0 | P: 0 | Semester: I | Credits: 0 … Course Code: AU202 | Course Title: Environmental Science | L: 3 | T: 0 | P: 0 | Semester: IV | Credits: 0 … Course Code: AU301 | Course Title: Indian Constitution | L: 3 | T: 0 | P: 0 | Semester: V | Credits: 0"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.605,
+   "seconds": 4.79,
+   "retrieval_s": 0.086,
+   "first_word_s": 3.189,
+   "prompt_tokens": 1032,
+   "answer_tokens": 49,
+   "peak_total_mb": 2685,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2624
+  },
+  {
+   "id": "D24",
+   "difficulty": "hard",
+   "question": "Is the Design Thinking course placed in the same semester throughout the document?",
+   "expected": "No: the course list says Semester II, the semester table says Semester I.",
+   "expected_pages": [
+    16,
+    25
+   ],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "The course is not stated to be placed in the same semester throughout the document; it appears only in the first two passages [1] and [2], while other passages [3] through [5] do not mention a specific semester designation. Not stated: Semester",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    49,
+    49,
+    49,
+    50,
+    50
+   ],
+   "page_hit": false,
+   "page_recall": 0.0,
+   "citations": [],
+   "auto_score": 0.0,
+   "score": 0.0,
+   "missing_facts": [
+    1,
+    2,
+    3
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.62,
+   "seconds": 4.892,
+   "retrieval_s": 0.079,
+   "first_word_s": 3.124,
+   "prompt_tokens": 985,
+   "answer_tokens": 54,
+   "peak_total_mb": 2755,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2694
+  },
+  {
+   "id": "D25",
+   "difficulty": "hard",
+   "question": "How do the weekly practical hours of Programming for Problem Solving and Applied Digital Logic Design differ?",
+   "expected": "4 hours and 2 hours.",
+   "expected_pages": [
+    17,
+    25
+   ],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "The document does not contain information about \"Programming for Problem Solving.\" It only lists the course code, title, and weekly hours for \"Applied Digital Logic Design\" (4 hours) and \"Introduction to Data Structures and Algorithms\" (4 hours).\n\nNot stated: Programming for Problem Solving",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    78,
+    25,
+    77,
+    78,
+    25
+   ],
+   "page_hit": true,
+   "page_recall": 0.5,
+   "citations": [],
+   "auto_score": 0.0,
+   "score": 0.0,
+   "missing_facts": [
+    1,
+    2
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.486,
+   "seconds": 6.119,
+   "retrieval_s": 0.097,
+   "first_word_s": 4.234,
+   "prompt_tokens": 1298,
+   "answer_tokens": 60,
+   "peak_total_mb": 2825,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 2764
+  }
+ ]
+}

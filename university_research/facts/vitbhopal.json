@@ -1,0 +1,242 @@
+{
+ "slug": "vitbhopal",
+ "name": "VIT Bhopal University",
+ "city": "Sehore (near Bhopal)",
+ "state": "Madhya Pradesh",
+ "website": "https://vitbhopal.ac.in",
+ "naac": {
+  "grade": null,
+  "year": null,
+  "ev": []
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech CSE (Artificial Intelligence & Machine Learning)",
+   "B.Tech ECE (AI and Cybernetics)",
+   "B.Tech Mechanical Engineering (AI & Robotics)",
+   "Int. M.Tech Artificial Intelligence",
+   "Integrated M.Tech CSE (Computational & Data Science)",
+   "M.Tech Artificial Intelligence & Data Science",
+   "Integrated M.Tech. AI and Bioinformatics"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science & Engineering",
+   "B.Tech CSE in Cyber Security & Digital Forensics",
+   "B.Tech CSE in Cloud Computing & Automation",
+   "B.Tech CSE in Education Technology",
+   "B.Tech CSE in Gaming Technology",
+   "B.Tech CSE in E-Commerce Technology",
+   "B.Tech CSE in Health Informatics",
+   "MCA - Master of Computer Applications"
+  ],
+  "ev": [
+   "E1",
+   "E2",
+   "E3",
+   "E4",
+   "E5",
+   "E6",
+   "E7",
+   "E8",
+   "E9",
+   "E10"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "High-Performance Computing Lab",
+   "partner": null,
+   "detail": "Lab available to AI & ML students",
+   "ev": [
+    "E11"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": null,
+  "basis": null,
+  "engineering_ug4_students": null,
+  "ev": []
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": null,
+  "graduated_in_time": null,
+  "placed": null,
+  "higher_studies": null,
+  "median_salary_inr": null,
+  "basis": null,
+  "ev": []
+ },
+ "industry_partners": [
+  {
+   "partner": "BioSolveIT GmbH",
+   "nature": "MoU: computational drug discovery (training, research access)",
+   "ev": [
+    "E13"
+   ]
+  }
+ ],
+ "digital": [],
+ "strategy_signals": [
+  {
+   "type": "other",
+   "detail": "SECURE Centre of Excellence (cyber security) listed in research.",
+   "ev": [
+    "E12"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "NAAC grade on an official page (aggregators conflict: A vs A++, A++ may be the Vellore campus)",
+  "NIRF 2025 data submission for the Bhopal university",
+  "total student strength",
+  "UG engineering placement/median salary (only all-programme counts and averages, E16)",
+  "named AI centre of excellence",
+  "LMS / ERP / online exam system",
+  "outcome of the state show-cause process"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://vitbhopal.ac.in/schools/scai/ai-ml",
+   "title": "B.Tech CSE in AI & Machine Learning",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "B.Tech CSE (AI & ML) programme.",
+   "anchor": "B.Tech CSE in AI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://vitbhopal.ac.in/schools/seee/ai-cybernetics",
+   "title": "B.Tech ECE (AI and Cybernetics)",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "B.Tech ECE (AI and Cybernetics).",
+   "anchor": "B.Tech ECE (AI and Cybernetics)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://vitbhopal.ac.in/schools/smec/ai-robotics",
+   "title": "B.Tech Mechanical Engineering AI & Robotics",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "B.Tech Mechanical Engineering (AI & Robotics).",
+   "anchor": "B.Tech Mechanical Engineering",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://vitbhopal.ac.in/schools/scai/int-mtech-artificial-intelligence",
+   "title": "Int. M.Tech Artificial Intelligence",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "Integrated M.Tech AI.",
+   "anchor": "Int. M.Tech Artificial Intelligence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://vitbhopal.ac.in/schools/scai/int-mtech-computational-data-science",
+   "title": "Integrated M.Tech CSE (Computational & Data Science)",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "Integrated M.Tech Computational & Data Science.",
+   "anchor": "Integrated M.Tech CSE (Computational",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://vitbhopal.ac.in/schools/scai/mtech-ai-data-science",
+   "title": "M.Tech Artificial Intelligence & Data Science",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "M.Tech AI & Data Science.",
+   "anchor": "M.Tech Artificial Intelligence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://vitbhopal.ac.in/schools/sbet/int-mtech-ai-bioinformatics",
+   "title": "Integrated M.Tech AI and Bioinformatics",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "Integrated M.Tech AI and Bioinformatics.",
+   "anchor": "Integrated M.Tech. AI and Bioinformatics",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://vitbhopal.ac.in/schools/scope/cse-core",
+   "title": "B.Tech Computer Science & Engineering",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "Core B.Tech CSE.",
+   "anchor": "B.Tech Computer Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://vitbhopal.ac.in/schools/scope/mca",
+   "title": "MCA",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "MCA programme.",
+   "anchor": "MCA - Master of Computer Applications",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://vitbhopal.ac.in/schools/scai/cyber-security-digital-forensics",
+   "title": "B.Tech CSE in Cyber Security & Digital Forensics",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "B.Tech CSE Cyber Security; other CSE variants are linked from the schools pages.",
+   "anchor": "B.Tech CSE in Cyber Security",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://vitbhopal.ac.in/schools/scai/ai-ml",
+   "title": "B.Tech CSE in AI & Machine Learning",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "States access to high-configuration coding labs and a High-Performance Computing Lab.",
+   "anchor": "High-Performance Computing Lab",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://vitbhopal.ac.in/research",
+   "title": "Research at VIT Bhopal",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "Research page refers to a SECURE Centre of Excellence for cyber-security research and training.",
+   "anchor": "SECURE Centre of Excellence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E13",
+   "url": "https://biospectrumindia.com/news/16/29039/vit-bhopal-university-inks-mou-with-germanys-biosolveit-gmbh-to-advance-computational-drug-discovery.html",
+   "title": "VIT Bhopal University inks MoU with BioSolveIT",
+   "publisher": "BioSpectrum India",
+   "source_type": "news",
+   "supports": "MoU with BioSolveIT (Germany) on computational drug discovery.",
+   "anchor": "BioSolveIT",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E16",
+   "url": "https://vitbhopal.ac.in/placements",
+   "title": "Placements",
+   "publisher": "VIT Bhopal University",
+   "source_type": "official_university",
+   "supports": "Class of 2025: 1,385 students placed (all programmes), average package shown, no median.",
+   "anchor": "1,385",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

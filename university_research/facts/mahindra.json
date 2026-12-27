@@ -1,0 +1,188 @@
+{
+ "slug": "mahindra",
+ "name": "Mahindra University",
+ "city": "Hyderabad",
+ "state": "Telangana",
+ "website": "https://www.mahindrauniversity.edu.in",
+ "naac": {
+  "grade": null,
+  "year": null,
+  "ev": []
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech Artificial Intelligence",
+   "M.Tech Artificial Intelligence and Data Science"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science and Engineering",
+   "B.Tech Electronics & Computer Engineering",
+   "B.Tech Computation & Mathematics",
+   "M.Tech Computer Science and Engineering"
+  ],
+  "ev": [
+   "E1",
+   "E2"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Centre for Artificial Intelligence & Supercomputing",
+   "partner": null,
+   "detail": "Has a named Dean; shown to BFSI leaders at a November 2026 conclave.",
+   "ev": [
+    "E3",
+    "E4"
+   ]
+  },
+  {
+   "name": "Quantum Lab",
+   "partner": null,
+   "detail": "Shown during the November 2026 conclave.",
+   "ev": [
+    "E4"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": null,
+  "basis": "No NIRF total obtained (university site and nirfindia.org refused automated access)",
+  "engineering_ug4_students": null,
+  "ev": []
+ },
+ "placement": {
+  "programme": "UG 4-year",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 640,
+  "placed": 301,
+  "higher_studies": null,
+  "median_salary_inr": 1005000,
+  "basis": "NIRF 2025 figures as reported by an aggregator (PaGaLGuY, column '2024', row 'Total Students' taken as graduating cohort); official PDF not opened",
+  "ev": [
+   "E5",
+   "E6"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "Octave Intelligence",
+   "nature": "MoU (December 2026): AI/ML and software engineering research use cases, mentoring, possible internships",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "partner": "Tech Mahindra",
+   "nature": "Co-hosted GCC Financial Services Conclave 2026 on AI-led innovation",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "partner": "IIT Hyderabad",
+   "nature": "MoU (January 2026): spoke institute for Critical Minerals CoE, incl. AI in mining",
+   "ev": [
+    "E7"
+   ]
+  }
+ ],
+ "digital": [],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "December 2026 AI/ML research MoU with Octave",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "type": "other",
+   "detail": "November 2026 AI-focused industry conclave with Tech Mahindra",
+   "ev": [
+    "E4"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "University website refused automated access (HTTP 403); nirfindia.org also returned 403",
+  "NAAC grade: only unverified, conflicting aggregator claims (A++ / A+)",
+  "Total student strength and engineering UG count",
+  "Higher-studies count",
+  "LMS/ERP/online exam/AI tool",
+  "Incumbent AI ed-tech delivery partner",
+  "Current (2026) B.Tech list; latest opened source is the 2022-23 intake"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.bweducation.com/article/mahindra-university-open-admissions-to-btech-programs-436803",
+   "title": "Mahindra University Open Admissions To BTech Programs",
+   "publisher": "BW Education",
+   "source_type": "news",
+   "supports": "B.Tech specialisations for 2022-23.",
+   "anchor": "Artificial Intelligence (AI)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.dqindia.com/mahindra-university-invites-applications-for-mtech-program-in-artificial-intelligence-and-data-science/",
+   "title": "MTech in Artificial Intelligence and Data Science",
+   "publisher": "DQ India",
+   "source_type": "news",
+   "supports": "M.Tech programmes announced June 2022.",
+   "anchor": "MTech in Artificial Intelligence and Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://smestreet.in/technology/octave-intelligence-mahindra-university-ai-research-partnership-12868414",
+   "title": "Octave and Mahindra University Sign AI Research MoU",
+   "publisher": "SMEStreet",
+   "source_type": "news",
+   "supports": "Octave MoU and the AI centre's Dean.",
+   "anchor": "Centre for Artificial Intelligence & Supercomputing",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.techmahindra.com/insights/news/techm-university-bring-gcc-leaders-together-explore-ai-led-innovation/",
+   "title": "Tech Mahindra and Mahindra University GCC conclave",
+   "publisher": "Tech Mahindra",
+   "source_type": "news",
+   "supports": "Conclave; tour of AI centre and Quantum Lab.",
+   "anchor": "Center for AI and Supercomputing",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.pagalguy.com/colleges/mahindra-university-hyderabad/placements",
+   "title": "Mahindra University Placements",
+   "publisher": "PaGaLGuY",
+   "source_type": "aggregator",
+   "supports": "UG median from NIRF 2025.",
+   "anchor": "INR 10.05 LPA",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.pagalguy.com/colleges/mahindra-university-hyderabad/placements",
+   "title": "UG 4-Year Placement Summary",
+   "publisher": "PaGaLGuY",
+   "source_type": "aggregator",
+   "supports": "2024: 640 students, 301 placed.",
+   "anchor": "301",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.indianweb2.com/2026/01/iit-hyderabad-and-mahindra-university.html",
+   "title": "IIT Hyderabad and Mahindra University Collaborate",
+   "publisher": "IndianWeb2",
+   "source_type": "news",
+   "supports": "IITH MoU.",
+   "anchor": "SPOKE Institute",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

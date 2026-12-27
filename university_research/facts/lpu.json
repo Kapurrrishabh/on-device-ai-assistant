@@ -1,0 +1,291 @@
+{
+ "slug": "lpu",
+ "name": "Lovely Professional University",
+ "city": "Phagwara",
+ "state": "Punjab",
+ "website": "https://www.lpu.in",
+ "naac": {
+  "grade": "A++",
+  "year": 2023,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech CSE (Artificial Intelligence and Machine Learning)",
+   "B.Tech CSE (Artificial Intelligence and Data Science)",
+   "B.Tech CSE (Artificial Intelligence and Data Engineering)",
+   "B.Tech CSE (Artificial Intelligence and Data Analytics)",
+   "B.Tech CSE (AI and Cloud Computing)",
+   "B.Tech CSE (Artificial Intelligence and Robotics)",
+   "B.Tech CSE (Artificial Intelligence and FinTech)",
+   "B.Tech CSE (Artificial Intelligence and DevOps) with Xebia",
+   "B.Tech CSE (Generative Artificial Intelligence)",
+   "B.Tech CSE (Data Science, ML and AI)",
+   "B.Tech CSE (Hons) (Data Science and Data Engineering)",
+   "B.Tech CSE (Hons) (AI and Cyber Security)",
+   "BCA (Artificial Intelligence and Machine Learning)",
+   "BCA (Data Science)",
+   "MCA (Hons) Machine Learning and Artificial Intelligence",
+   "MCA (Hons) Data Science",
+   "MCA (AI and Data Analytics)",
+   "M.Tech Data Science and Analytics",
+   "M.Tech Machine Learning and Artificial Intelligence",
+   "M.Tech Robotics and Artificial Intelligence",
+   "M.Sc Data Science",
+   "MBA Data Science and Artificial Intelligence"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science and Engineering",
+   "B.Tech Computer Science and Business Systems",
+   "BCA",
+   "BCA (Cyber Security, CompTIA tie-up)",
+   "MCA",
+   "MCA (Hons) Cyber Security",
+   "B.Sc IT",
+   "B.Sc Computer Science (Cyber Security)",
+   "M.Tech Information Security and Cyber Forensics"
+  ],
+  "ev": [
+   "E2",
+   "E3",
+   "E4"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "NVIDIA AI Data Center",
+   "partner": "NVIDIA",
+   "detail": "Announced February 2022. Whether it operates today was not confirmed.",
+   "ev": [
+    "E13"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 35676,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' over all UG+PG programme levels (computed from the table), 2023-24",
+  "engineering_ug4_students": 18640,
+  "ev": [
+   "E5",
+   "E6"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 3891,
+  "placed": 2754,
+  "higher_studies": 158,
+  "median_salary_inr": 800000,
+  "basis": "NIRF 2025 Engineering submission",
+  "ev": [
+   "E6"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "Xebia",
+   "nature": "B.Tech CSE (AI and DevOps) specialisation in tie-up",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "partner": "Quantiphi",
+   "nature": "B.Tech in AI and Data Analytics in collaboration",
+   "ev": [
+    "E4"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "ERP",
+   "detail": "UMS (university management system / portal) used for student communication",
+   "ev": [
+    "E12"
+   ]
+  },
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "LPU Online UGC-entitled programmes",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "category": "online_exam",
+   "detail": "Proctored online end-term exams with video recording (online programmes)",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "category": "LMS",
+   "detail": "Online LMS for LPU Online learners",
+   "ev": [
+    "E7"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "curriculum_reform",
+   "detail": "May 2025: launched new AI-focused B.Tech and MBA programmes",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "Existing programme delivery tie-ups: Quantiphi (AI and Data Analytics), Xebia (AI and DevOps)",
+   "ev": [
+    "E3",
+    "E4"
+   ]
+  },
+  {
+   "type": "other",
+   "detail": "February 2026: 15 student AI projects shown at India AI Impact Summit",
+   "ev": [
+    "E8"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "detail": "June 2025: NCTE withdrew recognition of the M.Ed (Part Time) course.",
+   "ev": [
+    "E11"
+   ]
+  }
+ ],
+ "not_found": [
+  "A named AI/data science centre, lab or CoE that exists now",
+  "AI tool in use on campus"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.tribuneindia.com/news/jalandhar/lpu-gets-naac-grade-a-537071",
+   "title": "LPU gets NAAC grade A++",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "NAAC A++, 3.68/4, reported 22 August 2023",
+   "anchor": "Aug 22, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.lpu.in/programmes.xml",
+   "title": "LPU programmes sitemap (list of programme pages)",
+   "publisher": "Lovely Professional University",
+   "source_type": "official_university",
+   "supports": "Programme pages for AI/ML/data science and computing programmes (names derived from page addresses)",
+   "anchor": "b-tech-cse-artificial-intelligence-and-data-science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.lpu.in/programmes/engineering/b-tech-cse-artificial-intelligence-and-devops-with-xebia",
+   "title": "B.Tech CSE (AI and DevOps) with Xebia",
+   "publisher": "Lovely Professional University",
+   "source_type": "official_university",
+   "supports": "B.Tech specialisation run in tie-up with Xebia",
+   "anchor": "in tie-up with Xebia",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.tribuneindia.com/news/jalandhar/new-courses-at-lpu-with-emphasis-on-ai",
+   "title": "New courses at LPU with emphasis on AI",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "May 2025: new AI B.Tech and MBA programmes; AI and Data Analytics with Quantiphi",
+   "anchor": "collaboration with global AI leader Quantiphi",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.lpu.in/downloads/nirf/2025/Overall.pdf",
+   "title": "NIRF 2025 Overall submission",
+   "publisher": "Lovely Professional University",
+   "source_type": "nirf_submission",
+   "supports": "Total student strength by level; sum is 35,676",
+   "anchor": "23367",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.lpu.in/downloads/nirf/2025/Engineering.pdf",
+   "title": "NIRF 2025 Engineering submission",
+   "publisher": "Lovely Professional University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year engineering strength 18,640; 2023-24 cohort placement and salary",
+   "anchor": "18640",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.lpuonline.com/faq",
+   "title": "LPU Online FAQ",
+   "publisher": "LPU Online",
+   "source_type": "official_university",
+   "supports": "UGC-entitled online programmes, online LMS, proctored exams with video recording",
+   "anchor": "programs at LPU Online are UGC Entitled",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.tribuneindia.com/news/business/lovely-professional-university-strengthens-indias-ai-vision-with-15-student-innovations-at-india-ai-impact-summit-2026/",
+   "title": "LPU at India AI Impact Summit 2026 (press release)",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "15 student AI innovations shown at the summit, February 2026",
+   "anchor": "India AI Impact Summit 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://royalpatiala.in/?p=109620",
+   "title": "LPU barred from admitting students after NCTE withdrawal",
+   "publisher": "Royal Patiala",
+   "source_type": "news",
+   "supports": "June 2025 NCTE withdrew recognition of LPU M.Ed (Part Time) course",
+   "anchor": "withdraws the recognition for the M.Ed",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://www.tribuneindia.com/news/jalandhar/lpu-suspends-classes-for-10-days-postpones-mid-term-exams-amid-unrest/",
+   "title": "LPU suspends classes for 10 days amid unrest",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "LPU uses a system called UMS to communicate with students",
+   "anchor": "connected through UMS",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E13",
+   "url": "https://happenings.lpu.in/?p=34764",
+   "title": "LPU announces to establish NVIDIA AI Data Center",
+   "publisher": "Lovely Professional University",
+   "source_type": "official_university",
+   "supports": "Announced in February 2022 with a DGX A100. No later page found that shows it in operation",
+   "anchor": "NVIDIA AI Data Center",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E14",
+   "url": "https://happenings.lpu.in/?p=43928",
+   "title": "LPU inaugurates Capgemini Code Experience Lab",
+   "publisher": "Lovely Professional University",
+   "source_type": "official_university",
+   "supports": "Software engineering lab for over 200 students, July 2025. Not an AI lab",
+   "anchor": "over 200 students at a time",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

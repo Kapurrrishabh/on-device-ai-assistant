@@ -1,0 +1,286 @@
+{
+ "slug": "bmu",
+ "name": "BML Munjal University",
+ "city": "Gurugram",
+ "state": "Haryana",
+ "website": "https://www.bmu.edu.in",
+ "naac": {
+  "grade": "A",
+  "year": 2024,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [],
+  "other_computing": [
+   "BTech Computer Science and Engineering (CSE)",
+   "BTech Electronics and Computer Engineering(EComE)"
+  ],
+  "ev": [
+   "E2",
+   "E3"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "AI and Advanced Data Computing Centre",
+   "partner": "NVIDIA",
+   "detail": "Inaugurated (news dated 6 March 2026) with NVIDIA AI data infrastructure",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "name": "Siemens Centre of Excellence in Automation, Robotics, & Mechatronics",
+   "partner": "Siemens",
+   "detail": "Robotics/automation CoE",
+   "ev": [
+    "E5"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 2110,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' (UG3 182 + UG4 1165 + UG5 181 + PG2 582), 2023-24",
+  "engineering_ug4_students": 1146,
+  "ev": [
+   "E9",
+   "E10"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 160,
+  "placed": 98,
+  "higher_studies": 1,
+  "median_salary_inr": 700000,
+  "basis": "NIRF 2025 Engineering submission",
+  "ev": [
+   "E10"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "NVIDIA",
+   "nature": "strategic partnership: AI data infrastructure for AI centre",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "partner": "Siemens",
+   "nature": "Centre of Excellence",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "Shell",
+   "nature": "Shell Learning Center (automotive & tribology)",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "IBM",
+   "nature": "listed industry partner (logo only; nature not stated)",
+   "ev": [
+    "E6"
+   ]
+  },
+  {
+   "partner": "Microsoft",
+   "nature": "listed industry partner (logo only; nature not stated)",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "partner": "Intel",
+   "nature": "listed industry partner (logo only; nature not stated)",
+   "ev": [
+    "E8"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "ERP",
+   "detail": "'Maitri' integrated ERP / student lifecycle system",
+   "ev": [
+    "E11"
+   ]
+  },
+  {
+   "category": "LMS",
+   "detail": "Google Classroom (alongside Maitri)",
+   "ev": [
+    "E12"
+   ]
+  },
+  {
+   "category": "online_exam",
+   "detail": "Examination Management System automating the examination division (not stated to be online testing)",
+   "ev": [
+    "E13"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "March 2026: launched AI and Advanced Data Computing Centre with NVIDIA.",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "type": "curriculum_reform",
+   "detail": "B.Tech CSE described with an AI spine across the curriculum.",
+   "ev": [
+    "E3"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "any degree with AI/Data Science in its title (only specialisation)",
+  "UGC-DEB online degrees",
+  "documented regulatory or legal risk (one search)",
+  "note: university also publishes NIRF 2026 engineering data, not used here"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.bmu.edu.in/wp-content/uploads/2025/04/AQAR-2023-24.pdf",
+   "title": "NAAC AQAR 2023-24",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "NAAC cycle 1 grade A, CGPA 3.20, accredited 2024, valid 21/03/2024 to 20/03/2029.",
+   "anchor": "21/03/2024",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.bmu.edu.in/courses/b-tech/",
+   "title": "B.Tech. Programmes",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "B.Tech branches are CSE, Electronics and Computer Engineering, Mechanical; Data Science and AI is a specialisation.",
+   "anchor": "Data Science and Artificial Intelligence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.bmu.edu.in/courses/b-tech/b-tech-computer-science-engineering/",
+   "title": "B.Tech CSE",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "CSE curriculum has an AI spine across the curriculum and flexible specialisations.",
+   "anchor": "AI Spine Across the Curriculum",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.bmu.edu.in/news/powering-the-future-bmu-launches-ai-advanced-data-computing-centre/",
+   "title": "BMU Launches AI & Advanced Data Computing Centre (6 Mar 2026)",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "AI and Advanced Data Computing Centre with NVIDIA AI data infrastructure; focus on LLMs and generative AI.",
+   "anchor": "advanced AI data infrastructure from NVIDIA",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.bmu.edu.in/industry-collaborations/",
+   "title": "Industry Collaborations",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "Centres of excellence include Siemens CoE in Automation, Robotics and Mechatronics, Kuka Robotics lab, Shell Learning Center.",
+   "anchor": "Siemens Centre of",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.bmu.edu.in/industry-collaborations/",
+   "title": "Industry Collaborations (partner logos)",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "Industry partner logos include IBM.",
+   "anchor": "IBM Logo",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.bmu.edu.in/industry-collaborations/",
+   "title": "Industry Collaborations (partner logos)",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "Industry partner logos include Microsoft.",
+   "anchor": "logo of Microsoft",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.bmu.edu.in/industry-collaborations/",
+   "title": "Industry Collaborations (partner logos)",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "Industry partner logos include Intel.",
+   "anchor": "logo of intel",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://www.bmu.edu.in/wp-content/uploads/2025/02/NIRF_Overall-_2025_Portal-downloaded_after-submission.pdf",
+   "title": "NIRF 2025 Overall submission",
+   "publisher": "BML Munjal University",
+   "source_type": "nirf_submission",
+   "supports": "Total students: UG3 182, UG4 1165, UG5 181, PG2 582 (2023-24).",
+   "anchor": "1165",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://www.bmu.edu.in/wp-content/uploads/2025/02/NIRF_SOET_2025_Portal-downloaded_After-submission.pdf",
+   "title": "NIRF 2025 Engineering submission",
+   "publisher": "BML Munjal University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year engineering: 1146 students; graduating 2023-24: 160 graduated in time, 98 placed, median Rs 700000, 1 higher studies.",
+   "anchor": "700000",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://www.bmu.edu.in/wp-content/uploads/2025/04/AQAR-2023-24.pdf",
+   "title": "NAAC AQAR 2023-24",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "ERP system Maitri runs student lifecycle, assessment and examination processes.",
+   "anchor": "ERP system, Maitri",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://www.bmu.edu.in/wp-content/uploads/2025/04/AQAR-2023-24.pdf",
+   "title": "NAAC AQAR 2023-24",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "Google Classroom adopted for online learning.",
+   "anchor": "Google Classroom",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E13",
+   "url": "https://www.bmu.edu.in/wp-content/uploads/2025/04/AQAR-2023-24.pdf",
+   "title": "NAAC AQAR 2023-24",
+   "publisher": "BML Munjal University",
+   "source_type": "official_university",
+   "supports": "Examination division automated with an Examination Management System.",
+   "anchor": "Examination Management System",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

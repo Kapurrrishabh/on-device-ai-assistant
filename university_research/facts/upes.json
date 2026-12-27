@@ -1,0 +1,284 @@
+{
+ "slug": "upes",
+ "name": "UPES (University of Petroleum and Energy Studies)",
+ "city": "Dehradun",
+ "state": "Uttarakhand",
+ "website": "https://www.upes.ac.in",
+ "naac": {
+  "grade": "A",
+  "year": 2021,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech CSE (Artificial Intelligence and Machine Learning)",
+   "B.Tech CSE (Data Science)",
+   "B.Tech (Robotics, AI and Autonomous Systems)",
+   "Online BCA (Artificial Intelligence & Machine Learning)",
+   "Online BCA (Data Science)",
+   "Online MCA (AI & ML)",
+   "Online MCA (Data Science)"
+  ],
+  "other_computing": [
+   "B.Tech CSE",
+   "B.Tech CSE (Cyber Security and Digital Forensics)",
+   "B.Tech CSE (Cloud Computing and Virtualization Technology)",
+   "B.Tech CSE (Big Data)",
+   "B.Tech CSE (DevOps)",
+   "B.Tech CSE (Full Stack Development)",
+   "B.Tech CSE (Internet of Things)",
+   "BCA (Hons.)",
+   "MCA",
+   "M.Tech Computer Science and Engineering",
+   "B.Sc. (Hons.) Computer Science"
+  ],
+  "ev": [
+   "E2",
+   "E3",
+   "E10"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Centre of Excellence for Artificial Intelligence",
+   "partner": null,
+   "detail": "Inaugurated April 2025; Rs 50 crore commitment; NVIDIA DGX H100 clusters.",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "name": "Salesforce Academia Centre of Excellence",
+   "partner": "Salesforce",
+   "detail": "Announced June 2026 with specialised labs.",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "name": "HPE Networking AI-Driven Centre of Excellence",
+   "partner": "Hewlett Packard Enterprise",
+   "detail": "Launched July 2026 at Dehradun campus.",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 16342,
+  "basis": "NIRF 2026 Overall submission (2024-25 data; 2025 file not found on university site), sum of 'Total Students' over all UG+PG levels (computed)",
+  "engineering_ug4_students": 7754,
+  "ev": [
+   "E8",
+   "E9"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 1272,
+  "placed": 1158,
+  "higher_studies": 8,
+  "median_salary_inr": 650000,
+  "basis": "NIRF 2026 Engineering submission, 2023-24 row (kept for comparability with NIRF 2025; its latest row, 2024-25, is 1133 graduated, 1070 placed, 14 higher studies, median 675000)",
+  "ev": [
+   "E9"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "OpenAI",
+   "nature": "campus-wide ChatGPT Edu rollout",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "partner": "Salesforce",
+   "nature": "co-developed B.Tech CSE (Data Science) curriculum, certifications, CoE",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "Hewlett Packard Enterprise",
+   "nature": "CoE, HPE networking training and certification",
+   "ev": [
+    "E6"
+   ]
+  },
+  {
+   "partner": "Google Cloud",
+   "nature": "named as an existing AI-focused academic collaboration",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "AI_tool_on_campus",
+   "detail": "ChatGPT Edu for all students, faculty and staff (announced March 2026)",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "UPES Online runs online BCA/MCA and other programmes (UGC-DEB statement not verified on the page)",
+   "ev": [
+    "E10"
+   ]
+  },
+  {
+   "category": "LMS",
+   "detail": "LMS for enrolled online students",
+   "ev": [
+    "E10"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "March 2026 OpenAI partnership, AI-first campus",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "Vendor partners already in AI delivery: OpenAI, Salesforce, HPE, Google Cloud",
+   "ev": [
+    "E5",
+    "E6",
+    "E7"
+   ]
+  },
+  {
+   "type": "curriculum_reform",
+   "detail": "June 2026: new B.Tech CSE (Data Science) developed with Salesforce",
+   "ev": [
+    "E5"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "detail": "NAAC certificate on the university site expired 28 February 2026; no renewed grade found.",
+   "ev": [
+    "E1"
+   ]
+  }
+ ],
+ "not_found": [
+  "NAAC accreditation after February 2026",
+  "NIRF 2025 submission on the university site",
+  "Named ERP or online exam system",
+  "Documented regulatory or legal issue (2024 onwards)"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/drupal-data/2026-09/NAAC%20Certificate.pdf",
+   "title": "NAAC Certificate of Accreditation (scanned, OCR text layer)",
+   "publisher": "UPES / NAAC",
+   "source_type": "official_university",
+   "supports": "Grade A, CGPA 3.02, dated March 2021, valid to 28 February 2026",
+   "anchor": "3.02",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.upes.ac.in/school-of-computer-science/btech-cse",
+   "title": "B.Tech CSE (specialisations)",
+   "publisher": "UPES",
+   "source_type": "official_university",
+   "supports": "B.Tech CSE specialisations including AI and ML, Data Science, Cyber Security",
+   "anchor": "Artificial Intelligence and Machine Learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.upes.ac.in/school-of-computer-science",
+   "title": "School of Computer Science",
+   "publisher": "UPES",
+   "source_type": "official_university",
+   "supports": "BCA, MCA, M.Tech and B.Tech programme list",
+   "anchor": "B.Tech (Robotics, AI and Autonomous Systems)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://cxotoday.com/media-coverage/upes-inaugurates-centre-of-excellence-for-artificial-intelligence-to-drive-innovation-and-research-excellence/",
+   "title": "UPES inaugurates Centre of Excellence for AI",
+   "publisher": "CXOToday",
+   "source_type": "news",
+   "supports": "April 2025 AI CoE, Rs 50 crore commitment, NVIDIA DGX H100 clusters",
+   "anchor": "NVIDIA DGX H100 clusters",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.salesforce.com/in/news/press-releases/2026/06/22/upes-salesforce-building-india-ai-talent/",
+   "title": "UPES collaborates with Salesforce",
+   "publisher": "Salesforce",
+   "source_type": "news",
+   "supports": "June 2026: Salesforce Academia CoE and co-developed B.Tech CSE (Data Science)",
+   "anchor": "Salesforce Academia Centre of Excellence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://educationworld.in/upes-hewlett-packard-enterprise-launch-ai-driven-centre-of-excellence/",
+   "title": "UPES, HPE launch AI-driven CoE",
+   "publisher": "EducationWorld",
+   "source_type": "news",
+   "supports": "July 2026 HPE Networking AI-Driven CoE; existing OpenAI and Google Cloud collaborations",
+   "anchor": "HPE Networking AI-Drive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://itbrief.in/story/upes-adopts-chatgpt-edu-for-campus-wide-ai-rollout",
+   "title": "UPES adopts ChatGPT Edu campus-wide",
+   "publisher": "IT Brief India",
+   "source_type": "news",
+   "supports": "March 2026 OpenAI partnership: ChatGPT Edu for all, AI tutor planned",
+   "anchor": "ChatGPT Edu",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/drupal-data/2026-04/UPES20260306-Overall.pdf",
+   "title": "NIRF 2026 Overall submission",
+   "publisher": "UPES",
+   "source_type": "nirf_submission",
+   "supports": "Total student strength by level, sum 16,342",
+   "anchor": "8989",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/drupal-data/2026-04/UPES20260226-Engineering.pdf",
+   "title": "NIRF 2026 Engineering submission",
+   "publisher": "UPES",
+   "source_type": "nirf_submission",
+   "supports": "UG4 engineering strength 7,754; placement rows for 2022-23 to 2024-25",
+   "anchor": "7754",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://www.upesonline.ac.in/",
+   "title": "UPES Online",
+   "publisher": "UPES Online",
+   "source_type": "official_university",
+   "supports": "Online BCA/MCA programmes with AI and ML, Data Science options; LMS for enrolled students",
+   "anchor": "Online MCA Courses",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

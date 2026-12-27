@@ -1,0 +1,270 @@
+{
+ "slug": "shoolini",
+ "name": "Shoolini University of Biotechnology and Management Sciences",
+ "city": "Solan",
+ "state": "Himachal Pradesh",
+ "website": "https://shooliniuniversity.com",
+ "naac": {
+  "grade": "A+",
+  "year": 2024,
+  "ev": [
+   "E1",
+   "E2"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B Tech Artificial Intelligence (Smart Manufacturing/Electrical Vehicles/VLSI Design)",
+   "B Tech CSE Data Science",
+   "MSc Data Science",
+   "PhD Data Science",
+   "PhD AI",
+   "MCA with subject areas in Artificial Intelligence and Machine Learning and Data Science (online)"
+  ],
+  "other_computing": [
+   "B Tech Computer Science & Engineering (CSE)",
+   "B Tech CSE (Bioinformatics)",
+   "B Tech CSE DevOps",
+   "B Tech CSE UI/UX",
+   "BCA (With Specialisations)",
+   "M Tech Computer Science and Engineering",
+   "MCA (With Specialisations)",
+   "PhD Computer Science and Engineering",
+   "PhD Cloud Computing",
+   "PhD Cyber Security"
+  ],
+  "ev": [
+   "E4",
+   "E5"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Yogananda XR and AI Research Centre",
+   "partner": null,
+   "detail": "On-campus XR and AI research centre, inaugurated May 2023.",
+   "ev": [
+    "E6",
+    "E8"
+   ]
+  },
+  {
+   "name": "Robotics Centre (with Sirena Technologies)",
+   "partner": "Sirena Technologies",
+   "detail": "Opened 13 April 2026; humanoid and industrial robotics training and applied research.",
+   "ev": [
+    "E7"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 4481,
+  "basis": "NIRF 2026 Overall University submission, sum of 'Total Students' over UG3 788 + UG4 2553 + UG5 248 + PG1 24 + PG2 868",
+  "engineering_ug4_students": 1299,
+  "ev": [
+   "E2",
+   "E3"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2024-25",
+  "graduated_in_time": 178,
+  "placed": 127,
+  "higher_studies": 27,
+  "median_salary_inr": 500000,
+  "basis": "NIRF 2026 Engineering submission",
+  "ev": [
+   "E3"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "Sirena Technologies",
+   "nature": "Robotics Centre: three-month training, faculty training, mentorship, programme design, recruitment support",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "partner": "AWS",
+   "nature": "AWS academy certification; named industry partnership for CSE",
+   "ev": [
+    "E9",
+    "E6"
+   ]
+  },
+  {
+   "partner": "IBM",
+   "nature": "Named industry partnership for CSE (nature not detailed)",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "partner": "Algo8.AI",
+   "nature": "Industry collaboration for AI/CSE programmes",
+   "ev": [
+    "E6",
+    "E9"
+   ]
+  },
+  {
+   "partner": "AADDOO.AI",
+   "nature": "Industry collaboration for AI/CSE programmes",
+   "ev": [
+    "E6",
+    "E9"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "Shoolini Online: UGC-entitled online degrees (BBA, BCA, MBA, MCA, MSc Data Science and others)",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "category": "AI_tool_on_campus",
+   "detail": "AI-based interview preparation and mock interviews offered to online learners (Career Tigers)",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "category": "ERP",
+   "detail": "Digii Campus, described as 'AI-driven', used in the placement process",
+   "ev": [
+    "E10"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "new_campus_or_expansion",
+   "detail": "April 2026: Robotics Centre launched with Sirena Technologies, to expand into interdisciplinary AI and automation programmes.",
+   "ev": [
+    "E7"
+   ]
+  },
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "Online arm markets 'AI-Powered Online Degrees' with AI-based interview preparation (seen December 2026).",
+   "ev": [
+    "E5"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "NIRF 2025 data submission (links on the NIRF page return 404; NIRF 2026 submission used instead)",
+  "Named LMS",
+  "Online or AI-proctored examination system",
+  "Regulatory action against the university",
+  "Outcome of the 2026 police probe"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://shooliniuniversity.com/news/shoolini-earns-prestigious-naac-a-accreditation",
+   "title": "Shoolini Earns Prestigious NAAC A+ Accreditation",
+   "publisher": "Shoolini University",
+   "source_type": "official_university",
+   "supports": "NAAC A+ grade, announced 21 November 2024 (page states CGPA 3.33)",
+   "anchor": "Shoolini Earns Prestigious NAAC A+ Accreditation",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://shooliniuniversity.com/media/nirf2/2026/University.pdf",
+   "title": "Submitted Institute Data for NIRF 2026 - Overall University",
+   "publisher": "Shoolini University",
+   "source_type": "nirf_submission",
+   "supports": "Total students per programme level; NAAC validity from 21-11-2024 (CGPA 3.30)",
+   "anchor": "21-11-2024",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://shooliniuniversity.com/media/nirf2/2026/Engineering.pdf",
+   "title": "Submitted Institute Data for NIRF 2026 - Engineering",
+   "publisher": "Shoolini University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year engineering strength (1299) and placement, higher studies and median salary for the 2024-25 graduating year",
+   "anchor": "500000(Five Lacs",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://shooliniuniversity.com/yogananda-school-of-ai-computer-and-data-sciences",
+   "title": "Yogananda School of AI, Computers and Data Science",
+   "publisher": "Shoolini University",
+   "source_type": "official_university",
+   "supports": "Programme list of the computing school",
+   "anchor": "B Tech CSE Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://shoolini.online/",
+   "title": "Shoolini Online degrees",
+   "publisher": "Shoolini University (Centre for Distance and Online Education)",
+   "source_type": "official_university",
+   "supports": "UGC-entitled online degrees including MCA with AI/ML and Data Science subject areas and MSc Data Science; AI-based interview preparation offered",
+   "anchor": "AI-Based Interview Preparation",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://shooliniuniversity.com/b-tech-in-artificial-intelligence",
+   "title": "B.Tech in Artificial Intelligence",
+   "publisher": "Shoolini University",
+   "source_type": "official_university",
+   "supports": "Names the Yogananda XR and AI Research Centre and industry tie-ups Algo8.AI, AADDOO.AI, AWS academy",
+   "anchor": "Yogananda XR and AI Research Centre",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://shooliniuniversity.com/news/shoolini-launches-robotics-centre-with-sirena-technologies",
+   "title": "Shoolini Launches Robotics Centre with Sirena Technologies",
+   "publisher": "Shoolini University",
+   "source_type": "official_university",
+   "supports": "Robotics Centre opened 13 April 2026 with Sirena Technologies under the AI, Computers and Data Science department",
+   "anchor": "Sirena Technologies",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.tribuneindia.com/news/himachal/ai-research-centre-opened-at-shoolini-varsity-508749/",
+   "title": "AI research centre opened at Shoolini varsity",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "XR and AI research centre inaugurated May 2023",
+   "anchor": "extended reality (XR) and artificial intelligence",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://shooliniuniversity.com/b-tech-computer-science-engineering",
+   "title": "B.Tech Computer Science and Engineering",
+   "publisher": "Shoolini University",
+   "source_type": "official_university",
+   "supports": "Industry partnerships with AWS, IBM, Algo8.AI, AADDOO.AI; AWS academy certification",
+   "anchor": "AWS, IBM, Algo8.AI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://shooliniuniversity.com/placements",
+   "title": "Placements",
+   "publisher": "Shoolini University",
+   "source_type": "official_university",
+   "supports": "Placement process runs on the AI-driven Digii Campus system",
+   "anchor": "AI-driven Digii Campus",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

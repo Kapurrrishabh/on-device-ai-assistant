@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pramaan: answers with the page to prove it</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="icon.svg" alt="" width="30" height="30">
+    <div><h1>Pramaan</h1><p>Answers with the page to prove it</p></div>
+  </div>
+  <p id="state" class="state" role="status">Starting</p>
+  <nav>
+    <button type="button" id="open-details">Details</button>
+    <button type="button" id="open-benchmark">Test results</button>
+    <button type="button" id="clear">Clear conversation</button>
+  </nav>
+</header>
+
+<main>
+  <section class="talk" aria-label="Conversation">
+    <div class="doc">
+      <div>
+        <h2 id="doc-title">Preparing the document</h2>
+        <p id="doc-meta"></p>
+      </div>
+      <label class="file">Use another PDF<input type="file" id="file" accept="application/pdf"></label>
+    </div>
+    <div id="progress" class="progress" hidden><div></div><span></span></div>
+    <div id="problem" class="problem" role="alert" hidden><p></p><button type="button">Try again</button></div>
+
+    <div id="log" class="log" aria-live="polite">
+      <div id="empty" class="empty">
+        <p>Ask about the document in plain words. Every answer shows the page it came from. If the document does not say, you will be told so.</p>
+        <div id="examples" class="examples"></div>
+      </div>
+    </div>
+
+    <form id="ask">
+      <label for="question" class="hidden">Your question</label>
+      <textarea id="question" rows="1" maxlength="1000" placeholder="Ask a question about this document" disabled></textarea>
+      <button type="submit" disabled>Ask</button>
+    </form>
+    <p class="foot">Each question is answered on its own, so name the course or semester you mean.</p>
+  </section>
+
+  <aside class="proof" aria-label="Evidence">
+    <div class="proof-head">
+      <h2 id="proof-title">The page appears here</h2>
+      <p id="proof-meta">Choose a source under an answer to see the original page with the evidence marked.</p>
+    </div>
+    <div class="sheet" id="sheet" tabindex="0" aria-label="Page image"></div>
+  </aside>
+</main>
+
+<dialog id="details" aria-labelledby="details-h"><form method="dialog"><h2 id="details-h">Details</h2><button>Close</button></form><div id="details-body"></div></dialog>
+<dialog id="benchmark" aria-labelledby="benchmark-h"><form method="dialog"><h2 id="benchmark-h">Test results</h2><button>Close</button></form><div id="benchmark-body"></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>

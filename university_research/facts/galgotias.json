@@ -1,0 +1,299 @@
+{
+ "slug": "galgotias",
+ "name": "Galgotias University",
+ "city": "Greater Noida",
+ "state": "Uttar Pradesh",
+ "website": "https://www.galgotiasuniversity.edu.in",
+ "naac": {
+  "grade": "A+",
+  "year": 2022,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech CSE (Artificial Intelligence)",
+   "B.Tech CSE (Artificial Intelligence and Machine Learning)",
+   "B.Tech CSE (Data Science)",
+   "B.Tech CSE (Data Analytics)",
+   "B.Tech in Artificial Intelligence and Machine Learning",
+   "B.Tech in Artificial Intelligence and Data Science",
+   "B.Sc Artificial Intelligence (specialisations incl. Agentic AI, Robotics, Healthcare AI)",
+   "B.Sc (Hons) Computer Science (Data Science)",
+   "BCA in Industry Oriented Specialization (Data Analytics)",
+   "BCA in Industry Oriented Specialization (Artificial Intelligence and Machine Learning)",
+   "MCA (Industry Oriented Specialization in Data Analytics)",
+   "M.Tech in Data Science",
+   "M.Tech CSE (Artificial Intelligence & Machine Learning)",
+   "M.Sc in Data Science"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science and Engineering",
+   "B.Tech CSE (Cyber Security)",
+   "B.Tech CSE (Cloud Computing and Virtualization)",
+   "B.Tech CSE (Full Stack Development)",
+   "B.Sc (Hons) Computer Science",
+   "BCA",
+   "MCA",
+   "M.Sc. Computer Science"
+  ],
+  "ev": [
+   "E2",
+   "E12"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "HP-Intel AI for Future Workforce Lab",
+   "partner": "HP, Intel",
+   "detail": "AI, data science and advanced computing lab.",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "name": "Galgotias Centre for Supercomputing & Advanced AI Research",
+   "partner": "NVIDIA (DGX H200 system)",
+   "detail": "High-performance computing facility for AI/ML training.",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "name": "Apple iOS Development Centre",
+   "partner": "Apple",
+   "detail": "Computing (app development) lab with 100 iMacs; not AI-specific.",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 20107,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' over all UG+PG levels (computed), 2023-24",
+  "engineering_ug4_students": 7604,
+  "ev": [
+   "E7",
+   "E8"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 1087,
+  "placed": 1035,
+  "higher_studies": 33,
+  "median_salary_inr": 650000,
+  "basis": "NIRF 2025 Engineering submission",
+  "ev": [
+   "E8"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "HP and Intel",
+   "nature": "AI lab",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "partner": "NVIDIA, Tata Technologies, IIT Mandi, HCLTech",
+   "nature": "Centres of Excellence (release, February 2026)",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "IBM",
+   "nature": "Centre of Excellence listed on university site",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "partner": "Apple",
+   "nature": "iOS Development Centre",
+   "ev": [
+    "E6"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "ERP",
+   "detail": "iCloudEMS student and employee portals",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "category": "LMS",
+   "detail": "In-house LMS login (gulms)",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "Online programmes designed per UGC-DEB guidelines",
+   "ev": [
+    "E10"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "February 2026: says it has invested over Rs 350 crore in AI, with an AI complex and new CoEs",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "Vendor AI partners in place (HP, Intel, NVIDIA, IBM, HCLTech); no third-party degree delivery partner confirmed",
+   "ev": [
+    "E3",
+    "E5"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "detail": "February 2026: at India AI Impact Summit presented a Chinese Unitree robot dog as its own work; widely criticised.",
+   "ev": [
+    "E11"
+   ]
+  }
+ ],
+ "not_found": [
+  "Online examination system",
+  "AI tool in use on campus",
+  "Third-party AI degree delivery partner (upGrad, Newton School etc.)",
+  "NAAC record beyond 2022 press release"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.devdiscourse.com/article/business/2146469-galgotias-university-gets-a-accreditation-from-naac-the-highest-benchmark-in-academic-excellence",
+   "title": "Galgotias University gets A+ accreditation from NAAC (ANI/NewsVoir release)",
+   "publisher": "Devdiscourse",
+   "source_type": "news",
+   "supports": "17 August 2022: NAAC A+, 3.37/4, first cycle",
+   "anchor": "3.37 out of 4",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.galgotiasuniversity.edu.in/p/fee-structure-for-non-saarc-countries-2026",
+   "title": "Fee Structure for Non SAARC Countries 2026",
+   "publisher": "Galgotias University",
+   "source_type": "official_university",
+   "supports": "Lists AI, AI&ML, Data Science, Data Analytics and other computing programmes",
+   "anchor": "B.Tech in Artificial Intelligence and Machine Learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.galgotiasuniversity.edu.in/p/hp-intel-ai-for-future-workforce-lab",
+   "title": "HP-Intel AI for Future Workforce Lab",
+   "publisher": "Galgotias University",
+   "source_type": "official_university",
+   "supports": "AI lab with HP and Intel; site also lists IBM, L&T, Capgemini, Tableau and Apple centres",
+   "anchor": "Developed in collaboration with HP and Intel",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://galgotiasuniversity.edu.in/p/galgotias-centre-for-supercomputing-advanced-ai-research",
+   "title": "Centre for Supercomputing & Advanced AI Research",
+   "publisher": "Galgotias University",
+   "source_type": "official_university",
+   "supports": "Supercomputing centre with NVIDIA DGX H200",
+   "anchor": "NVIDIA DGX H200",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.tribuneindia.com/news/business/galgotias-university-places-a-inr-350-crore-bet-on-artificial-intelligence-2-2",
+   "title": "Galgotias places a INR 350+ crore bet on AI (PTI NewsVoir release)",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "4 February 2026: over Rs 350 crore AI investment; CoEs with NVIDIA, Tata Technologies, IIT Mandi, HCLTech",
+   "anchor": "INR 350 crore",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.galgotiasuniversity.edu.in/p/Apple-lab",
+   "title": "iOS Development Centre",
+   "publisher": "Galgotias University",
+   "source_type": "official_university",
+   "supports": "Apple iOS Development Centre with 100 iMacs",
+   "anchor": "100 iMacs",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.galgotiasuniversity.edu.in/public/uploads/media/uYVB99XCA4vZFIbMxjIiF0azzmjifrFNjdzB2lUn.pdf",
+   "title": "NIRF 2025 Overall submission",
+   "publisher": "Galgotias University",
+   "source_type": "nirf_submission",
+   "supports": "Total student strength by level, sum 20,107",
+   "anchor": "9872",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.galgotiasuniversity.edu.in/public/uploads/media/yGSMBm4VXk1DV7unxRIJBEilf8mikpicgdd1QYhT.pdf",
+   "title": "NIRF 2025 Engineering submission",
+   "publisher": "Galgotias University",
+   "source_type": "nirf_submission",
+   "supports": "UG4 engineering strength 7,604; 2023-24 cohort placement and salary",
+   "anchor": "7604",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://www.galgotiasuniversity.edu.in/",
+   "title": "Galgotias University home page",
+   "publisher": "Galgotias University",
+   "source_type": "official_university",
+   "supports": "Student/Employee login on iCloudEMS and an LMS login",
+   "anchor": "LMS Login",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://www.galgotiasuniversity.edu.in/p/program/online-course/mba",
+   "title": "Online MBA",
+   "publisher": "Galgotias University",
+   "source_type": "official_university",
+   "supports": "Online programme designed per UGC-DEB guidelines",
+   "anchor": "guidelines of UGC DEB",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://www.aljazeera.com/amp/news/2026/2/18/indian-university-faces-backlash-for-presenting-chinese-robot-as-its-own",
+   "title": "Indian university faces backlash for presenting Chinese robot as its own",
+   "publisher": "Al Jazeera",
+   "source_type": "news",
+   "supports": "February 2026 India AI Impact Summit robot dog controversy",
+   "anchor": "Unitree Go2",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://www.galgotiasuniversity.edu.in/p/program/under-graduate",
+   "title": "Under Graduate Programs",
+   "publisher": "Galgotias University",
+   "source_type": "official_university",
+   "supports": "BCA (Hons with Research) specialisations and B.Tech AI-related programmes",
+   "anchor": "Industry Oriented Specialization (Data Analytics)",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

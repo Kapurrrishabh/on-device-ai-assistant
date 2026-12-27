@@ -1,0 +1,344 @@
+{
+ "slug": "parul",
+ "name": "Parul University",
+ "city": "Vadodara",
+ "state": "Gujarat",
+ "website": "https://www.paruluniversity.ac.in",
+ "naac": {
+  "grade": "A++",
+  "year": 2023,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech CSE in Artificial Intelligence",
+   "B.Tech CSE in Artificial Intelligence & Machine Learning",
+   "B.Tech Artificial Intelligence and Data Science",
+   "B.Tech CSE in Big Data Analytics",
+   "B.Tech CSE with Quantum Computing in AI",
+   "B.Tech CSE in AI & Data Science with Quantum Technologies",
+   "B.Tech Robotics and Artificial Intelligence",
+   "BCA Artificial Intelligence",
+   "BCA Big Data Analytics",
+   "BSc IT Artificial Intelligence",
+   "BSc IT Big Data Analytics",
+   "B.Sc. in Data Science (Honours)",
+   "BBA in Data Analytics",
+   "MCA in Artificial Intelligence",
+   "MCA in Big Data Analytics",
+   "MSc IT Artificial Intelligence",
+   "MSc IT Big Data Analytics",
+   "M.Sc. in Data Science",
+   "Online MCA - Artificial Intelligence and Machine Learning"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science and Engineering",
+   "B.Tech Information Technology",
+   "B.Tech CSE in Cloud Computing",
+   "B.Tech CSE in Cyber Security",
+   "Industry-Embedded B.Tech CSE (Microsoft, SAP, Oracle, Quick Heal, NDC)",
+   "M.Tech in Computer Engineering",
+   "M.Tech in Information Technology",
+   "BCA",
+   "B.Sc IT",
+   "MCA",
+   "M.Sc IT"
+  ],
+  "ev": [
+   "E2",
+   "E4",
+   "E9"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "NVIDIA Lab, Lakshya 2047 - Centre for Future Skills",
+   "partner": "NVIDIA",
+   "detail": "38 workstations with RTX GPU server; inaugurated 8 May 2026.",
+   "ev": [
+    "E7",
+    "E8"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 37897,
+  "basis": "NIRF 2026 Overall submission (posted by the university), sum of 'Total Students' over UG, PG and integrated programmes, excludes Ph.D",
+  "engineering_ug4_students": 13227,
+  "ev": [
+   "E6",
+   "E5"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2024-25",
+  "graduated_in_time": 2438,
+  "placed": 1405,
+  "higher_studies": 388,
+  "median_salary_inr": 600000,
+  "basis": "NIRF 2026 Engineering submission",
+  "ev": [
+   "E5"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "NVIDIA",
+   "nature": "lab and DLI certification",
+   "ev": [
+    "E2",
+    "E7"
+   ]
+  },
+  {
+   "partner": "AWS",
+   "nature": "partnership lab",
+   "ev": [
+    "E2",
+    "E8"
+   ]
+  },
+  {
+   "partner": "Cisco",
+   "nature": "partnership lab",
+   "ev": [
+    "E2",
+    "E8"
+   ]
+  },
+  {
+   "partner": "Apple",
+   "nature": "Apple Innovation Lab, Swift curriculum",
+   "ev": [
+    "E2",
+    "E8"
+   ]
+  },
+  {
+   "partner": "Microsoft",
+   "nature": "partnership lab and industry-embedded B.Tech CSE curriculum",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "SAP",
+   "nature": "industry-embedded B.Tech / BCA curriculum and credential",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "Oracle",
+   "nature": "industry-embedded B.Tech CSE curriculum and credential",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "Quick Heal",
+   "nature": "industry-embedded B.Tech credential",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "CompTIA / Salesforce / IBM / TCS",
+   "nature": "B.Tech AI & Data Science, AI & ML and IT association tracks",
+   "ev": [
+    "E3"
+   ]
+  },
+  {
+   "partner": "NSDC and Ethnotech Academy",
+   "nature": "Centre for Future Skills project and certifications",
+   "ev": [
+    "E8"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "Parul University Online offers online BCA, MCA (incl. AI & ML) and MBA degrees, presented as UGC approved",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "category": "LMS",
+   "detail": "Online programmes use a Learning Management System with recorded lectures (product not named)",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "category": "smart_campus",
+   "detail": "NVIDIA RTX GPU server lab",
+   "ev": [
+    "E7"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "new_campus_or_expansion",
+   "detail": "May 2026: launched Lakshya 2047 Centre for Future Skills with NVIDIA and other vendor labs.",
+   "ev": [
+    "E8",
+    "E7"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "AI/data science B.Tech tracks and industry-embedded degrees already run with CompTIA/Salesforce/IBM/TCS, Microsoft, SAP and Oracle.",
+   "ev": [
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "type": "curriculum_reform",
+   "detail": "Online Diploma in Agentic AI & Generative AI and online MCA in AI & ML are offered.",
+   "ev": [
+    "E9"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "detail": "March 2024: Gujarat High Court ordered cancellation of 38 irregular admissions (2022-23) in three constituent colleges.",
+   "ev": [
+    "E10"
+   ]
+  },
+  {
+   "detail": "November 2019: Gujarat High Court reportedly fined the university Rs 2.5 crore over medical college admissions.",
+   "ev": [
+    "E11"
+   ]
+  }
+ ],
+ "not_found": [
+  "Named ERP system",
+  "Named LMS product or online proctoring system (on official pages opened)",
+  "NAAC CGPA on an official page opened (only grade and year recorded)",
+  "Campus-wide AI tool",
+  "NIRF 2025 labelled file was not opened; latest posted submission (NIRF 2026) used"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.paruluniversity.ac.in/about-us/",
+   "title": "About Parul University",
+   "publisher": "Parul University",
+   "source_type": "official_university",
+   "supports": "States NAAC A++ accreditation awarded in 2023.",
+   "anchor": "NAAC A++ accreditation awarded in 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.paruluniversity.ac.in/faculty/engineering-technology/",
+   "title": "Faculty of Engineering & Technology",
+   "publisher": "Parul University",
+   "source_type": "official_university",
+   "supports": "Lists B.Tech specialisations in AI, AI&ML, AI&DS, Big Data, Robotics & AI, Cyber Security; industry-embedded routes with Microsoft, SAP, Oracle, Quick Heal, NDC; CompTIA/Salesforce/IBM/TCS tracks; NVIDIA, AWS, Cisco, Microsoft and Apple labs.",
+   "anchor": "Access to NVIDIA, AWS, Cisco, Microsoft and Apple partnership labs",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.paruluniversity.ac.in/faculty/engineering-technology/",
+   "title": "Faculty of Engineering & Technology: programme list",
+   "publisher": "Parul University",
+   "source_type": "official_university",
+   "supports": "Names the CompTIA/Salesforce/IBM/TCS AI and data science tracks.",
+   "anchor": "AI & Data Science (CompTIA/Salesforce/IBM/TCS)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.paruluniversity.ac.in/faculty/it-computer-science/",
+   "title": "Faculty of IT & Computer Science",
+   "publisher": "Parul University",
+   "source_type": "official_university",
+   "supports": "Lists BCA, BSc IT, MCA, MSc IT tracks in AI and Big Data, and M.Sc. in Data Science.",
+   "anchor": "M.Sc. in Data Science",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.paruluniversity.ac.in/wp-content/uploads/2026/04/PARUL-UNIVERSITY-ENGINEERING-IR-E-U-0763.pdf",
+   "title": "Submitted Institute Data for NIRF 2026: Engineering",
+   "publisher": "Parul University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year: 13227 students; 2024-25 graduates 2438, placed 1405, higher studies 388, median 600000.",
+   "anchor": "600000(Six Lakh Only)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://www.paruluniversity.ac.in/wp-content/uploads/2026/04/PARUL-UNIVERSITY-OVERALL-IR-O-U-0763.pdf",
+   "title": "Submitted Institute Data for NIRF 2026: Overall",
+   "publisher": "Parul University",
+   "source_type": "nirf_submission",
+   "supports": "Total students by level: 4627, 20265, 4500, 6340, 910, 805, 450.",
+   "anchor": "20265",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://www.paruluniversity.ac.in/blog/inside-parul-universitys-nvidia-lab-rtx-gpu-training-for-ai-robotics-and-design-students/",
+   "title": "Inside Parul University's NVIDIA Lab",
+   "publisher": "Parul University",
+   "source_type": "official_university",
+   "supports": "NVIDIA Lab at Lakshya 2047 with 38 workstations and RTX GPU server, inaugurated 8 May 2026; NVIDIA DLI certifications.",
+   "anchor": "It has 38 workstations",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.lokmattimes.com/business/parul-university-unveils-lakshya-2047-center-for-future-skills-an-ecosystem-with-futuristic-labs-and-highly-advanced-infrastructure/amp/",
+   "title": "Parul University unveils Lakshya 2047",
+   "publisher": "Lokmat Times (agency feed)",
+   "source_type": "news",
+   "supports": "19 May 2026: Lakshya 2047 Centre for Future Skills with NVIDIA, Cisco, AWS, Apple, Adobe, Autodesk, ANSYS and VLSI labs, with NSDC and Ethnotech Academy.",
+   "anchor": "Ethnotech Academy",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://paruluniversity.online/",
+   "title": "Parul University Online",
+   "publisher": "Parul University",
+   "source_type": "official_university",
+   "supports": "Offers UGC-approved online degrees including BCA, MCA and MCA in AI & ML, a Diploma in Agentic AI & Generative AI, and recorded lectures in an LMS.",
+   "anchor": "Recorded lectures in Learning Management System",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://english.gujaratsamachar.com/news/gujarat/gujarat-hc-cancels-38-illegal-parul-university-admissions-79705418695",
+   "title": "Gujarat HC cancels 38 illegal Parul University admissions",
+   "publisher": "Gujarat Samachar",
+   "source_type": "news",
+   "supports": "22 March 2024: Gujarat High Court ordered cancellation of 38 admissions in three constituent colleges for 2022-23.",
+   "anchor": "cancellation of 38 illegally admitted students",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://deshgujarat.com/2019/11/27/gujarat-high-court-imposes-rs-2-5-crore-fine-on-parul-university/",
+   "title": "Gujarat High Court imposes Rs 2.5 crore fine on Parul University",
+   "publisher": "DeshGujarat",
+   "source_type": "news",
+   "supports": "November 2019: fine reported for medical college admissions without required approval.",
+   "anchor": "fine of Rs 2.5 crore",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

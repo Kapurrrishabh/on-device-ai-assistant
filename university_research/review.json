@@ -1,0 +1,195 @@
+{
+ "_about": "Judgements made by a person while reading the collected facts. Kept apart from the facts, so each one can be challenged. centres: positions in ai_centres that are named, exist today and are about AI, data science, robotics or computing for AI. delivery_partner: an outside company already co-delivers or powers the university's own AI or data science degrees. ai_signal: a dated AI step from 2025 or 2026.",
+ "aditya": {
+  "centres": [],
+  "delivery_partner": "Google Cloud, Microsoft",
+  "ai_signal": "Development plan 2025-26 to 2029-30 names AI-enabled digital assessment"
+ },
+ "adtu": {
+  "centres": [],
+  "delivery_partner": "IBM",
+  "ai_signal": "Award for digital and AI-led learning, February 2026"
+ },
+ "adypu": {
+  "centres": [],
+  "delivery_partner": "upGrad, Newton School, IBM",
+  "ai_signal": null
+ },
+ "arkajain": {
+  "centres": [
+   0
+  ],
+  "delivery_partner": "IBM",
+  "ai_signal": null
+ },
+ "bmu": {
+  "centres": [
+   0,
+   1
+  ],
+  "delivery_partner": null,
+  "ai_signal": "AI and Advanced Data Computing Centre with NVIDIA, March 2026"
+ },
+ "cgu": {
+  "centres": [
+   1
+  ],
+  "delivery_partner": null,
+  "ai_signal": null,
+  "left_out": "The AI ML CoE page holds placeholder text only."
+ },
+ "chandigarh": {
+  "centres": [
+   0,
+   2
+  ],
+  "delivery_partner": "IBM",
+  "ai_signal": "IndiaAI Data Lab with Intel India, June 2026",
+  "left_out": "'35+ Centres of Excellence' are not named one by one."
+ },
+ "cutm": {
+  "centres": [
+   0,
+   1
+  ],
+  "delivery_partner": null,
+  "ai_signal": "MoU with L&T Technology Services for an AI centre, September 2025"
+ },
+ "galgotias": {
+  "centres": [
+   0,
+   1
+  ],
+  "delivery_partner": null,
+  "ai_signal": "Announced AI investment and new centres, February 2026",
+  "left_out": "The iOS centre is about app development."
+ },
+ "kalinga": {
+  "centres": [
+   0,
+   1
+  ],
+  "delivery_partner": "IBM",
+  "ai_signal": null
+ },
+ "lpu": {
+  "centres": [],
+  "delivery_partner": "Quantiphi, Xebia",
+  "ai_signal": "New AI-focused B.Tech and MBA programmes, May 2025",
+  "left_out": "An NVIDIA AI Data Center was announced in February 2022. Whether it operates today was not confirmed, so it is not counted."
+ },
+ "mahindra": {
+  "centres": [
+   0
+  ],
+  "delivery_partner": null,
+  "ai_signal": "AI/ML research MoU with Octave, December 2026",
+  "drop_placement": "One aggregator table with unclear column meaning. Not used.",
+  "left_out": "The Quantum Lab is not about AI."
+ },
+ "mitwpu": {
+  "centres": [
+   0
+  ],
+  "delivery_partner": null,
+  "ai_signal": "Centre for Artificial Intelligence and Law, October 2025",
+  "left_out": "The NVIDIA and IBM entries give no facility details."
+ },
+ "muj": {
+  "centres": [
+   0,
+   1
+  ],
+  "delivery_partner": null,
+  "ai_signal": "MoU on AI-enabled farming, July 2026",
+  "left_out": "The IT department's centre does not say it is about AI."
+ },
+ "nirma": {
+  "centres": [
+   0
+  ],
+  "delivery_partner": null,
+  "ai_signal": "M.Tech Robotics and Artificial Intelligence started 2025-26"
+ },
+ "parul": {
+  "centres": [
+   0
+  ],
+  "delivery_partner": "CompTIA, Salesforce, IBM, TCS, Microsoft, SAP, Oracle",
+  "ai_signal": "NVIDIA lab inaugurated, May 2026"
+ },
+ "pes": {
+  "centres": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "delivery_partner": null,
+  "ai_signal": null
+ },
+ "reva": {
+  "centres": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "delivery_partner": null,
+  "ai_signal": "REVAion AI platform with Salesforce, July 2026",
+  "left_out": "CloudxLab centre: 2020 MoU, current status not confirmed."
+ },
+ "sharda": {
+  "centres": [
+   0
+  ],
+  "delivery_partner": null,
+  "ai_signal": "Policy on AI in workplace practices, June 2026"
+ },
+ "shoolini": {
+  "centres": [
+   0,
+   1
+  ],
+  "delivery_partner": null,
+  "ai_signal": "Robotics Centre, April 2026; AI mock interviews in the online arm"
+ },
+ "srmap": {
+  "centres": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "delivery_partner": "The AI School",
+  "ai_signal": "AI Technology Institute with B.Tech AI, curriculum 2026"
+ },
+ "sru": {
+  "centres": [],
+  "delivery_partner": null,
+  "ai_signal": "Academic partner of CSI AI 100K, November 2025",
+  "left_out": "The AI centre is reported by an aggregator only."
+ },
+ "tiu": {
+  "centres": [],
+  "delivery_partner": "Google Cloud, IBM",
+  "ai_signal": "Build with AI workshop, March 2026"
+ },
+ "upes": {
+  "centres": [
+   0,
+   1,
+   2
+  ],
+  "delivery_partner": "Salesforce",
+  "ai_signal": "Campus-wide ChatGPT Edu with OpenAI, March 2026"
+ },
+ "vitbhopal": {
+  "centres": [
+   0
+  ],
+  "delivery_partner": null,
+  "ai_signal": null
+ }
+}

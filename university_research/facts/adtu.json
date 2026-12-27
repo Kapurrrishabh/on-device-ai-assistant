@@ -1,0 +1,241 @@
+{
+ "slug": "adtu",
+ "name": "Assam down town University",
+ "city": "Guwahati",
+ "state": "Assam",
+ "website": "https://adtu.in",
+ "naac": {
+  "grade": "A+",
+  "year": 2025,
+  "ev": [
+   "E1",
+   "E2"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech. in Computer Science and Engineering on Data Science and Artificial Intelligence (with IBM)",
+   "M.Tech. in Computer Science and Engineering on Artificial Intelligence and Machine Learning",
+   "M.Tech. in Computer Science and Engineering on Data Science and Analytics",
+   "Bachelor of Computer Application on Artificial Intelligence and Deep Learning",
+   "Master of Computer Application on Artificial Intelligence and Deep Learning",
+   "Certificate Course in Data Science and Business Analytics",
+   "Online MCA (Data Science; Artificial Intelligence & Machine Learning specialisations)"
+  ],
+  "other_computing": [
+   "B.Tech. in Computer Science and Engineering",
+   "B.Tech. in Computer Science and Engineering and Business Systems (with TCS)",
+   "B.Tech. in Computer Science and Engineering on Cyber Security",
+   "B.Tech. in Computer Science and Engineering on Semiconductor Technology",
+   "B.Tech. in Computer Science and Engineering on System Application and Production",
+   "Bachelor of Computer Application"
+  ],
+  "ev": [
+   "E5",
+   "E7"
+  ]
+ },
+ "ai_centres": [],
+ "scale": {
+  "students_total": 5982,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' over UG3 2622 + UG4 2653 + PG2 707",
+  "engineering_ug4_students": 859,
+  "ev": [
+   "E3",
+   "E4"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 155,
+  "placed": 119,
+  "higher_studies": 36,
+  "median_salary_inr": 360000,
+  "basis": "NIRF 2025 Engineering submission",
+  "ev": [
+   "E4"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "IBM",
+   "nature": "Delivery partner for B.Tech CSE (DS & AI) and BCA/MCA curriculum with IBM technologies",
+   "ev": [
+    "E5",
+    "E6"
+   ]
+  },
+  {
+   "partner": "TCS",
+   "nature": "B.Tech CSE and Business Systems curriculum",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "L&T EduTech",
+   "nature": "Listed academic collaboration",
+   "ev": [
+    "E12",
+    "E5"
+   ]
+  },
+  {
+   "partner": "SAP",
+   "nature": "Listed academic collaboration; B.Tech System Application and Production",
+   "ev": [
+    "E12",
+    "E5"
+   ]
+  },
+  {
+   "partner": "Deloitte",
+   "nature": "Listed academic collaboration",
+   "ev": [
+    "E12"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "AdtU Online (CDOE): UGC-DEB compliant online BCA, BBA, MCA, MBA",
+   "ev": [
+    "E7"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "IBM is already the named partner for the AI/Data Science B.Tech and AI BCA programmes.",
+   "ev": [
+    "E5",
+    "E6"
+   ]
+  },
+  {
+   "type": "other",
+   "detail": "August 2026: MoU with UPES on collaborative research including AI for disaster resilience.",
+   "ev": [
+    "E8"
+   ]
+  },
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "February 2026: ET TechEDU award for digital and blended learning; university cites AI-led learning.",
+   "ev": [
+    "E9"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "Named AI, data science or robotics centre or lab (only a Centre of Excellence in Nanotechnology is listed)",
+  "Named LMS or ERP product",
+  "Online or AI-proctored examination system"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://adtu.in/files/2026/04/04/1768187894.pdf",
+   "title": "Submitted Institute Data for NIRF 2026 - Overall",
+   "publisher": "Assam down town University",
+   "source_type": "nirf_submission",
+   "supports": "Valid NAAC accreditation 09-05-2025 to 08-05-2030, CGPA 3.34",
+   "anchor": "09-05-2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://www.pratidintime.com/education/adtu-becomes-northeast-indias-first-private-university-to-attain-naac-a-grade-9061947",
+   "title": "AdtU Becomes Northeast India's First Private University to Attain NAAC A+ Grade",
+   "publisher": "Pratidin Time",
+   "source_type": "news",
+   "supports": "NAAC A+ grade reported 10 May 2025",
+   "anchor": "NAAC A+ accreditation",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://adtu.in/iqac/assets/Overall_NIRF.pdf",
+   "title": "Submitted Institute Data for NIRF 2025 - Overall",
+   "publisher": "Assam down town University",
+   "source_type": "nirf_submission",
+   "supports": "Total students per programme level",
+   "anchor": "2653",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://adtu.in/iqac/assets/Engineering_NIRF.pdf",
+   "title": "Submitted Institute Data for NIRF 2025 - Engineering",
+   "publisher": "Assam down town University",
+   "source_type": "nirf_submission",
+   "supports": "UG 4-year engineering strength (859) and placement, higher studies, median salary for 2023-24 graduates",
+   "anchor": "360000(Three",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://adtu.in/faculties/computer-technology",
+   "title": "Faculty of Computer Technology",
+   "publisher": "Assam down town University",
+   "source_type": "official_university",
+   "supports": "Computing programme list; B.Tech CSE (DS & AI) with IBM and CSE & Business Systems with TCS; collaborations with IBM, TCS, L&T, SAP",
+   "anchor": "Data Science and Artificial Intelligence with IBM",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://adtu.in/programme/bachelor-of-computer-application-on-artificial-intelligence-and-deep-learning.html",
+   "title": "BCA on Artificial Intelligence and Deep Learning",
+   "publisher": "Assam down town University",
+   "source_type": "official_university",
+   "supports": "IBM technologies built into the BCA AI and Deep Learning curriculum",
+   "anchor": "BCA with IBM",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://adtuonline.in/",
+   "title": "AdtU Online",
+   "publisher": "Assam down town University (CDOE)",
+   "source_type": "official_university",
+   "supports": "UGC-DEB compliant online BCA, BBA, MCA, MBA; MCA specialisations include Data Science and AI & ML",
+   "anchor": "Adhering to UGC-DEB guidelines",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://eastmojo.com/assam/2026/08/06/assam-down-town-university-upes-sign-mou-to-collaborate-on-ai-disaster-resilience-research/",
+   "title": "Assam down town University, UPES sign MoU to collaborate on AI, disaster resilience research",
+   "publisher": "EastMojo",
+   "source_type": "news",
+   "supports": "August 2026 MoU with UPES covering AI and disaster-resilience research",
+   "anchor": "Memorandum of Understanding (MoU) with UPES",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://adtu.in/news-and-events/news-details/adtu-wins-excellence-in-next-gen-digital-and-blended-learning-award-at-et-techedu-awards-2026-by-the-economic-times",
+   "title": "ET TechEDU Awards 2026",
+   "publisher": "Assam down town University",
+   "source_type": "official_university",
+   "supports": "28 Feb 2026 post: award for digital and blended learning; university states commitment to AI-led learning",
+   "anchor": "AI-led learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E12",
+   "url": "https://adtu.in/",
+   "title": "Assam down town University home page",
+   "publisher": "Assam down town University",
+   "source_type": "official_university",
+   "supports": "Academic collaborations listed: Deloitte, LTM, L&T EduTech, VFS Global Academy, TCS, IBM, SAP",
+   "anchor": "L&T EduTech",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

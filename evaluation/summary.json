@@ -1,0 +1,256 @@
+{
+ "intro": "25 questions written for this document: 10 easy, 10 hard, 5 whose answer is not in it. One setting was changed: top_k from 5 to 8. Code, questions, model and everything else are the same.",
+ "before_name": "Before",
+ "after_name": "After",
+ "rows": [
+  [
+   "Answers fully correct",
+   "65% (13 of 20)",
+   "55% (11 of 20)"
+  ],
+  [
+   "easy questions",
+   "90% (9 of 10)",
+   "80% (8 of 10)"
+  ],
+  [
+   "hard questions",
+   "40% (4 of 10)",
+   "30% (3 of 10)"
+  ],
+  [
+   "Mean score (part answers count half)",
+   "0.75",
+   "0.70"
+  ],
+  [
+   "Correctly said 'not in the document'",
+   "100% (5 of 5)",
+   "100% (5 of 5)"
+  ],
+  [
+   "Made up an answer to a question without one",
+   "0% (0 of 5)",
+   "0% (0 of 5)"
+  ],
+  [
+   "the same in the model's raw draft",
+   "0% (0 of 5)",
+   "0% (0 of 5)"
+  ],
+  [
+   "Answers with a wrong or unsupported statement",
+   "35% (7 of 20)",
+   "40% (8 of 20)"
+  ],
+  [
+   "of these, shown as 'Supported' without a warning",
+   "10% (2 of 20)",
+   "15% (3 of 20)"
+  ],
+  [
+   "Wrongly refused",
+   "0% (0 of 20)",
+   "0% (0 of 20)"
+  ],
+  [
+   "Citations that really stand on the page",
+   "100% (36 of 36)",
+   "100% (31 of 31)"
+  ],
+  [
+   "Citations on an expected page",
+   "89% (32 of 36)",
+   "90% (28 of 31)"
+  ],
+  [
+   "Answers with at least one such citation",
+   "100% (20 of 20)",
+   "100% (20 of 20)"
+  ],
+  [
+   "An expected page was found by the search",
+   "100% (20 of 20)",
+   "100% (20 of 20)"
+  ],
+  [
+   "Share of all expected pages found",
+   "83%",
+   "92%"
+  ],
+  [
+   "Time for an answer, average",
+   "3.1 s",
+   "4.3 s"
+  ],
+  [
+   "Time for an answer, middle value",
+   "2.6 s",
+   "4.1 s"
+  ],
+  [
+   "Slowest answer",
+   "6.9 s",
+   "7.5 s"
+  ],
+  [
+   "Highest memory use, everything together",
+   "2.8 GB",
+   "3.0 GB"
+  ]
+ ],
+ "note": "Every answer was read against the PDF. 1 = all facts right, and any stray sentence is flagged and does not change the answer. 0.5 = part of it, or something wrong beside it. 0 = the answer misleads. Times were measured on battery and are longer than on power.",
+ "before": {
+  "questions": 25,
+  "accuracy": {
+   "value": 0.65,
+   "hits": 13,
+   "of": 20
+  },
+  "accuracy_easy": {
+   "value": 0.9,
+   "hits": 9,
+   "of": 10
+  },
+  "accuracy_hard": {
+   "value": 0.4,
+   "hits": 4,
+   "of": 10
+  },
+  "mean_score": 0.75,
+  "retrieval_hit": {
+   "value": 1.0,
+   "hits": 20,
+   "of": 20
+  },
+  "page_recall": 0.8292,
+  "citation_validity": {
+   "value": 1.0,
+   "hits": 36,
+   "of": 36
+  },
+  "citation_accuracy": {
+   "value": 0.8889,
+   "hits": 32,
+   "of": 36
+  },
+  "citation_coverage": {
+   "value": 1.0,
+   "hits": 20,
+   "of": 20
+  },
+  "abstention": {
+   "value": 1.0,
+   "hits": 5,
+   "of": 5
+  },
+  "hallucination": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 5
+  },
+  "hallucination_before_checks": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 5
+  },
+  "wrong_refusals": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 20
+  },
+  "unsupported_claims": {
+   "value": 0.35,
+   "hits": 7,
+   "of": 20
+  },
+  "unflagged_claims": {
+   "value": 0.1,
+   "hits": 2,
+   "of": 20
+  },
+  "seconds_mean": 3.06,
+  "seconds_median": 2.64,
+  "seconds_max": 6.91,
+  "peak_memory_mb": 2902,
+  "peak_app_mb": 63,
+  "peak_ollama_mb": 2839
+ },
+ "after": {
+  "questions": 25,
+  "accuracy": {
+   "value": 0.55,
+   "hits": 11,
+   "of": 20
+  },
+  "accuracy_easy": {
+   "value": 0.8,
+   "hits": 8,
+   "of": 10
+  },
+  "accuracy_hard": {
+   "value": 0.3,
+   "hits": 3,
+   "of": 10
+  },
+  "mean_score": 0.7,
+  "retrieval_hit": {
+   "value": 1.0,
+   "hits": 20,
+   "of": 20
+  },
+  "page_recall": 0.9167,
+  "citation_validity": {
+   "value": 1.0,
+   "hits": 31,
+   "of": 31
+  },
+  "citation_accuracy": {
+   "value": 0.9032,
+   "hits": 28,
+   "of": 31
+  },
+  "citation_coverage": {
+   "value": 1.0,
+   "hits": 20,
+   "of": 20
+  },
+  "abstention": {
+   "value": 1.0,
+   "hits": 5,
+   "of": 5
+  },
+  "hallucination": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 5
+  },
+  "hallucination_before_checks": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 5
+  },
+  "wrong_refusals": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 20
+  },
+  "unsupported_claims": {
+   "value": 0.4,
+   "hits": 8,
+   "of": 20
+  },
+  "unflagged_claims": {
+   "value": 0.15,
+   "hits": 3,
+   "of": 20
+  },
+  "seconds_mean": 4.35,
+  "seconds_median": 4.08,
+  "seconds_max": 7.45,
+  "peak_memory_mb": 3103,
+  "peak_app_mb": 66,
+  "peak_ollama_mb": 3042
+ },
+ "timing": null
+}

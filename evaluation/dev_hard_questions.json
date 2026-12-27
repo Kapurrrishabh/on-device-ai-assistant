@@ -1,0 +1,205 @@
+[
+  {
+    "id": "D17",
+    "difficulty": "hard",
+    "question": "Which semester has the lowest total number of credits, and what is that total?",
+    "expected": "Semester VIII with 16 credits.",
+    "pages": [
+      27
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\bviii\\b|semester 8|eighth"
+      ],
+      [
+        "\\b16\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D18",
+    "difficulty": "hard",
+    "question": "How do the total credits of Semester IV and Semester V compare?",
+    "expected": "Semester IV 20.5, Semester V 22.",
+    "pages": [
+      26
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "20\\.5"
+      ],
+      [
+        "\\b22\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D19",
+    "difficulty": "hard",
+    "question": "Do students earn more credits from professional electives or from open electives, and how many from each?",
+    "expected": "Professional 18, open 15.",
+    "pages": [
+      15,
+      18,
+      19
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\b18\\b"
+      ],
+      [
+        "\\b15\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D20",
+    "difficulty": "hard",
+    "question": "Which basic science courses carry 5.5 credits, and in which semesters are they taught?",
+    "expected": "Physics-I in Semester I and Chemistry-I in Semester II.",
+    "pages": [
+      17,
+      25
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "physics"
+      ],
+      [
+        "chemistry"
+      ],
+      [
+        "semester:? ?\\(?i\\b"
+      ],
+      [
+        "\\bii\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D21",
+    "difficulty": "hard",
+    "question": "Compare Operating Systems and Computer Networks by credits and by weekly practical hours.",
+    "expected": "Both 4 credits and 2 practical hours.",
+    "pages": [
+      18,
+      27,
+      114,
+      116
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "operating"
+      ],
+      [
+        "network"
+      ],
+      [
+        "\\b4\\b"
+      ],
+      [
+        "\\b2\\b|\\btwo\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D22",
+    "difficulty": "hard",
+    "question": "How many hours do the Literature module and the Creative Practices module of the induction program get?",
+    "expected": "30 and 49 hours.",
+    "pages": [
+      151
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\b30\\b"
+      ],
+      [
+        "\\b49\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D23",
+    "difficulty": "hard",
+    "question": "Which audit courses are there, and in which semester is each one taught?",
+    "expected": "Sports and Yoga (I), Environmental Science (IV), Indian Constitution (V).",
+    "pages": [
+      20
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "sports"
+      ],
+      [
+        "environment"
+      ],
+      [
+        "constitution"
+      ],
+      [
+        "\\biv\\b"
+      ],
+      [
+        "\\bV\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D24",
+    "difficulty": "hard",
+    "question": "Is the Design Thinking course placed in the same semester throughout the document?",
+    "expected": "No: the course list says Semester II, the semester table says Semester I.",
+    "pages": [
+      16,
+      25
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\bno\\b|disagree|not (the same|consisten)|differ|inconsisten"
+      ],
+      [
+        "\\bii\\b"
+      ],
+      [
+        "semester:? ?i\\b"
+      ]
+    ],
+    "wrong": []
+  },
+  {
+    "id": "D25",
+    "difficulty": "hard",
+    "question": "How do the weekly practical hours of Programming for Problem Solving and Applied Digital Logic Design differ?",
+    "expected": "4 hours and 2 hours.",
+    "pages": [
+      17,
+      25
+    ],
+    "criteria": "",
+    "facts": [
+      [
+        "\\b4\\b|\\bfour\\b"
+      ],
+      [
+        "\\b2\\b|\\btwo\\b"
+      ]
+    ],
+    "wrong": []
+  }
+]

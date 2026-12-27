@@ -1,0 +1,248 @@
+{
+ "slug": "adypu",
+ "name": "Ajeenkya D.Y. Patil University",
+ "city": "Pune",
+ "state": "Maharashtra",
+ "website": "https://adypu.edu.in",
+ "naac": {
+  "grade": "A",
+  "year": 2025,
+  "ev": [
+   "E3",
+   "E2"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech Artificial Intelligence and Data Science",
+   "M.Tech Artificial Intelligence & Machine Learning",
+   "B.Tech Computer Science and Engineering (Artificial Intelligence) - powered by upGrad School of Technology",
+   "B.Tech in CSE (AI & ML) - with Newton School of Technology",
+   "B.Tech CSE: AI & Data Engineering - Powered By IBM",
+   "B.Tech Information Technology (Data Science) - Powered By IBM",
+   "MCA Data Science & Analytics - Powered By IBM"
+  ],
+  "other_computing": [
+   "B.Tech Computer Science and Engineering",
+   "B.Tech in Electronics and Computer Engineering",
+   "Bachelor of Computer Application (BCA)",
+   "Master of Computer Application (MCA)",
+   "Cyber Security and Digital Forensics - Powered By EC Council"
+  ],
+  "ev": [
+   "E4",
+   "E5",
+   "E7",
+   "E9"
+  ]
+ },
+ "ai_centres": [],
+ "scale": {
+  "students_total": 5222,
+  "basis": "NIRF 2026 Overall submission (posted by the university as 'NIRF - 2025'), sum of 'Total Students' over UG and PG programmes, 2024-25, excludes Ph.D",
+  "engineering_ug4_students": null,
+  "ev": [
+   "E1"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (all disciplines, Overall category; no engineering-only submission found)",
+  "graduating_year": "2024-25",
+  "graduated_in_time": 256,
+  "placed": 206,
+  "higher_studies": 26,
+  "median_salary_inr": 550000,
+  "basis": "NIRF 2026 Overall submission",
+  "ev": [
+   "E1"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "upGrad School of Technology",
+   "nature": "curriculum and delivery of residential B.Tech CSE (AI)",
+   "ev": [
+    "E7",
+    "E8",
+    "E4"
+   ]
+  },
+  {
+   "partner": "Newton School of Technology",
+   "nature": "industry skilling programme with B.Tech CSE (AI & ML)",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "partner": "IBM",
+   "nature": "specialisation tracks in AI, data science and cloud",
+   "ev": [
+    "E4",
+    "E5"
+   ]
+  },
+  {
+   "partner": "EC Council",
+   "nature": "cyber security and forensics track",
+   "ev": [
+    "E6"
+   ]
+  },
+  {
+   "partner": "Reliance Jio",
+   "nature": "academic collaboration incl. curriculum",
+   "ev": [
+    "E10"
+   ]
+  }
+ ],
+ "digital": [],
+ "strategy_signals": [
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "June 2026: upGrad School of Technology partnership for B.Tech CSE (AI).",
+   "ev": [
+    "E7",
+    "E8"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "Newton School of Technology runs a B.Tech CSE (AI & ML) programme at ADYPU; IBM-powered tracks are also listed.",
+   "ev": [
+    "E9",
+    "E4"
+   ]
+  },
+  {
+   "type": "other",
+   "detail": "May 2025: over 20 industry MoUs signed by the Ajeenkya DY Patil group.",
+   "ev": [
+    "E11"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "Named AI/data science/HPC/robotics lab or centre of excellence",
+  "NIRF Engineering category submission",
+  "Named LMS, ERP or online exam system",
+  "UGC-DEB online degrees",
+  "Campus-wide AI tool",
+  "UGC or court action naming the university (one search)",
+  "May 2026 newsletter PDF is image-only and was not read"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://adypu.edu.in/wp-content/uploads/2026/04/nrif-25.pdf",
+   "title": "Submitted Institute Data for NIRF 2026: Overall (linked as NIRF - 2025)",
+   "publisher": "Ajeenkya D.Y. Patil University",
+   "source_type": "nirf_submission",
+   "supports": "Total students by level 1639, 2474, 396, 62, 651; UG 4-year 2024-25: 256 graduates, 206 placed, 26 higher studies, median 550000.",
+   "anchor": "2474",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://adypu.edu.in/wp-content/uploads/2026/04/nrif-25.pdf",
+   "title": "NIRF 2026 Overall submission: accreditation section",
+   "publisher": "Ajeenkya D.Y. Patil University",
+   "source_type": "nirf_submission",
+   "supports": "Declares valid NAAC accreditation with CGPA 3.01, valid to 07-08-2030.",
+   "anchor": "07-08-2030",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.tribuneindia.com/news/business/ajeenkya-dy-patil-university-secures-prestigious-a-grade-in-naac-accreditation",
+   "title": "ADYPU secures A grade in NAAC accreditation",
+   "publisher": "The Tribune",
+   "source_type": "news",
+   "supports": "20 August 2025: NAAC 'A' grade awarded.",
+   "anchor": "Aug 20, 2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://soe.adypu.edu.in/undergraduate-programs",
+   "title": "School of Engineering: Undergraduate Programs",
+   "publisher": "Ajeenkya D.Y. Patil University",
+   "source_type": "official_university",
+   "supports": "Lists B.Tech AI & Data Science, CSE, BCA; specialisation menu names IBM, EC Council and upGrad powered tracks.",
+   "anchor": "AI & Data Engineering - Powered By IBM",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://soe.adypu.edu.in/postgraduate-programs",
+   "title": "School of Engineering: Postgraduate Programs",
+   "publisher": "Ajeenkya D.Y. Patil University",
+   "source_type": "official_university",
+   "supports": "Lists M.Tech AI & ML, MCA; MCA Data Science & Analytics and Cloud Computing powered by IBM.",
+   "anchor": "Data Science & Analytics – Powered By IBM",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://soe.adypu.edu.in/undergraduate-programs",
+   "title": "School of Engineering: specialisations",
+   "publisher": "Ajeenkya D.Y. Patil University",
+   "source_type": "official_university",
+   "supports": "Cyber Security and Digital Forensics track powered by EC Council.",
+   "anchor": "Powered By EC Council",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://puneprahar.com/2026/06/upgrad-school-of-technology-and-adypu-launch-industry-integrated-b-tech-to-build-job-ready-engineers/",
+   "title": "upGrad School of Technology and ADYPU launch B.Tech",
+   "publisher": "Pune Prahar",
+   "source_type": "news",
+   "supports": "22 June 2026: partnership for a four-year residential B.Tech CSE (AI).",
+   "anchor": "22 June 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://sot.upgrad.com/university/ADYPU",
+   "title": "B.Tech CSE (AI) at ADYPU",
+   "publisher": "upGrad School of Technology (the partner)",
+   "source_type": "aggregator",
+   "supports": "Partner's own page for the B.Tech CSE (AI) at ADYPU, founding batch 2026-30.",
+   "anchor": "Founding batch 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://newtonschool.co/newton-school-of-technology-nst/nst-adypu-pune",
+   "title": "NST at Ajeenkya DY Patil University",
+   "publisher": "Newton School of Technology (the partner)",
+   "source_type": "aggregator",
+   "supports": "Partner's own page: B.Tech in CSE (AI & ML) at ADYPU with industry skilling by Newton School of Technology.",
+   "anchor": "Industry skilling program by",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://adypu.edu.in/news_/ajeenkya-d-y-patil-university-reliance-jio-collaborates-with-for-academic-excellence",
+   "title": "Reliance Jio collaborates with ADYPU",
+   "publisher": "Ajeenkya D.Y. Patil University",
+   "source_type": "official_university",
+   "supports": "21 January 2025: collaboration on telecommunications and electronics and curriculum development.",
+   "anchor": "January 21, 2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://adypu.edu.in/news_/adypu-strengthens-industry-ties-with-20-mous-paving-the-way-for-innovation-and-opportunity",
+   "title": "20+ MoUs",
+   "publisher": "Ajeenkya D.Y. Patil University",
+   "source_type": "official_university",
+   "supports": "7 May 2025: group signed over 20 industry MoUs.",
+   "anchor": "May 7, 2025",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

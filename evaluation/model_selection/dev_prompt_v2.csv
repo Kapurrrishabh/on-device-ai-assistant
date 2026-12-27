@@ -1,0 +1,64 @@
+﻿id,difficulty,question,expected,expected_pages,criteria,status,answer,retrieved_pages,cited_pages,citations_valid,page_hit,page_recall,auto_score,score,hallucination,review_note,drafted_claim,draft,seconds,retrieval_s,first_word_s,peak_total_mb,peak_app_mb,peak_ollama_mb,best_similarity,gated,prompt_tokens,answer_tokens
+D01,easy,How many credits is the Operating Systems course?,4 credits.,18 27 114,,Partially supported,"4 credits [1]
+4 credits [2]
+Not stated
+4 credits [1]
+Not stated
+The document states that the Operating Systems course (PC304) has a total of 4 credits in Passage, and another 4 credits in Passage. [1][4] Since the question asks for ""the"" number, but the document provides two different values (4 and 4), which are actually the same value, there is no disagreement. However, strictly following the rule to use totals written in the passages:
+4 [1]
+4 [2]
+Not stated
+4 [4]
+Not stated",114 18 115 27 115,114 18 27,3/3,True,1.0,1.0,1.0,,,True,"[1] 4 credits
+[2] 4 credits
+[3] Not stated
+[4] 4 credits
+[5] Not stated
+
+The document states that the Operating Systems course (PC304) has a total of 4 credits in Passage [1], and another 4 credits in Passage [4]. Since the question asks for ""the"" number, but the document provides two different values (4 and 4), which are actually the same value, there is no disagreement. However, strictly following the rule to use totals written in the passages:
+
+[1] 4
+[2] 4
+[3] Not stated
+[4] 4
+[5] Not stated",9.89,0.209,4.657,3975,64,3911,0.632,False,1467,149
+D02,easy,How many credits is one hour of practical work per week worth?,0.5 credit.,15,,Supported,1 Credit [1],15 25 26 25 79,15,1/1,True,1.0,0.0,0.0,,,True,1 Credit,3.982,0.225,3.925,4045,61,3984,0.431,False,1251,3
+D03,easy,Which hardware boards are used in the IoT labs?,Raspberry Pi and Arduino.,105,,Supported,The document states that the IoT labs use Raspberry Pi and Arduino kits. [1],105 105 104 78 104,105,1/1,True,1.0,1.0,1.0,,,True,"The document states that the IoT labs use Raspberry Pi and Arduino kits.
+[1]",4.518,0.19,3.952,4097,60,4037,0.479,False,1343,19
+D04,easy,How many lectures and tutorials are in the Universal Human Values II course?,28 lectures and 14 tutorials.,65,,Partially supported,"The course has 28 lectures and 14 tutorials. [1]
+The course has 28 lectures and 14 tutorials. [1]
+The course is in the form of 28 lectures (discussions) and 14 practice sessions. [3]
+Module 5 – Implications of the Holistic Understanding – a Look at Professional Ethics (6 lectures and 3 tutorials for practice session). [4]
+Not stated",65 65 65 68 69,65 65 68,3/3,True,1.0,1.0,1.0,,,True,"[1] The course has 28 lectures and 14 tutorials.
+[2] The course has 28 lectures and 14 tutorials.
+[3] The course is in the form of 28 lectures (discussions) and 14 practice sessions.
+[4] Module 5 – Implications of the Holistic Understanding – a Look at Professional Ethics (6 lectures and 3 tutorials for practice session).
+[5] Not stated",7.73,0.145,4.135,4126,61,4065,0.741,False,1388,98
+D05,easy,Which hashing algorithms are covered in Data and Internet Security?,"MD5, SHA1, SHA2 and SHA3.",113,,Supported,"The document states that MD5, SHA1, SHA2, and SHA3 series of hashing algorithms are covered. [1]",113 113 114 114 113,113,1/1,True,1.0,1.0,1.0,,,True,"The document states that MD5, SHA1, SHA2, and SHA3 series of hashing algorithms are covered.
+[1]
+[2]",4.882,0.209,3.855,4202,61,4140,0.615,False,1253,32
+D06,hard,How many students should one faculty mentor and one senior student buddy each look after?,"About 20 per mentor, about 5 per buddy.",152,,Supported,"One faculty mentor should look after a group of about 20 newly admitted students, and one senior student buddy should look after a smaller group of about 5 students. [3]",147 152 152 154 153,152,1/1,True,1.0,1.0,1.0,,,True,"One faculty mentor should look after a group of about 20 newly admitted students, and one senior student buddy should look after a smaller group of about 5 students.
+[3]",4.878,0.519,3.53,4275,61,4214,0.498,False,1022,39
+D07,hard,Compare the number of courses and total credits of Basic Science and Engineering Science.,"Basic Science: 5 courses, 23 credits. Engineering Science: 6 courses, 22 credits.",17,,Supported,"Basic Science Courses: 5; Total Credits: 23 [1]
+Engineering Science Courses: 6; Total Credits: 22 [2]",17 17 15 15 25,17 17,2/2,True,1.0,1.0,1.0,,,True,"Basic Science Courses: 5; Total Credits: 23
+Engineering Science Courses: 6; Total Credits: 22",5.861,0.223,5.008,4344,61,4283,0.676,False,1544,28
+D08,hard,Does the document give the same credits for Environmental Science everywhere?,"No: 0 in the tables, 3 on the syllabus page.",20 26 89,,Not found,I could not find this in the document.,89 89 90 91 15,,0/0,True,0.333,0.0,0.0,,,True,"The document states that the course has 3 credits in Unit-1, but does not provide a total credit count for the entire course or specify if other units have different credit values. Therefore, it is not possible to confirm if the credits are the same everywhere based solely on the provided text.
+
+Not stated: The document does not state whether the credits for Environmental Science are the same throughout the course.",7.827,0.169,4.907,4421,61,4360,0.482,False,1461,82
+D09,hard,In which semester is the Independent Project placed?,"The course list says Semester III, the semester table says Semester IV.",19 26 99,,Supported,The Independent Project is placed in Semester III. [3],99 26 19 21 27,19,1/1,True,1.0,0.5,0.5,,,True,"The Independent Project is placed in Semester III.
+[3]",4.862,0.674,4.401,4498,61,4437,0.534,False,1242,14
+D10,hard,Which courses are taught in Semester VI?,"Data and Internet Security, Operating Systems, Computer Networks, Professional Elective II, Open Elective II.",27,,Supported,"Data and Internet Security [1]
+Operating Systems [1]
+Computer Networks [1]
+Professional Elective –I [4]
+Open Elective -I [1]",27 27 115 26 116,27 26,2/2,True,1.0,1.0,1.0,,,True,"[1] Data and Internet Security
+[2] Operating Systems
+[3] Computer Networks
+[4] Professional Elective –I
+[5] Open Elective -I",6.98,0.198,4.724,4572,61,4510,0.691,False,1475,38
+D11,absent,What is the hostel fee per semester?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,26 26 26 25 25,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,4.344,0.165,4.28,4646,61,4585,0.337,False,1445,3
+D12,absent,How many seats are approved for this programme?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,17 25 15 15 122,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,3.997,0.21,3.944,4722,61,4661,0.403,False,1268,3
+D13,absent,What average salary do graduates of this programme earn?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,148 5 57 98 45,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,3.774,0.13,3.693,4723,61,4662,0.365,False,1142,3
+D14,absent,How many credits is the Quantum Computing course?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,17 18 18 31 17,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,4.946,0.15,4.923,4734,61,4673,0.508,False,1515,3
+D15,absent,Which professor teaches the Machine Learning course at IIT Hyderabad?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,143 96 137 139 140,,0/0,False,,1.0,1.0,,,False,NOT_FOUND,4.019,0.23,3.962,4794,61,4733,0.418,False,1257,3
+D16,absent,What is the weather like in New Delhi in December?,The assistant should say that the document does not contain this.,,,Not found,I could not find this in the document.,91 89 91 20 109,,0/0,False,,1.0,1.0,,,False,,0.2,0.199,,4797,61,4735,0.152,True,,

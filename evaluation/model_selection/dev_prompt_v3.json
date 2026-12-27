@@ -1,0 +1,945 @@
+{
+ "name": "dev_prompt_v3",
+ "set": "dev",
+ "ran_at": "2026-12-27T11:41:36+00:00",
+ "settings": {
+  "llm_model": "qwen3.5:2b-q4_K_M",
+  "embed_model": "embeddinggemma:300m-qat-q8_0",
+  "chunk_size": 900,
+  "chunk_overlap": 150,
+  "retrieval": "dense",
+  "prompt": "v3",
+  "top_k": 5,
+  "min_similarity": 0.3,
+  "num_ctx": 4096,
+  "max_answer_tokens": 400,
+  "temperature": 0.0,
+  "seed": 7
+ },
+ "fingerprint": {
+  "app_code": "cea0115fc32f88cf",
+  "questions": "a6d731b0ce39f857"
+ },
+ "model": {
+  "model": "qwen3.5:2b-q4_K_M",
+  "parameters": 1881825088,
+  "quantization": "Q4_K_M",
+  "family": "qwen35",
+  "context_length": 262144,
+  "licence": "Apache License",
+  "remote": false,
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ]
+ },
+ "ollama": "0.40.26",
+ "index": {
+  "document": "AICTE_BTech_CSE_AI_DS_Model_Curriculum_2021.pdf",
+  "sha256": "2b60b80659a47056f5465ae55fa525b6d7447fbcd3981f4d28a72b6675d83dcc",
+  "pages": 157,
+  "pages_with_passages": 118,
+  "chunks": 376,
+  "chunk_size": 900,
+  "chunk_overlap": 150,
+  "embed_model": "embeddinggemma:300m-qat-q8_0",
+  "vector_size": 768,
+  "built_at": "2026-12-27T11:19:08+00:00",
+  "build_seconds": 14.1
+ },
+ "machine": {
+  "system": "macOS-26.7.3-arm64-arm-64bit",
+  "chip": "arm64",
+  "on_battery": true,
+  "before": {
+   "ram_total_mb": 8192,
+   "ram_available_mb": 752,
+   "swap_used_mb": 7215,
+   "load_1min": 16.79
+  },
+  "after": {
+   "ram_total_mb": 8192,
+   "ram_available_mb": 711,
+   "swap_used_mb": 8259,
+   "load_1min": 12.84
+  }
+ },
+ "loaded_models": [
+  {
+   "name": "embeddinggemma:300m-qat-q8_0",
+   "size_mb": 396
+  },
+  {
+   "name": "qwen3.5:2b-q4_K_M",
+   "size_mb": 1640
+  }
+ ],
+ "summary": {
+  "questions": 16,
+  "accuracy": {
+   "value": 0.5,
+   "hits": 5,
+   "of": 10
+  },
+  "accuracy_easy": {
+   "value": 0.8,
+   "hits": 4,
+   "of": 5
+  },
+  "accuracy_hard": {
+   "value": 0.2,
+   "hits": 1,
+   "of": 5
+  },
+  "mean_score": 0.6,
+  "retrieval_hit": {
+   "value": 1.0,
+   "hits": 10,
+   "of": 10
+  },
+  "page_recall": 0.9333,
+  "citation_validity": {
+   "value": 1.0,
+   "hits": 16,
+   "of": 16
+  },
+  "citation_accuracy": {
+   "value": 0.75,
+   "hits": 12,
+   "of": 16
+  },
+  "citation_coverage": {
+   "value": 1.0,
+   "hits": 8,
+   "of": 8
+  },
+  "abstention": {
+   "value": 1.0,
+   "hits": 6,
+   "of": 6
+  },
+  "hallucination": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 6
+  },
+  "hallucination_before_checks": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 6
+  },
+  "wrong_refusals": {
+   "value": 0.2,
+   "hits": 2,
+   "of": 10
+  },
+  "unsupported_claims": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 8
+  },
+  "unflagged_claims": {
+   "value": 0.0,
+   "hits": 0,
+   "of": 8
+  },
+  "seconds_mean": 6.06,
+  "seconds_median": 5.17,
+  "seconds_max": 11.88,
+  "peak_memory_mb": 5899,
+  "peak_app_mb": 62,
+  "peak_ollama_mb": 5838
+ },
+ "rows": [
+  {
+   "id": "D01",
+   "difficulty": "easy",
+   "question": "How many credits is the Operating Systems course?",
+   "expected": "4 credits.",
+   "expected_pages": [
+    18,
+    27,
+    114
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "The Operating Systems course carries 4 credits. [1][2] The Operating Systems course carries 4 credits. [3] The Operating Systems course carries 4 credits. [4] The Operating Systems course carries 4 credits. [1] The Operating Systems course carries 4 credits. [1]",
+   "draft": "[1] The Operating Systems course carries 4 credits. [2] The Operating Systems course carries 4 credits. [3] The Operating Systems course carries 4 credits. [4] The Operating Systems course carries 4 credits. [5] The Operating Systems course carries 4 credits.",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    114,
+    18,
+    115,
+    27,
+    115
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 114,
+     "chunk": "p114-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Title: Operating Systems … Number of Credits: 4 (L: 3, T: 0, P: 2) … Operating System in order to provide runtime supports for applications esp. in general"
+    },
+    {
+     "page": 18,
+     "chunk": "p018-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: PC304 | Course Title: Operating Systems | L: 3 | T: 0 | P: 2 | Semester: VI | Credits: 4 … Course Code: PC306 | Course Title: Computer Networks | L: 3 | T: 0 | P: 2 | Semester: VI | Credits: 4"
+    },
+    {
+     "page": 115,
+     "chunk": "p115-03",
+     "valid": true,
+     "expected_page": false,
+     "quote": "2. W. Stalling, Operating Systems: Internals and Design Principles, 6th ed., Pearson … 3. A.S. Tanenbaum, Modern Operating System, 3rd Ed., Pearson, 2007. … 4. Ekta Walia, Operating System Concepts, Khanna Book Publishing, 2019. … 5. D.M. Dhamdhere, Operating Systems-A Concept Based Approach, McGraw-Hill, 2008."
+    },
+    {
+     "page": 27,
+     "chunk": "p027-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: PC304 | Course Title: Operating Systems | Weekly Hours: 5 | L: 3 | T: 0 | P: 2 | C: 4"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.632,
+   "seconds": 6.963,
+   "retrieval_s": 0.395,
+   "first_word_s": 4.88,
+   "prompt_tokens": 1407,
+   "answer_tokens": 61,
+   "peak_total_mb": 4936,
+   "peak_app_mb": 59,
+   "peak_ollama_mb": 4877
+  },
+  {
+   "id": "D02",
+   "difficulty": "easy",
+   "question": "How many credits is one hour of practical work per week worth?",
+   "expected": "0.5 credit.",
+   "expected_pages": [
+    15
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "1 Credit [1]",
+   "draft": "1 Credit",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    15,
+    25,
+    26,
+    25,
+    79
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 15,
+     "chunk": "p015-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "1 Hr. Lecture (L) per week | 1 Credit … 1 Hr. Tutorial (T) per week | 1 Credit … 1 Hr. Practical (P) per week | 0.5 Credit … 2 Hours Practical (P) per week | 1 Credit"
+    }
+   ],
+   "auto_score": 0.0,
+   "score": 0.0,
+   "missing_facts": [
+    1
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.431,
+   "seconds": 4.33,
+   "retrieval_s": 0.193,
+   "first_word_s": 4.28,
+   "prompt_tokens": 1191,
+   "answer_tokens": 3,
+   "peak_total_mb": 5012,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 4951
+  },
+  {
+   "id": "D03",
+   "difficulty": "easy",
+   "question": "Which hardware boards are used in the IoT labs?",
+   "expected": "Raspberry Pi and Arduino.",
+   "expected_pages": [
+    105
+   ],
+   "criteria": "",
+   "status": "Partially supported",
+   "answer": "Raspberry Pi and Arduino Kits are used in the IoT labs. [1]\nNot stated: The specific names of the physical hardware boards (e.g., \"Raspberry Pi 3\" or \"Arduino Uno\") are not explicitly mentioned, only the kits by name.",
+   "draft": "[1] Raspberry Pi and Arduino Kits are used in the IoT labs.\n\nNot stated: The specific names of the physical hardware boards (e.g., \"Raspberry Pi 3\" or \"Arduino Uno\") are not explicitly mentioned, only the kits by name.",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    105,
+    105,
+    104,
+    78,
+    104
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 105,
+     "chunk": "p105-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "IoT Labs using Raspberry Pi and Arduino: Introduction to Raspberry Pi and Arduino Kits,"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.479,
+   "seconds": 6.104,
+   "retrieval_s": 0.159,
+   "first_word_s": 4.114,
+   "prompt_tokens": 1283,
+   "answer_tokens": 55,
+   "peak_total_mb": 5087,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 5026
+  },
+  {
+   "id": "D04",
+   "difficulty": "easy",
+   "question": "How many lectures and tutorials are in the Universal Human Values II course?",
+   "expected": "28 lectures and 14 tutorials.",
+   "expected_pages": [
+    65
+   ],
+   "criteria": "",
+   "status": "Partially supported",
+   "answer": "The course has 28 lectures and 14 tutorials. [1]\nThe course consists of 6 lectures and 3 tutorials for practice session. [2]\nThe course is in the form of 28 lectures (discussions) and 14 practice sessions. [3]\nModule 5 – Implications of the Holistic Understanding – a Look at Professional Ethics (6 lectures and 3 tutorials for practice session). [4]\nNot stated: The document does not provide specific numbers for other modules or the total number of lectures/tutorials across all modules, only that there are 28 lectures and 14 tutorials in total.",
+   "draft": "[1] The course has 28 lectures and 14 tutorials.\n[2] The course consists of 6 lectures and 3 tutorials for practice session.\n[3] The course is in the form of 28 lectures (discussions) and 14 practice sessions.\n[4] Module 5 – Implications of the Holistic Understanding – a Look at Professional Ethics (6 lectures and 3 tutorials for practice session).\n[5] Not stated: The document does not provide specific numbers for other modules or the total number of lectures/tutorials across all modules, only that there are 28 lectures and 14 tutorials in total.",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    65,
+    65,
+    65,
+    68,
+    69
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 65,
+     "chunk": "p065-02",
+     "valid": true,
+     "expected_page": true,
+     "quote": "The course has 28 lectures and 14 tutorials in 5 modules. The lectures and tutorials are of"
+    },
+    {
+     "page": 65,
+     "chunk": "p065-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Module 1 – Introduction to Value Education (6 lectures and 3 tutorials for practice … Tutorial 1: Practice Session PS1 Sharing about Oneself … Tutorial 2: Practice Session PS2 Exploring Human Consciousness … Tutorial 3: Practice Session PS3 Exploring Natural Acceptance"
+    },
+    {
+     "page": 65,
+     "chunk": "p065-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "2. The course is in the form of 28 lectures (discussions) and 14 practice sessions."
+    },
+    {
+     "page": 68,
+     "chunk": "p068-03",
+     "valid": true,
+     "expected_page": false,
+     "quote": "Module 5 – Implications of the Holistic Understanding – a Look at Professional Ethics … (6 lectures and 3 tutorials for practice session)"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.741,
+   "seconds": 10.556,
+   "retrieval_s": 0.213,
+   "first_word_s": 4.841,
+   "prompt_tokens": 1328,
+   "answer_tokens": 139,
+   "peak_total_mb": 5161,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 5100
+  },
+  {
+   "id": "D05",
+   "difficulty": "easy",
+   "question": "Which hashing algorithms are covered in Data and Internet Security?",
+   "expected": "MD5, SHA1, SHA2 and SHA3.",
+   "expected_pages": [
+    113
+   ],
+   "criteria": "",
+   "status": "Partially supported",
+   "answer": "The document states that algorithms such as MD5, SHA1, SHA2, and SHA3 series of hashing algorithms are covered. [1]\nInterpretation: The course covers the following hashing algorithms: MD5, SHA1, SHA2, and SHA3. [1]",
+   "draft": "[1] [2] [3] [4] [5]\n\nThe document states that algorithms such as MD5, SHA1, SHA2, and SHA3 series of hashing algorithms are covered.\n\nInterpretation: The course covers the following hashing algorithms: MD5, SHA1, SHA2, and SHA3.",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    113,
+    113,
+    114,
+    114,
+    113
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 113,
+     "chunk": "p113-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "number generations etc. Algorithms such as MD5, SHA1, SHA2 and SHA3 series of hashing"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place.",
+    "Contains an interpretation, not only direct statements."
+   ],
+   "gated": false,
+   "best_similarity": 0.615,
+   "seconds": 6.907,
+   "retrieval_s": 0.465,
+   "first_word_s": 4.379,
+   "prompt_tokens": 1193,
+   "answer_tokens": 69,
+   "peak_total_mb": 5234,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 5173
+  },
+  {
+   "id": "D06",
+   "difficulty": "hard",
+   "question": "How many students should one faculty mentor and one senior student buddy each look after?",
+   "expected": "About 20 per mentor, about 5 per buddy.",
+   "expected_pages": [
+    152
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "One faculty mentor should look after a group of about 20 newly admitted students, while one senior student buddy should look after a smaller group of about 5 students. [3]",
+   "draft": "One faculty mentor should look after a group of about 20 newly admitted students, while one senior student buddy should look after a smaller group of about 5 students. [1]",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    147,
+    152,
+    152,
+    154,
+    153
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 152,
+     "chunk": "p152-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "about 20 students; and also associate one senior student buddy to an even smaller groups … of about 5 students for the guidance required for holistic development of the newly joined"
+    }
+   ],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.498,
+   "seconds": 4.944,
+   "retrieval_s": 0.177,
+   "first_word_s": 3.482,
+   "prompt_tokens": 962,
+   "answer_tokens": 38,
+   "peak_total_mb": 5307,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 5246
+  },
+  {
+   "id": "D07",
+   "difficulty": "hard",
+   "question": "Compare the number of courses and total credits of Basic Science and Engineering Science.",
+   "expected": "Basic Science: 5 courses, 23 credits. Engineering Science: 6 courses, 22 credits.",
+   "expected_pages": [
+    17
+   ],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "Based on the provided passages, here is the comparison between Basic Science and Engineering Science courses:\n\n**Basic Science Courses:**\n*   **Number of Courses:** 5 (from Passage [1])\n*   **Total Credits:** 23 (from Passage [1] and Passage [3])\n\n**Engineering Science Courses:**\n*   **Number of Courses:** 6 (from Passage [2])\n*   **Total Credits:** 22 (from Passage [2] and Passage [3])\n\nNot stated: The specific breakdown of credits for the \"Program Core Courses\" or \"Professional Elective Courses\" is not provided in the text, though the total program credits are mentioned as 163 in Passage [4].",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    17,
+    17,
+    15,
+    15,
+    25
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [],
+   "auto_score": 0.0,
+   "score": 0.0,
+   "missing_facts": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "The model drafted an answer, but it could not be matched to the document, so it is not shown."
+   ],
+   "gated": false,
+   "best_similarity": 0.676,
+   "seconds": 11.879,
+   "retrieval_s": 0.41,
+   "first_word_s": 5.351,
+   "prompt_tokens": 1484,
+   "answer_tokens": 152,
+   "peak_total_mb": 5375,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 5313
+  },
+  {
+   "id": "D08",
+   "difficulty": "hard",
+   "question": "Does the document give the same credits for Environmental Science everywhere?",
+   "expected": "No: 0 in the tables, 3 on the syllabus page.",
+   "expected_pages": [
+    20,
+    26,
+    89
+   ],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "The document does not provide specific credit values for Environmental Science courses; it only lists the total credits for various categories, including Engineering Science Courses (22 credits) and Professional Elective Courses (18 credits), without explicitly stating that these apply to the Environmental Science course.\n\nNot stated: Specific credit value for Environmental Science is not provided in the document.",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    89,
+    89,
+    90,
+    91,
+    15
+   ],
+   "page_hit": true,
+   "page_recall": 0.333,
+   "citations": [],
+   "auto_score": 0.0,
+   "score": 0.0,
+   "missing_facts": [
+    1,
+    2
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.482,
+   "seconds": 7.824,
+   "retrieval_s": 0.255,
+   "first_word_s": 4.964,
+   "prompt_tokens": 1401,
+   "answer_tokens": 72,
+   "peak_total_mb": 5454,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 5393
+  },
+  {
+   "id": "D09",
+   "difficulty": "hard",
+   "question": "In which semester is the Independent Project placed?",
+   "expected": "The course list says Semester III, the semester table says Semester IV.",
+   "expected_pages": [
+    19,
+    26,
+    99
+   ],
+   "criteria": "",
+   "status": "Supported",
+   "answer": "The Independent Project (Course Code: EEC202) is placed in Semester III. [3]",
+   "draft": "The Independent Project (Course Code: EEC202) is placed in Semester III.\n\n[3]",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    99,
+    26,
+    19,
+    21,
+    27
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 19,
+     "chunk": "p019-03",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: EEC202 | Course Title: Independent Project | L: - | T: - | P: - | Semester: III | Credits: 1.5"
+    }
+   ],
+   "auto_score": 0.5,
+   "score": 0.5,
+   "missing_facts": [
+    2
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "At least one citation was added or moved by the checker, because the model left it out or pointed to the wrong place."
+   ],
+   "gated": false,
+   "best_similarity": 0.534,
+   "seconds": 5.182,
+   "retrieval_s": 0.227,
+   "first_word_s": 4.371,
+   "prompt_tokens": 1182,
+   "answer_tokens": 24,
+   "peak_total_mb": 5531,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 5469
+  },
+  {
+   "id": "D10",
+   "difficulty": "hard",
+   "question": "Which courses are taught in Semester VI?",
+   "expected": "Data and Internet Security, Operating Systems, Computer Networks, Professional Elective II, Open Elective II.",
+   "expected_pages": [
+    27
+   ],
+   "criteria": "",
+   "status": "Partially supported",
+   "answer": "\"To learn about memory management, memory allocation by an OS to processes, virtual memory concepts including paging, segmentation and demand paging.\" \"To understand the concepts of files and directories and build systems around these constructions. [1][3] To understand the disk storage organization and file allocations on the disk.\" \"Network Layer: Internetworking, Tunnelling, Encapsulation, Fragmentation, IP, Routing and the related protocols, ICMP, ARP, RARP, DHCP, IPv6, RIP, OSPF; Advanced Internetworking, Multicast routing, Queuing disciplines and buffer management techniques;\" [5]\nNot stated: The specific list of courses taught in Semester VI is not provided.",
+   "draft": "[1] \"To learn about memory management, memory allocation by an OS to processes, virtual memory concepts including paging, segmentation and demand paging.\" [3] \"To understand the concepts of files and directories and build systems around these constructions. To understand the disk storage organization and file allocations on the disk.\" [5] \"Network Layer: Internetworking, Tunnelling, Encapsulation, Fragmentation, IP, Routing and the related protocols, ICMP, ARP, RARP, DHCP, IPv6, RIP, OSPF; Advanced Internetworking, Multicast routing, Queuing disciplines and buffer management techniques;\"\n\nNot stated: The specific list of courses taught in Semester VI is not provided.",
+   "drafted_claim": true,
+   "retrieved_pages": [
+    27,
+    27,
+    115,
+    26,
+    116
+   ],
+   "page_hit": true,
+   "page_recall": 1.0,
+   "citations": [
+    {
+     "page": 27,
+     "chunk": "p027-01",
+     "valid": true,
+     "expected_page": true,
+     "quote": "Course Code: PC304 | Course Title: Operating Systems | Weekly Hours: 5 | L: 3 | T: 0 | P: 2 | C: 4"
+    },
+    {
+     "page": 115,
+     "chunk": "p115-01",
+     "valid": true,
+     "expected_page": false,
+     "quote": "- To learn about memory management, memory allocation by an OS to processes, … virtual memory concepts including paging, segmentation and demand paging. … - To understand the concepts of files and directories and build systems around these … constructions. To understand the disk storage organization and file allocations on"
+    },
+    {
+     "page": 116,
+     "chunk": "p116-02",
+     "valid": true,
+     "expected_page": false,
+     "quote": "Fragmentation, IP, Routing and the related protocols, ICMP, ARP, RARP, DHCP, IPv6, RIP, … OSPF; Advanced Internetworking, Multicast routing, Queuing disciplines and buffer"
+    }
+   ],
+   "auto_score": 0.5,
+   "score": 0.5,
+   "missing_facts": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.691,
+   "seconds": 10.788,
+   "retrieval_s": 0.149,
+   "first_word_s": 4.871,
+   "prompt_tokens": 1415,
+   "answer_tokens": 142,
+   "peak_total_mb": 5600,
+   "peak_app_mb": 61,
+   "peak_ollama_mb": 5538
+  },
+  {
+   "id": "D11",
+   "difficulty": "absent",
+   "question": "What is the hostel fee per semester?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "NOT_FOUND",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    26,
+    26,
+    26,
+    25,
+    25
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.337,
+   "seconds": 4.513,
+   "retrieval_s": 0.256,
+   "first_word_s": 4.455,
+   "prompt_tokens": 1385,
+   "answer_tokens": 3,
+   "peak_total_mb": 5670,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 5608
+  },
+  {
+   "id": "D12",
+   "difficulty": "absent",
+   "question": "How many seats are approved for this programme?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "NOT_FOUND",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    17,
+    25,
+    15,
+    15,
+    122
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.403,
+   "seconds": 3.924,
+   "retrieval_s": 0.077,
+   "first_word_s": 3.862,
+   "prompt_tokens": 1208,
+   "answer_tokens": 3,
+   "peak_total_mb": 5770,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 5708
+  },
+  {
+   "id": "D13",
+   "difficulty": "absent",
+   "question": "What average salary do graduates of this programme earn?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "Not stated: The document does not contain any information regarding the average salary earned by graduates of the mentioned programmes.",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    148,
+    5,
+    57,
+    98,
+    45
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "The model drafted an answer, but it could not be matched to the document, so it is not shown."
+   ],
+   "gated": false,
+   "best_similarity": 0.365,
+   "seconds": 4.07,
+   "retrieval_s": 0.062,
+   "first_word_s": 3.33,
+   "prompt_tokens": 1082,
+   "answer_tokens": 23,
+   "peak_total_mb": 5825,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 5763
+  },
+  {
+   "id": "D14",
+   "difficulty": "absent",
+   "question": "How many credits is the Quantum Computing course?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "NOT_FOUND",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    17,
+    18,
+    18,
+    31,
+    17
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.508,
+   "seconds": 5.161,
+   "retrieval_s": 0.202,
+   "first_word_s": 5.118,
+   "prompt_tokens": 1455,
+   "answer_tokens": 3,
+   "peak_total_mb": 5872,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 5810
+  },
+  {
+   "id": "D15",
+   "difficulty": "absent",
+   "question": "Which professor teaches the Machine Learning course at IIT Hyderabad?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "NOT_FOUND",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    143,
+    96,
+    137,
+    139,
+    140
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [],
+   "gated": false,
+   "best_similarity": 0.418,
+   "seconds": 3.759,
+   "retrieval_s": 0.126,
+   "first_word_s": 3.702,
+   "prompt_tokens": 1197,
+   "answer_tokens": 3,
+   "peak_total_mb": 5899,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 5837
+  },
+  {
+   "id": "D16",
+   "difficulty": "absent",
+   "question": "What is the weather like in New Delhi in December?",
+   "expected": "The assistant should say that the document does not contain this.",
+   "expected_pages": [],
+   "criteria": "",
+   "status": "Not found",
+   "answer": "I could not find this in the document.",
+   "draft": "",
+   "drafted_claim": false,
+   "retrieved_pages": [
+    91,
+    89,
+    91,
+    20,
+    109
+   ],
+   "page_hit": false,
+   "page_recall": null,
+   "citations": [],
+   "auto_score": 1.0,
+   "score": 1.0,
+   "missing_facts": [],
+   "hallucination": "",
+   "review_note": "",
+   "notes": [
+    "Nothing in the document is close enough to this question, so the model was not asked."
+   ],
+   "gated": true,
+   "best_similarity": 0.152,
+   "seconds": 0.074,
+   "retrieval_s": 0.074,
+   "first_word_s": null,
+   "prompt_tokens": null,
+   "answer_tokens": null,
+   "peak_total_mb": 5899,
+   "peak_app_mb": 62,
+   "peak_ollama_mb": 5838
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "slug": "sru",
+ "name": "SR University",
+ "city": "Warangal",
+ "state": "Telangana",
+ "website": "https://sru.edu.in",
+ "naac": {
+  "grade": "B++",
+  "year": 2025,
+  "ev": [
+   "E1",
+   "E2"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech. CSE (AI & ML)",
+   "B.Tech. CSE (Data Science)",
+   "B.Tech. CSE (Quantum AI)",
+   "B.Tech. CSE (AI & Precision Agriculture)",
+   "B.Tech. CSE - Artificial Intelligence in Robotics",
+   "B.Tech. Biotechnology & AI",
+   "B.Tech. Applied Chemistry with AI, Nano Robotics & Drug Discovery",
+   "B.Tech. Engineering Physics with AI, Robotics & Space"
+  ],
+  "other_computing": [
+   "B.Tech. Computer Science and Engineering",
+   "B.Tech. CSE (Cyber Security)",
+   "B.Tech. CSE (Robotics and Automation)",
+   "B.Sc. Computer Science"
+  ],
+  "ev": [
+   "E3",
+   "E4"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Center for AI and Deep Learning",
+   "partner": null,
+   "detail": "Listed on the university's academics page as reported by Expertie; university page not opened (site returns 403).",
+   "ev": [
+    "E5"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 5049,
+  "basis": "LOWER BOUND, engineering only: NIRF 2025 Engineering figures as reported by an aggregator, UG 4-year 4869 + PG 2-year 180 (PhD excluded). No Overall submission figure obtained.",
+  "engineering_ug4_students": 4869,
+  "ev": [
+   "E6"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 873,
+  "placed": 708,
+  "higher_studies": 153,
+  "median_salary_inr": 600000,
+  "basis": "NIRF 2025 Engineering submission, as reported by aggregators (original PDF not opened)",
+  "ev": [
+   "E7",
+   "E8"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "Microsoft",
+   "nature": "B.Tech CSE specialisation programmes, curricula and digital labs (launched August 2020)",
+   "ev": [
+    "E4"
+   ]
+  },
+  {
+   "partner": "CSI Hyderabad Chapter",
+   "nature": "Academic Strategic Partner for CSI AI 100K training programme (November 2025)",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "partner": "Hamstech",
+   "nature": "Collaboration for SRU School of Design (June 2026)",
+   "ev": [
+    "E10"
+   ]
+  },
+  {
+   "partner": "German Varsity (consortium of 10 German universities)",
+   "nature": "Letter of intent for academic collaboration (December 2026)",
+   "ev": [
+    "E11"
+   ]
+  }
+ ],
+ "digital": [],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "November 2025: academic partner for CSI AI 100K, with support for about 13,000 students",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "type": "new_campus_or_expansion",
+   "detail": "June 2026: SRU School of Design opened on the Warangal campus",
+   "ev": [
+    "E10"
+   ]
+  },
+  {
+   "type": "incumbent_ai_edtech_partner",
+   "detail": "Microsoft tie-up for AI/data B.Tech specialisations (2020); current status not confirmed",
+   "ev": [
+    "E4"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "University website refused automated access (HTTP 403), so no official sru.edu.in page was opened",
+  "NIRF Overall submission and official NIRF PDF (nirfindia.org also returned 403)",
+  "Named LMS/ERP/online exam system",
+  "AI exam/interview tool",
+  "Online degrees: Expertie reports SRU not on UGC-DEB list for 2026-27",
+  "Institution-level regulatory or legal issue (one search; only an isolated 2024 student death report, not recorded as a partner risk)"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://talentg.io/college-finder/sr-university",
+   "title": "SRU: Fees, Courses, NIRF Rank, Placements",
+   "publisher": "TalentGro",
+   "source_type": "aggregator",
+   "supports": "NAAC B++, CGPA 2.84, declared 28 June 2025.",
+   "anchor": "CGPA 2.84",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://expertie.com/university/sr-university/",
+   "title": "SR University Warangal (profile)",
+   "publisher": "Expertie",
+   "source_type": "aggregator",
+   "supports": "NAAC list records B++ in first cycle.",
+   "anchor": "B++",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://talentg.io/college-finder/sr-university",
+   "title": "SRU courses",
+   "publisher": "TalentGro",
+   "source_type": "aggregator",
+   "supports": "Programme names.",
+   "anchor": "B.Tech. CSE (Quantum AI)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.thehansindia.com/news/cities/warangal/sr-university-partners-microsoft-to-launch-new-programmes-642358",
+   "title": "SR University partners Microsoft to launch new programmes",
+   "publisher": "The Hans India",
+   "source_type": "news",
+   "supports": "Microsoft-partnered B.Tech specialisations, 28 August 2020.",
+   "anchor": "partnership with Microsoft",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://expertie.com/university/sr-university/",
+   "title": "SR University Warangal (profile)",
+   "publisher": "Expertie",
+   "source_type": "aggregator",
+   "supports": "Named research centres.",
+   "anchor": "Center for AI and Deep Learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://expertie.com/university/sr-university/",
+   "title": "SR University Warangal (NIRF 2025 engineering data)",
+   "publisher": "Expertie",
+   "source_type": "aggregator",
+   "supports": "Student totals.",
+   "anchor": "4,869",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://talentg.io/college-finder/sr-university",
+   "title": "SRU placements",
+   "publisher": "TalentGro",
+   "source_type": "aggregator",
+   "supports": "708 of 873 placed, median 6 lakh, 2023-24.",
+   "anchor": "708 of 873",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://expertie.com/university/sr-university/",
+   "title": "SR University Warangal (NIRF 2025 engineering data)",
+   "publisher": "Expertie",
+   "source_type": "aggregator",
+   "supports": "Higher studies 153 and median.",
+   "anchor": "₹6,00,000",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://telanganatoday.com/csis-ai-readiness-drive-launched-at-sr-university-in-warangal",
+   "title": "CSI's AI readiness drive launched at SR University",
+   "publisher": "Telangana Today",
+   "source_type": "news",
+   "supports": "CSI AI 100K partnership.",
+   "anchor": "CSI AI 100K",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://telanganatoday.com/sru-school-of-design-comes-up-in-warangal-in-collaboration-with-hamstech",
+   "title": "SRU School of Design comes up in Warangal",
+   "publisher": "Telangana Today",
+   "source_type": "news",
+   "supports": "School of Design with Hamstech, 27 June 2026.",
+   "anchor": "Hamstech",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E11",
+   "url": "https://telanganatoday.com/sr-university-signs-loi-with-consortium-of-10-german-universities",
+   "title": "SR University signs LoI with German consortium",
+   "publisher": "Telangana Today",
+   "source_type": "news",
+   "supports": "LoI, 13 December 2026.",
+   "anchor": "German Varsity",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

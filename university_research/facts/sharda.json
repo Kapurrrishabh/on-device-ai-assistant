@@ -1,0 +1,252 @@
+{
+ "slug": "sharda",
+ "name": "Sharda University",
+ "city": "Greater Noida",
+ "state": "Uttar Pradesh",
+ "website": "https://www.sharda.ac.in",
+ "naac": {
+  "grade": "A+",
+  "year": 2023,
+  "ev": [
+   "E1"
+  ]
+ },
+ "programmes": {
+  "ai_ds_named": [
+   "B.Tech CSE - Artificial Intelligence & Machine Learning",
+   "B.Tech CSE - Artificial Intelligence & Data Science",
+   "B.Tech CSE - Specialization in AI Enabled Fintech",
+   "B.Tech - Electronics & Computer Engineering - AI and Machine Learning",
+   "B.Tech CS & Medical Engineering Artificial Intelligence",
+   "BCA Artificial Intelligence and Machine Learning",
+   "MCA Artificial Intelligence and Machine Learning",
+   "MCA Data Engineering AI",
+   "B.Sc CS Artificial Intelligence and Machine Learning",
+   "B.Sc (Hons) Data Science & Analytics",
+   "M.Sc Data Science & Analytics",
+   "M.Tech Data Science"
+  ],
+  "other_computing": [
+   "B.Tech CSE - Computer Science & Engineering",
+   "B.Tech CSE - Cyber Security & Forensics in association with EC-Council",
+   "B.Tech - Information Technology",
+   "BCA",
+   "BCA Cyber Security",
+   "BCA Cloud Computing and IoT",
+   "MCA",
+   "MCA Cyber Security"
+  ],
+  "ev": [
+   "E2",
+   "E3"
+  ]
+ },
+ "ai_centres": [
+  {
+   "name": "Centre of Excellence for artificial intelligence in medicine, imaging & forensics",
+   "partner": null,
+   "detail": "Uses data from the medical, dental and allied health schools.",
+   "ev": [
+    "E4"
+   ]
+  }
+ ],
+ "scale": {
+  "students_total": 15128,
+  "basis": "NIRF 2025 Overall submission, sum of 'Total Students' over all UG+PG levels (computed), 2023-24",
+  "engineering_ug4_students": 3754,
+  "ev": [
+   "E6",
+   "E7"
+  ]
+ },
+ "placement": {
+  "programme": "UG 4-year (engineering)",
+  "graduating_year": "2023-24",
+  "graduated_in_time": 488,
+  "placed": 363,
+  "higher_studies": 27,
+  "median_salary_inr": 480000,
+  "basis": "NIRF 2025 Engineering submission",
+  "ev": [
+   "E7"
+  ]
+ },
+ "industry_partners": [
+  {
+   "partner": "8rney",
+   "nature": "MoU for Legal AI tools, School of Law",
+   "ev": [
+    "E5"
+   ]
+  },
+  {
+   "partner": "EC-Council",
+   "nature": "B.Tech CSE Cyber Security & Forensics association",
+   "ev": [
+    "E2"
+   ]
+  },
+  {
+   "partner": "L&T EduTech",
+   "nature": "B.Tech EEE Advanced Electric Vehicle association",
+   "ev": [
+    "E2"
+   ]
+  }
+ ],
+ "digital": [
+  {
+   "category": "ERP",
+   "detail": "PeopleSoft / iCloud-EMS ERP",
+   "ev": [
+    "E8"
+   ]
+  },
+  {
+   "category": "LMS",
+   "detail": "ERP-based Learning Management System",
+   "ev": [
+    "E8"
+   ]
+  },
+  {
+   "category": "online_degrees_UGC_DEB",
+   "detail": "UGC-recognised online degree programmes (May 2024)",
+   "ev": [
+    "E9"
+   ]
+  },
+  {
+   "category": "AI_tool_on_campus",
+   "detail": "Legal AI tools from 8rney for School of Law (MoU 2026)",
+   "ev": [
+    "E5"
+   ]
+  }
+ ],
+ "strategy_signals": [
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "15 June 2026 policy on promotion and adoption of AI in workplace practices",
+   "ev": [
+    "E10"
+   ]
+  },
+  {
+   "type": "ai_adoption_announcement",
+   "detail": "2026 MoU with 8rney for Legal AI",
+   "ev": [
+    "E5"
+   ]
+  }
+ ],
+ "risks": [],
+ "not_found": [
+  "Third-party AI degree delivery partner (IBM, Microsoft, upGrad etc.) on current programmes",
+  "Named AI lab or CoE in computing/engineering at Greater Noida",
+  "Online examination system"
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "url": "https://www.sharda.ac.in/attachments/iqac_files/AQAR_2023-24.pdf",
+   "title": "AQAR 2023-24",
+   "publisher": "Sharda University",
+   "source_type": "official_university",
+   "supports": "NAAC cycle 2 grade A+, CGPA 3.27, 2023, valid 17/01/2023 to 16/01/2028",
+   "anchor": "3.27",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E2",
+   "url": "https://admissions.sharda.ac.in/btech/",
+   "title": "B.Tech at Sharda University",
+   "publisher": "Sharda University",
+   "source_type": "official_university",
+   "supports": "B.Tech CSE AI/ML, AI/DS and related specialisations; EC-Council and L&T EduTech associations",
+   "anchor": "B.Tech CSE - Artificial Intelligence & Machine Learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E3",
+   "url": "https://www.sharda.ac.in/sitemap.xml",
+   "title": "Sharda University sitemap (programme pages)",
+   "publisher": "Sharda University",
+   "source_type": "official_university",
+   "supports": "Programme pages for BCA, MCA, B.Sc, M.Sc, M.Tech AI/data science (names derived from page addresses)",
+   "anchor": "programmes/bca-artificial-intelligence-and-machine-learning",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E4",
+   "url": "https://www.sharda.ac.in/research/center-of-excellence",
+   "title": "Centers of Excellence",
+   "publisher": "Sharda University",
+   "source_type": "official_university",
+   "supports": "Centre of Excellence for AI in medicine, imaging and forensics",
+   "anchor": "artificial intelligence in medicine, imaging",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E5",
+   "url": "https://www.sharda.ac.in/connect/news-details/sharda-university-8rney-ai-legal-education-partnership",
+   "title": "Sharda University Partners with 8rney",
+   "publisher": "Sharda University",
+   "source_type": "official_university",
+   "supports": "2026 MoU with 8rney for Legal AI tools at School of Law",
+   "anchor": "Memorandum of Understanding with 8rney",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E6",
+   "url": "https://d38r7aotvkcfqa.cloudfront.net/sharda-new-web/iqac/attachments/nirf/NIRF25-Overall.pdf",
+   "title": "NIRF 2025 Overall submission (scanned image, no text layer; read visually)",
+   "publisher": "Sharda University",
+   "source_type": "nirf_submission",
+   "supports": "Total student strength by level; computed sum 15,128",
+   "anchor": "7363",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E7",
+   "url": "https://d38r7aotvkcfqa.cloudfront.net/sharda-new-web/iqac/attachments/nirf/NIRF25-Engineering.pdf",
+   "title": "NIRF 2025 Engineering submission (scanned image, no text layer; read visually)",
+   "publisher": "Sharda University",
+   "source_type": "nirf_submission",
+   "supports": "UG4 engineering strength 3,754; 2023-24 cohort 488 graduated, 363 placed, median 480000, 27 higher studies",
+   "anchor": "3754",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E8",
+   "url": "https://www.sharda.ac.in/attachments/iqac_files/AQAR_2023-24.pdf",
+   "title": "AQAR 2023-24",
+   "publisher": "Sharda University",
+   "source_type": "official_university",
+   "supports": "ERP (PeopleSoft/iCloud-EMS) and LMS in use",
+   "anchor": "PeopleSoft/iCloud-EMS",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E9",
+   "url": "https://indiaeducationdiary.in/?p=522875",
+   "title": "Sharda University introduces UGC-recognised online programs",
+   "publisher": "India Education Diary",
+   "source_type": "news",
+   "supports": "May 2024: UGC approval for online degrees, delivered with an LMS",
+   "anchor": "UGC-recognised online programs",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "E10",
+   "url": "https://www.sharda.ac.in/happenings/policy-on-promotion-and-adoption-of-artificial-intelligence-in-workplace-practices/",
+   "title": "Policy on Promotion and Adoption of AI in Workplace Practices",
+   "publisher": "Sharda University",
+   "source_type": "official_university",
+   "supports": "AI adoption policy notified 15 June 2026",
+   "anchor": "15 Jun 2026",
+   "accessed": "2026-12-27"
+  }
+ ]
+}
