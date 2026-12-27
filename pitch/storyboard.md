@@ -1,5 +1,7 @@
 # Storyboard: three minutes
 
+*The submitted video follows this order. Instead of a speaker it shows title cards, and the voice is computer generated. What it says: [demo_transcript.md](demo_transcript.md).*
+
 Speaker: you. Listener: a Vice Chancellor. Picture in picture: your face in a corner during the demo, full screen at the start and at the end.
 
 | Time | On screen | What you say (short) | Purpose |

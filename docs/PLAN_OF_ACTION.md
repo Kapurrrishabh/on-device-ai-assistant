@@ -7,7 +7,7 @@
 | 2 | Assistant: search, answer, check, interface, errors | done |
 | 3 | 25 questions, baseline, one change, comparison, failures | done, except what only the candidate can do |
 | 4 | 25 private universities: facts, checks, scoring, workbook, top five | done |
-| 5 | Pitch: script, storyboard, recording guide | done, except what only the candidate can do |
+| 5 | Pitch: script, storyboard, demo video | done |
 | 6 | Documents, clean installation test, seven gates, folder for Drive | done, except what only the candidate can do |
 
 ## Order of the experiment

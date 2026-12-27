@@ -14,7 +14,7 @@ Date: 27 December 2026. Machine: MacBook with Apple M2, 8 GB memory, macOS 26.7.
 | B | Change one thing, test again, table before and after | the same report |
 | B | Three worst failures and the next fix | `evaluation/failure_analysis.md` |
 | C | 25 private universities, scored, features explained, top five explained | `university_research/` |
-| D | Three minute pitch | `pitch/` (the video is recorded by the candidate) |
+| D | Three minute pitch | `pitch/`, and the demo video in the submission folder |
 
 ## 2. The language model
 

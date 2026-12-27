@@ -7,7 +7,7 @@
 | Assistant | finished, 63 tests pass |
 | Evaluation | finished: baseline, one change, one follow-up, failures |
 | 25 universities | finished: facts, sources, workbook, top five |
-| Pitch | texts finished, videos not recorded |
+| Pitch | texts finished, demo video recorded with a computer-generated voice |
 | Documents | finished |
 
 ## Settings of the product

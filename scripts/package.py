@@ -33,7 +33,7 @@ FOLDERS = {
                               "evaluation/questions.csv", "evaluation/baseline_results.csv", "evaluation/optimised_results.csv", "reports/experiment_log.md"],
     "03_University_Research": ["university_research/university_scores.xlsx", "university_research/top_five_summary.md", "university_research/methodology.md",
                                "university_research/university_scores.csv", "university_research/sources.csv"],
-    "04_Product_Pitch": ["pitch/pitch_script.md", "pitch/storyboard.md", "pitch/demo_instructions.md"],
+    "04_Product_Pitch": ["pitch/pitch_script.md", "pitch/storyboard.md", "pitch/demo_transcript.md"],
     "05_Project_Documentation": ["README.md", "ARCHITECTURE.md", "docs/RESEARCH_AND_ARCHITECTURE.md", "docs/RESEARCH_SOURCES.md", "docs/ISSUES_AND_FIXES.md",
                                  "docs/PROJECT_STATE.md", "docs/PLAN_OF_ACTION.md", "docs/ACCEPTANCE_GATES.md", "data/document_metadata.json",
                                  "data/documents/AICTE_BTech_CSE_AI_DS_Model_Curriculum_2021.pdf"],

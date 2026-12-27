@@ -12,7 +12,7 @@ Checked on 27 December 2026. "Passed" is only written where something was run or
 | **3 Assistant** | Questions, pages for every answer, refusals, errors | passed | Three demo questions in the browser, 25 in the benchmark, tests for each kind of error |
 | **4 Evaluation** | 10 easy, 10 hard, 5 absent, all run, before and after, three failures | passed | `evaluation/`. **The one change made the result worse.** That is reported as it is |
 | **5 Universities** | Exactly 25, private status, criteria, sources, top five, nothing invented | passed | All 25 matched by name and state with the UGC register. 272 of 284 sources confirmed by a script, 12 read by eye. **10 of 25 have gaps in the public evidence** and get no place |
-| **6 Pitch** | Script, real application, real numbers | passed, videos open | Script, storyboard and guide are ready. **The videos have to be recorded by the candidate** |
+| **6 Pitch** | Script, real application, real numbers | passed | The demo video shows the real program in one uncut piece. All spoken numbers come from the test results. The voice is computer generated and labelled as such |
 | **7 Documents** | README works, setup tested, limits written down | passed on this Mac | A fresh copy was ready in 24 seconds with the models already downloaded. **Not tested:** Windows, Linux, and the download of the models on another computer |
 
 ## Tests

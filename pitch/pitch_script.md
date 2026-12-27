@@ -1,6 +1,6 @@
 # The pitch: three minutes, spoken to a Vice Chancellor
 
-About 400 words, which is 2:45 to 2:55 at a calm pace. Learn the thoughts, not the sentences. Text in *italics* is what you do.
+About 400 words, which is 2:45 to 2:55 at a calm pace. This is the version to speak yourself. The submitted video uses a slightly shorter text: [demo_transcript.md](demo_transcript.md). Learn the thoughts, not the sentences. Text in *italics* is what you do.
 
 ---
 
@@ -30,7 +30,7 @@ This is Pramaan. It means proof. It runs on this laptop, an ordinary one with ei
 
 **[2:00] The numbers**
 
-*Press Test results.* I asked it twenty-five questions and read every answer against the document. Five had no answer in there. It recognised all five and invented nothing. Of ten simple questions, nine were fully right. Of ten hard ones, only four. I show you that number on purpose: now you know where a person has to check. And every passage it quoted really stands on the page it named.
+*Press Test results.* It was tested with twenty-five questions, and every answer was compared with the document. Five had no answer in there. It recognised all five and invented nothing. Of ten simple questions, nine were fully right. Of ten hard ones, only four. I show you that number on purpose: now you know where a person has to check. And every passage it quoted really stands on the page it named.
 
 **[2:25] What stays with you, and what it cannot do yet**
 

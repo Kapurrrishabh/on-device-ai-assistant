@@ -146,7 +146,7 @@ The questions are in `evaluation/build_questions.py`, the meaning of every numbe
 | `app/` | The assistant |
 | `evaluation/` | Questions, results, comparison, failures |
 | `university_research/` | 25 private universities in India, scored from public sources: [workbook](university_research/university_scores.xlsx), [top five](university_research/top_five_summary.md), [method](university_research/methodology.md) |
-| `pitch/` | Script, storyboard and recording guide for the video |
+| `pitch/` | Script, storyboard, [text of the demo video](pitch/demo_transcript.md) and recording guide |
 | `reports/` | [Plan for week one](reports/week_one_plan.md), [experiment log](reports/experiment_log.md) |
 | `docs/` | Research, sources, problems and fixes, acceptance gates |
 | `tests/` | Tests |
@@ -168,7 +168,7 @@ The questions are in `evaluation/build_questions.py`, the meaning of every numbe
 
 ## AI tools used
 
-Claude Code (Claude Opus 5.6, with Claude Sonnet for web research) wrote most of the code, the tests, the first version of the 25 questions and the documents. No cloud AI is part of the product.
+Claude Code (Claude Opus 5.6, with Claude Sonnet for web research) wrote most of the code, the tests, the first version of the 25 questions and the documents, and recorded the demo video. The voice in that video is computer generated with [Kokoro](https://github.com/hexgrad/kokoro), an open-source model. No cloud AI is part of the product.
 
 ## Rights
 
