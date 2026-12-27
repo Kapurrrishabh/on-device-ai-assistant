@@ -23,7 +23,7 @@ cd on-device-ai-assistant
 
 On Windows, use `py run.py` instead of `./run.sh`. Without git: **Code → Download ZIP** on this page.
 
-That one command installs six Python packages, downloads two models (2.2 GB together), reads the 157-page document and opens http://127.0.0.1:8000 in the browser. How long the download takes depends on your connection. Everything else took 24 seconds on the test laptop. Later starts take a few seconds and need no internet.
+That one command installs six Python packages, downloads two models (2.2 GB together), reads the 157-page document and opens http://127.0.0.1:8000 in the browser. How long the download takes depends on your connection. Everything else took less than a minute on the test laptop. Later starts take a few seconds and need no internet.
 
 **To download the models yourself first** (optional, `run.sh` does the same):
 
@@ -55,12 +55,15 @@ A university has rules, curricula and handbooks with hundreds of pages. Search f
 ## How it works
 
 ```mermaid
-flowchart LR
-  A[PDF] --> B[Pages and tables] --> C[Passages] --> D[(Index)]
-  Q[Question] --> S[Search] --> M[Qwen3.5 2B<br>drafts, cites passages] --> K[Checker<br>plain code] --> R[Answer with pages]
-  D --> S
-  S -->|nothing similar| N[Not found]
-  K -->|no support| N
+flowchart TB
+  A[PDF: pages and tables] --> B[(Passages and index)]
+  B --> S[Search the best passages]
+  Q[Your question] --> S
+  S --> M[Qwen3.5 2B drafts an answer<br>and cites passages]
+  M --> K[Checker, plain code:<br>numbers, names, words]
+  K -->|supported| R[Answer with pages]
+  K -->|no support| N[Not found]
+  S -->|nothing similar| N
 ```
 
 1. **The model never sees a page number.** It cites passages, and code turns those into pages. So it cannot invent a page.
